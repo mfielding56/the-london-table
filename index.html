@@ -1,0 +1,353 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#15231c">
+  <meta name="description" content="The London Table is a focused restaurant directory for finding memorable places to eat across London by neighbourhood, cuisine, mood and price.">
+  <meta property="og:title" content="The London Table — Restaurants worth crossing town for">
+  <meta property="og:description" content="A focused guide to twelve standout London tables, from quick rotis to milestone tasting menus.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/london-table-hero.png">
+  <title>The London Table — A focused restaurant guide</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" as="image" href="assets/london-table-hero.png">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to the guide</a>
+
+  <div class="edition-bar" aria-label="Guide information">
+    <div class="shell edition-bar__inner">
+      <span>London restaurant guide</span>
+      <span aria-hidden="true">●</span>
+      <span>First edition</span>
+      <span class="edition-bar__right">Independent selections · no paid placements</span>
+    </div>
+  </div>
+
+  <header class="site-header" id="top">
+    <div class="shell header-inner">
+      <a class="brand" href="#top" aria-label="The London Table home">
+        <span class="brand-mark" aria-hidden="true">LT</span>
+        <span class="brand-name">The London Table</span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <span class="sr-only">Toggle navigation</span>
+        <span></span><span></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary navigation">
+        <a href="#directory">Restaurants</a>
+        <a href="#neighbourhoods">Neighbourhoods</a>
+        <a href="#guides">Mini guides</a>
+        <a href="#method">How it works</a>
+      </nav>
+
+      <a class="header-cta" href="#directory">Find a table</a>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-media" aria-hidden="true">
+        <img src="assets/london-table-hero.png" alt="" width="1680" height="945">
+      </div>
+      <div class="hero-scrim" aria-hidden="true"></div>
+      <div class="shell hero-inner">
+        <div class="hero-copy reveal">
+          <p class="eyebrow eyebrow--light"><span></span>A hand-picked way around London</p>
+          <h1 id="hero-title">Find a table worth crossing town for.</h1>
+          <p class="hero-intro">Twelve places with a point of view. Search by neighbourhood, cuisine, price or the kind of night you have in mind.</p>
+          <div class="hero-actions">
+            <a class="button button--coral" href="#directory">Explore the shortlist</a>
+            <a class="text-link text-link--light" href="#neighbourhoods">Browse neighbourhoods</a>
+          </div>
+        </div>
+
+        <dl class="hero-facts reveal" aria-label="Guide at a glance">
+          <div><dt>12</dt><dd>tables to know</dd></div>
+          <div><dt>8</dt><dd>neighbourhoods</dd></div>
+          <div><dt>£–£££</dt><dd>every kind of spend</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="quick-find shell" aria-label="Quick restaurant search">
+      <form id="heroSearchForm" class="quick-find__inner">
+        <label for="heroSearch">What are you hungry for?</label>
+        <div class="quick-find__field">
+          <svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22"><circle cx="11" cy="11" r="7"></circle><path d="m16.2 16.2 4 4"></path></svg>
+          <input id="heroSearch" type="search" autocomplete="off" placeholder="Try “Soho”, “Thai” or “date night”">
+        </div>
+        <button class="button button--ink" type="submit">Search the guide</button>
+      </form>
+    </section>
+
+    <section class="section directory shell" id="directory" aria-labelledby="directory-title">
+      <div class="section-heading reveal">
+        <div>
+          <p class="eyebrow"><span></span>The opening collection</p>
+          <h2 id="directory-title">Twelve London tables to know</h2>
+        </div>
+        <p>This list is deliberately small: distinct rooms and memorable cooking, from a walk-in roti to a full tasting menu.</p>
+      </div>
+
+      <div class="filter-panel reveal" aria-label="Restaurant filters">
+        <div class="filter-panel__top">
+          <div class="filter-search">
+            <label for="searchInput">Search restaurants</label>
+            <div class="filter-search__field">
+              <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><circle cx="11" cy="11" r="7"></circle><path d="m16.2 16.2 4 4"></path></svg>
+              <input id="searchInput" type="search" autocomplete="off" placeholder="Name, cuisine or area">
+            </div>
+          </div>
+
+          <div class="select-wrap">
+            <label for="neighbourhoodFilter">Neighbourhood</label>
+            <select id="neighbourhoodFilter"><option value="">All neighbourhoods</option></select>
+          </div>
+
+          <div class="select-wrap">
+            <label for="cuisineFilter">Cuisine</label>
+            <select id="cuisineFilter"><option value="">All cuisines</option></select>
+          </div>
+
+          <div class="select-wrap select-wrap--small">
+            <label for="priceFilter">Price</label>
+            <select id="priceFilter">
+              <option value="">Any price</option>
+              <option value="£">£</option>
+              <option value="££">££</option>
+              <option value="£££">£££</option>
+              <option value="££££">££££</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="filter-panel__bottom">
+          <span class="filter-label">Good for</span>
+          <div class="mood-filters" role="group" aria-label="Filter by occasion">
+            <button type="button" class="filter-chip" data-mood="Date night" aria-pressed="false">Date night</button>
+            <button type="button" class="filter-chip" data-mood="Groups" aria-pressed="false">Groups</button>
+            <button type="button" class="filter-chip" data-mood="Quick bite" aria-pressed="false">Quick bite</button>
+            <button type="button" class="filter-chip" data-mood="Solo-friendly" aria-pressed="false">Solo-friendly</button>
+            <button type="button" class="filter-chip" data-mood="Special occasion" aria-pressed="false">Special occasion</button>
+          </div>
+          <button id="clearFilters" class="clear-button" type="button">Clear filters</button>
+        </div>
+      </div>
+
+      <div class="results-bar" aria-live="polite">
+        <p id="resultsCount">Showing all 12 restaurants</p>
+        <div class="sort-wrap">
+          <label for="sortSelect">Sort</label>
+          <select id="sortSelect">
+            <option value="editorial">Editor's order</option>
+            <option value="name">A–Z</option>
+            <option value="price-low">Price: low first</option>
+            <option value="price-high">Price: high first</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="restaurant-grid" id="restaurantGrid"></div>
+      <div class="empty-state" id="emptyState" hidden>
+        <p class="empty-state__title">No tables match that combination.</p>
+        <p>Try removing a filter or searching for something broader.</p>
+        <button class="button button--ink" type="button" id="emptyReset">Show the full list</button>
+      </div>
+      <noscript><p class="noscript">Please enable JavaScript to browse and filter the restaurant shortlist.</p></noscript>
+    </section>
+
+    <section class="section neighbourhoods" id="neighbourhoods" aria-labelledby="neighbourhoods-title">
+      <div class="shell">
+        <div class="section-heading section-heading--dark reveal">
+          <div>
+            <p class="eyebrow eyebrow--light"><span></span>Eat your way across the city</p>
+            <h2 id="neighbourhoods-title">Start with a neighbourhood</h2>
+          </div>
+          <p>From Soho's close-packed counters to Hackney's canal-side dining rooms, every part of London eats differently.</p>
+        </div>
+
+        <div class="neighbourhood-grid reveal">
+          <button class="neighbourhood-card neighbourhood-card--wide" type="button" data-neighbourhood="Soho">
+            <span class="neighbourhood-card__count">03 places</span>
+            <span class="neighbourhood-card__name">Soho</span>
+            <span class="neighbourhood-card__note">Counters, late suppers, tiny rooms</span>
+          </button>
+          <button class="neighbourhood-card" type="button" data-neighbourhood="Shoreditch">
+            <span class="neighbourhood-card__count">02 places</span>
+            <span class="neighbourhood-card__name">Shoreditch</span>
+            <span class="neighbourhood-card__note">Wood fire and big shared plates</span>
+          </button>
+          <button class="neighbourhood-card" type="button" data-neighbourhood="Fitzrovia">
+            <span class="neighbourhood-card__count">02 places</span>
+            <span class="neighbourhood-card__name">Fitzrovia</span>
+            <span class="neighbourhood-card__note">Destination cooking, tucked away</span>
+          </button>
+          <button class="neighbourhood-card neighbourhood-card--lime" type="button" data-neighbourhood="Hackney">
+            <span class="neighbourhood-card__count">01 place</span>
+            <span class="neighbourhood-card__name">Hackney</span>
+            <span class="neighbourhood-card__note">The long lunch lives here</span>
+          </button>
+          <button class="neighbourhood-card" type="button" data-neighbourhood="Borough">
+            <span class="neighbourhood-card__count">01 place</span>
+            <span class="neighbourhood-card__name">Borough</span>
+            <span class="neighbourhood-card__note">Market energy, serious kitchens</span>
+          </button>
+          <button class="neighbourhood-card" type="button" data-neighbourhood="Euston">
+            <span class="neighbourhood-card__count">01 place</span>
+            <span class="neighbourhood-card__name">Euston</span>
+            <span class="neighbourhood-card__note">Fast, fragrant and worth the queue</span>
+          </button>
+          <button class="neighbourhood-card" type="button" data-neighbourhood="Notting Hill">
+            <span class="neighbourhood-card__count">01 place</span>
+            <span class="neighbourhood-card__name">Notting Hill</span>
+            <span class="neighbourhood-card__note">Save it for something special</span>
+          </button>
+          <button class="neighbourhood-card neighbourhood-card--farringdon" type="button" data-neighbourhood="Farringdon">
+            <span class="neighbourhood-card__count">01 place</span>
+            <span class="neighbourhood-card__name">Farringdon</span>
+            <span class="neighbourhood-card__note">London classics, done directly</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section mini-guides shell" id="guides" aria-labelledby="guides-title">
+      <div class="section-heading reveal">
+        <div>
+          <p class="eyebrow"><span></span>Choose the kind of night</p>
+          <h2 id="guides-title">Three very useful mini guides</h2>
+        </div>
+        <p>Because “best” means something different when you have forty minutes, a second date, or a birthday to make count.</p>
+      </div>
+
+      <div class="guide-grid reveal">
+        <article class="guide-card guide-card--coral">
+          <div>
+            <p class="guide-card__kicker">Quick but memorable</p>
+            <h3>Counter seats and fast suppers</h3>
+            <p>For solo lunches, pre-train dinners and evenings when booking ahead never happened.</p>
+          </div>
+          <button type="button" class="guide-link" data-guide-mood="Quick bite">Show quick-bite picks</button>
+        </article>
+        <article class="guide-card guide-card--cream">
+          <div>
+            <p class="guide-card__kicker">Two good seats</p>
+            <h3>Date-night rooms with real atmosphere</h3>
+            <p>Low light, shareable plates and enough energy to rescue a quiet patch in the conversation.</p>
+          </div>
+          <button type="button" class="guide-link" data-guide-mood="Date night">Show date-night picks</button>
+        </article>
+        <article class="guide-card guide-card--ink">
+          <div>
+            <p class="guide-card__kicker">Make a thing of it</p>
+            <h3>Restaurants for the big occasions</h3>
+            <p>Milestone menus and dining rooms that make arriving feel like part of the evening.</p>
+          </div>
+          <button type="button" class="guide-link" data-guide-mood="Special occasion">Show special-occasion picks</button>
+        </article>
+      </div>
+    </section>
+
+    <section class="section method" id="method" aria-labelledby="method-title">
+      <div class="shell method-grid">
+        <div class="method-statement reveal">
+          <p class="eyebrow eyebrow--light"><span></span>How the list works</p>
+          <h2 id="method-title">No mystery maths. Just a useful point of view.</h2>
+        </div>
+        <div class="method-copy reveal">
+          <p class="method-lead">The London Table is an editorial prototype: a focused opening collection rather than an exhaustive database.</p>
+          <div class="method-points">
+            <article><h3>Distinct cooking</h3><p>Each pick has a clear identity—something that makes the meal feel particular to that room.</p></article>
+            <article><h3>City-wide usefulness</h3><p>The mix spans budgets, neighbourhoods and moods, so the guide works for ordinary Tuesdays as well as milestones.</p></article>
+            <article><h3>Nothing bought</h3><p>There are no paid rankings. Restaurant details can change, so confirm menus, hours and bookings with the venue.</p></article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section faq shell" aria-labelledby="faq-title">
+      <div class="faq-heading reveal">
+        <p class="eyebrow"><span></span>Good to know</p>
+        <h2 id="faq-title">London dining questions, answered</h2>
+      </div>
+      <div class="faq-list reveal">
+        <details>
+          <summary>Where should a first-time visitor start?</summary>
+          <p>Soho is the easiest high-density starting point: you can move from counter dining to a drink or dessert without crossing town. Borough and Shoreditch are good next stops when you want a full afternoon or evening in one area.</p>
+        </details>
+        <details>
+          <summary>How far ahead should I book?</summary>
+          <p>For small, sought-after dining rooms and tasting menus, plan ahead whenever you can. Keep one or two walk-in-friendly options in reserve, and always check the restaurant's own booking page for the latest release pattern.</p>
+        </details>
+        <details>
+          <summary>What do the price symbols mean?</summary>
+          <p>They are broad meal-price bands, not promises: £ is an inexpensive meal, ££ is moderate, £££ is a bigger night out, and ££££ usually means a tasting menu or special-occasion spend. Drinks and service can shift the final bill.</p>
+        </details>
+        <details>
+          <summary>Does the guide list opening hours?</summary>
+          <p>No. Hours, menus and availability change too often to present them here as live data. Use each card's official website link before travelling.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="newsletter">
+      <div class="shell newsletter-grid reveal">
+        <div>
+          <p class="eyebrow"><span></span>One useful email</p>
+          <h2>New tables, neighbourhood notes and no filler.</h2>
+        </div>
+        <form id="newsletterForm" class="newsletter-form">
+          <label for="newsletterEmail">Email address</label>
+          <div class="newsletter-form__row">
+            <input id="newsletterEmail" type="email" required autocomplete="email" placeholder="you@example.com">
+            <button class="button button--ink" type="submit">Join the list</button>
+          </div>
+          <p id="newsletterMessage" class="newsletter-message" aria-live="polite">Prototype form—no email will be stored.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-grid">
+      <div>
+        <a class="brand brand--footer" href="#top"><span class="brand-mark" aria-hidden="true">LT</span><span class="brand-name">The London Table</span></a>
+        <p>A focused way to find your next London meal.</p>
+      </div>
+      <div class="footer-links">
+        <div><p>Explore</p><a href="#directory">Restaurants</a><a href="#neighbourhoods">Neighbourhoods</a><a href="#guides">Mini guides</a></div>
+        <div><p>About</p><a href="#method">Method</a><a href="#faq-title">Questions</a><a href="mailto:hello@example.com">Contact</a></div>
+      </div>
+    </div>
+    <div class="shell footer-bottom">
+      <p>© <span id="year"></span> The London Table. Built as an editorial directory concept.</p>
+      <a href="#top">Back to top</a>
+    </div>
+  </footer>
+
+  <dialog class="restaurant-dialog" id="restaurantDialog" aria-labelledby="dialogTitle">
+    <button class="dialog-close" id="dialogClose" type="button" aria-label="Close restaurant details">×</button>
+    <div class="dialog-rank" id="dialogRank"></div>
+    <p class="dialog-kicker" id="dialogKicker"></p>
+    <h2 id="dialogTitle"></h2>
+    <p class="dialog-description" id="dialogDescription"></p>
+    <dl class="dialog-meta">
+      <div><dt>Neighbourhood</dt><dd id="dialogArea"></dd></div>
+      <div><dt>Cuisine</dt><dd id="dialogCuisine"></dd></div>
+      <div><dt>Price</dt><dd id="dialogPrice"></dd></div>
+      <div><dt>Good for</dt><dd id="dialogVibes"></dd></div>
+    </dl>
+    <div class="dialog-address"><span>Find it</span><p id="dialogAddress"></p></div>
+    <div class="dialog-actions">
+      <a class="button button--coral" id="dialogWebsite" target="_blank" rel="noopener">Visit official website</a>
+      <a class="text-link" id="dialogMap" target="_blank" rel="noopener">Open in Maps</a>
+    </div>
+  </dialog>
+</body>
+</html>
