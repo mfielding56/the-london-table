@@ -1,0 +1,333 @@
+import { cuisines, images, neighbourhoods } from "./directory.mjs";
+
+export const siteUrl = "https://mfielding56.github.io/the-london-table/";
+export const areaPath = (area) => `neighbourhoods/${area}/`;
+export const cuisinePath = (cuisine) => `cuisine/${cuisine}/`;
+export const pairPath = (area, cuisine) => `${areaPath(area)}${cuisine}/`;
+export const restaurantPath = (restaurant) => `restaurant/${restaurant.slug}/`;
+export const basePath = (path) => "../".repeat(path.split("/").filter(Boolean).length);
+export const countLabel = (count, word) => `${count} ${word}${count === 1 ? "" : "s"}`;
+
+export function escapeHtml(text) {
+  return String(text).replace(/[&<>"']/g, (character) => ({
+    "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
+  })[character]);
+}
+
+const e = escapeHtml;
+const priceLabels = ["", "Inexpensive", "Moderate", "Higher spend", "Special-occasion spend"];
+const priceSymbols = (price) => "£".repeat(price);
+const moods = ["Date night", "Groups", "Quick bite", "Solo-friendly", "Special occasion"];
+const searchIcon = '<svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><circle cx="11" cy="11" r="7"></circle><path d="m16.2 16.2 4 4"></path></svg>';
+
+export function pageLayout({ path, title, description, main, imageKey = "table", structuredData }) {
+  const base = basePath(path);
+  const home = base || "./";
+  const brand = '<span class="brand-mark" aria-hidden="true">LT</span><span class="brand-name">The London Table</span>';
+  const cuisinesLink = `${base}#cuisines`;
+  const nav = `
+    <a href="${base}#directory">Restaurants</a>
+    <a href="${base}#neighbourhoods">Neighbourhoods</a>
+    <a href="${cuisinesLink}">Cuisines</a>
+    <a href="${base}#guides">Mini guides</a>`;
+  const jsonLd = structuredData
+    ? `\n  <script type="application/ld+json">${JSON.stringify(structuredData).replaceAll("<", "\\u003c")}</script>`
+    : "";
+
+  return `<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#17231d">
+  <title>${e(title)}</title>
+  <meta name="description" content="${e(description)}">
+  <link rel="canonical" href="${siteUrl}${path}">
+  <meta property="og:title" content="${e(title)}">
+  <meta property="og:description" content="${e(description)}">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="${siteUrl}${path}">
+  <meta property="og:image" content="${siteUrl}assets/${images[imageKey].file}">
+  <link rel="icon" href="${base}assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="${base}styles.css">
+  <link rel="stylesheet" href="${base}directory.css">
+  <script src="${base}app.js" defer></script>${jsonLd}
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to the guide</a>
+  <div class="edition-bar" id="top">
+    <div class="shell edition-bar__inner">
+      <span>London restaurant guide</span>
+      <span class="edition-bar__right">Independent selections · no paid placements</span>
+    </div>
+  </div>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="${home}" aria-label="The London Table home">${brand}</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation">
+        <span aria-hidden="true"></span><span aria-hidden="true"></span>
+      </button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary navigation">${nav}
+      </nav>
+      <a class="header-cta" href="${base}#directory">Find a table</a>
+    </div>
+  </header>
+
+  ${main}
+
+  <footer class="site-footer">
+    <div class="shell footer-grid">
+      <div>
+        <a class="brand brand--footer" href="${home}">${brand}</a>
+        <p>A focused way to find your next London meal.</p>
+      </div>
+      <div class="footer-links">
+        <div><p>Explore</p>${nav}</div>
+        <div><p>About</p><a href="${base}#method">How it works</a><a href="${base}#faq-title">Dining questions</a></div>
+      </div>
+    </div>
+    <div class="shell footer-bottom">
+      <p>© <span id="year">2026</span> The London Table.</p>
+      <a href="#top">Back to top</a>
+    </div>
+  </footer>
+</body>
+</html>\n`.replace(/[ \t]+$/gm, "");
+}
+
+function breadcrumbs(base, items) {
+  return `<nav class="breadcrumbs shell" aria-label="Breadcrumb">
+    <ol>
+      <li><a href="${base || "./"}">Home</a></li>
+      ${items.map(({ label, path }) => path
+        ? `<li><a href="${base}${path}">${e(label)}</a></li>`
+        : `<li aria-current="page">${e(label)}</li>`).join("\n      ")}
+    </ol>
+  </nav>`;
+}
+
+function editorialImage(base, key) {
+  const image = images[key];
+  return `<figure class="editorial-image">
+    <img src="${base}assets/${image.file}" alt="${e(image.alt)}" fetchpriority="high">
+    <figcaption>${e(image.caption)}</figcaption>
+  </figure>`;
+}
+
+function restaurantCard(restaurant, base, compact) {
+  const { name, area, cuisine, style, price, vibes, description, address, note } = restaurant;
+  const areaName = neighbourhoods[area].name;
+  const searchText = [name, areaName, cuisines[cuisine].name, style, description, address, ...vibes].join(" ");
+  const detailsPath = base + restaurantPath(restaurant);
+  return `<article class="restaurant-card${compact ? " restaurant-card--compact" : ""}" data-restaurant
+      data-name="${e(name)}" data-neighbourhood="${area}" data-cuisine="${cuisine}" data-price="${price}"
+      data-moods="${e(vibes.join("|"))}" data-search="${e(searchText)}">
+    <div class="restaurant-card__top">
+      <p class="restaurant-card__area"><a href="${base}${areaPath(area)}">${e(areaName)}</a>
+        <span aria-hidden="true">·</span> <a href="${base}${cuisinePath(cuisine)}">${e(style)}</a></p>
+      <span class="restaurant-card__price" aria-label="${priceLabels[price]}">${priceSymbols(price)}</span>
+    </div>
+    <h3><a class="restaurant-card__name" href="${detailsPath}">${e(name)}</a></h3>
+    <p class="restaurant-card__description">${e(description)}</p>
+    <div class="restaurant-card__tags">${vibes.map((vibe) => `<span class="restaurant-card__tag">${e(vibe)}</span>`).join("")}</div>
+    <div class="restaurant-card__footer">
+      ${compact
+        ? `<p class="restaurant-card__address">${e(address)}</p>`
+        : `<p class="restaurant-card__note">${e(note)}</p>`}
+      <a class="card-detail-button" href="${detailsPath}" aria-label="View details for ${e(name)}">View details</a>
+    </div>
+  </article>`;
+}
+
+function selectField(name, label, options, className = "") {
+  return `<div class="select-wrap ${className}">
+    <label for="${name}Filter">${label}</label>
+    <select id="${name}Filter" name="${name}">
+      ${options.map(([value, text]) => `<option value="${e(value)}">${e(text)}</option>`).join("")}
+    </select>
+  </div>`;
+}
+
+function taxonomyOptions(taxonomy) {
+  return Object.entries(taxonomy)
+    .sort(([, a], [, b]) => a.name.localeCompare(b.name, "en-GB"))
+    .map(([key, { name }]) => [key, name]);
+}
+
+export function restaurantDirectory(items, base, { full = false } = {}) {
+  if (!full && items.length === 1) {
+    return `<div class="restaurant-grid restaurant-grid--compact">${restaurantCard(items[0], base, true)}</div>`;
+  }
+  const placeLabel = countLabel(items.length, "restaurant");
+  const prices = [...new Set(items.map(({ price }) => price))].sort((a, b) => a - b);
+  const showPrice = full || prices.length > 1;
+  const priceField = showPrice
+    ? selectField("price", "Price", [["", "Any price"], ...prices.map((price) => [price, priceSymbols(price)])], "select-wrap--small")
+    : "";
+  const sort = selectField("sort", "Sort by", [
+    ["editorial", "Editor’s order"],
+    ["name", "Name A–Z"],
+    ...(showPrice ? [["price-low", "Price: low first"], ["price-high", "Price: high first"]] : [])
+  ]);
+  const layoutClass = full ? " directory-tool--full" : showPrice ? " directory-tool--with-price" : "";
+  return `<div class="directory-tool${layoutClass}" data-directory>
+    <form class="filter-panel" data-directory-controls data-enhanced hidden aria-label="Filter restaurants">
+      <div class="filter-panel__top">
+        <div class="filter-search">
+          <label for="searchInput">Search restaurants</label>
+          <div class="filter-search__field">${searchIcon}<input id="searchInput" name="search" type="search" autocomplete="off" placeholder="Name, cuisine or area"></div>
+        </div>
+        ${full ? selectField("neighbourhood", "Neighbourhood", [["", "All neighbourhoods"], ...taxonomyOptions(neighbourhoods)]) : ""}
+        ${full ? selectField("cuisine", "Cuisine", [["", "All cuisines"], ...taxonomyOptions(cuisines)]) : ""}
+        ${priceField}
+        ${full ? "" : sort}
+      </div>
+      ${full ? `<div class="filter-panel__bottom">
+        <span class="filter-label">Good for</span>
+        <div class="mood-filters" role="group" aria-label="Filter by occasion">
+          ${moods.map((mood) => `<button type="button" class="filter-chip" data-mood="${e(mood)}" aria-pressed="false">${e(mood)}</button>`).join("")}
+        </div>
+        <button class="clear-button" type="button" data-clear-filters>Clear filters</button>
+      </div>` : ""}
+    </form>
+    <div class="results-bar">
+      <p data-results-count role="status">${placeLabel}</p>
+      ${full ? `<div class="sort-wrap" data-enhanced hidden>${sort}</div>` : '<button type="button" class="clear-button" data-clear-filters data-enhanced hidden>Clear filters</button>'}
+    </div>
+    <div class="restaurant-grid${full ? "" : " restaurant-grid--compact"}" data-restaurant-grid>
+      ${items.map((restaurant) => restaurantCard(restaurant, base, !full)).join("\n      ")}
+    </div>
+    <div class="empty-state" data-empty-state hidden>
+      <p class="empty-state__title">No restaurants match your filters.</p>
+      <button type="button" class="button button--ink" data-clear-filters>Show all restaurants</button>
+    </div>
+  </div>`;
+}
+
+export function homeNeighbourhoodCards(orderedAreas, restaurantsInArea) {
+  const styles = { soho: " neighbourhood-card--wide", hackney: " neighbourhood-card--lime", farringdon: " neighbourhood-card--farringdon" };
+  return orderedAreas.map((area) => `<a class="neighbourhood-card${styles[area] ?? ""}" href="${areaPath(area)}">
+      <span class="neighbourhood-card__count">${countLabel(restaurantsInArea(area).length, "restaurant")}</span>
+      <span class="neighbourhood-card__name">${e(neighbourhoods[area].name)}</span>
+      <span class="neighbourhood-card__note">${e(neighbourhoods[area].note)}</span>
+    </a>`).join("\n    ");
+}
+
+export function homeCuisineCards(orderedCuisines, restaurantsInCuisine) {
+  return orderedCuisines.map((cuisine) => `<a class="cuisine-card${cuisine === "vegetarian" ? " cuisine-card--lime" : ""}" href="${cuisinePath(cuisine)}">
+      <span>${e(cuisines[cuisine].name)}</span>
+      <span>${countLabel(restaurantsInCuisine(cuisine).length, "restaurant")}</span>
+    </a>`).join("\n    ");
+}
+
+export function linkGroup(title, links, base) {
+  if (!links.length) return "";
+  return `<section class="browse-group">
+    <h2>${e(title)}</h2>
+    <ul class="browse-links">
+      ${links.map(({ label, path, count }) => `<li><a href="${base}${path}"><span>${e(label)}</span>${count === undefined ? "" : `<span class="browse-links__count" aria-label="${countLabel(count, "restaurant")}">${count}</span>`}</a></li>`).join("\n      ")}
+    </ul>
+  </section>`;
+}
+
+export function archivePage({ path, type, title, description, breadcrumb, imageKey, stats, before, after, heading, items, otherLinks = [] }) {
+  const base = basePath(path);
+  const headerStyle = `archive-hero--${type}${imageKey ? " archive-hero--illustrated" : ""}`;
+  const main = `<main id="main-content">
+    ${breadcrumbs(base, breadcrumb)}
+    <section class="archive-hero ${headerStyle} shell" aria-labelledby="page-title">
+      <div class="archive-hero__body">
+        <h1 id="page-title">${e(title)}</h1>
+        <p class="archive-hero__intro">${e(description)}</p>
+        <dl class="archive-stats">
+          ${stats.map(([number, label]) => `<div><dt>${number}</dt><dd>${e(number === 1 ? label : label + "s")}</dd></div>`).join("")}
+        </dl>
+        ${otherLinks.length ? `<nav class="archive-hero__links" aria-label="Related guides">${otherLinks.map(({ label, path }) => `<a class="text-link" href="${base}${path}">${e(label)}</a>`).join("")}</nav>` : ""}
+      </div>
+      ${imageKey ? editorialImage(base, imageKey) : ""}
+    </section>
+
+    <div class="shell archive-content">
+      ${before}
+      <section class="archive-results" id="places" aria-labelledby="places-title">
+        <h2 id="places-title">${e(heading)}</h2>
+        ${restaurantDirectory(items, base)}
+      </section>
+      ${after}
+    </div>
+  </main>`;
+  return pageLayout({ path, title: title + " | The London Table", description, imageKey, main });
+}
+
+export function restaurantPage(restaurant, related, browseLinks) {
+  const { name, area, cuisine, style, price, description, vibes, note, address, website, phone, hours, hoursLabel, visit } = restaurant;
+  const path = restaurantPath(restaurant);
+  const base = basePath(path);
+  const areaName = neighbourhoods[area].name;
+  const imageKey = restaurant.image ?? "table";
+  const directions = "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(name + " " + address);
+  const structuredData = {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    name,
+    description,
+    url: siteUrl + path,
+    sameAs: website,
+    servesCuisine: style,
+    priceRange: priceSymbols(price),
+    address: { "@type": "PostalAddress", streetAddress: address, addressLocality: "London", addressCountry: "GB" },
+    ...(phone ? { telephone: "+44" + phone.replace(/\s/g, "").slice(1) } : {})
+  };
+  const main = `<main id="main-content">
+    ${breadcrumbs(base, [{ label: areaName, path: areaPath(area) }, { label: name }])}
+    <section class="profile-hero shell" aria-labelledby="page-title">
+      <div class="profile-hero__body">
+        <p class="profile-hero__location"><a href="${base}${areaPath(area)}">${e(areaName)}</a> <span aria-hidden="true">/</span> <a href="${base}${cuisinePath(cuisine)}">${e(style)}</a></p>
+        <h1 id="page-title">${e(name)}</h1>
+        <p class="profile-hero__description">${e(description)}</p>
+        <div class="profile-hero__actions">
+          <a class="button button--light" href="${e(website)}">Official website</a>
+          <a class="button button--outline-light" href="${e(directions)}">Directions</a>
+        </div>
+      </div>
+      ${editorialImage(base, imageKey)}
+    </section>
+
+    <div class="shell profile-content">
+      <div class="profile-columns">
+        <section class="profile-note" aria-labelledby="profile-note-title">
+          <h2 id="profile-note-title">Editor’s tip</h2>
+          <p>${e(note)}</p>
+          <dl class="profile-facts">
+            <div><dt>Price band</dt><dd>${priceSymbols(price)} <span>· ${priceLabels[price]}</span></dd></div>
+            <div><dt>Good for</dt><dd>${vibes.map(e).join(" · ")}</dd></div>
+          </dl>
+        </section>
+        <section class="visit-card" aria-labelledby="visit-title">
+          <h2 id="visit-title">Plan your visit</h2>
+          <address>${e(address)}</address>
+          ${phone ? `<a class="visit-card__phone" href="tel:+44${phone.replace(/\s/g, "").slice(1)}">${e(phone)}</a>` : ""}
+          ${visit ? `<p>${e(visit)}</p>` : ""}
+          ${hours ? `<div class="visit-hours">
+            <h3>${e(hoursLabel ?? "Regular opening hours")}</h3>
+            <dl>${hours.map(([day, times]) => `<div><dt>${e(day)}</dt><dd>${e(times)}</dd></div>`).join("")}</dl>
+          </div>` : ""}
+          <p class="visit-card__small">Check the <a href="${e(website)}">restaurant’s website</a> for current hours, menus and booking details.</p>
+        </section>
+      </div>
+      ${related.length ? `<section class="related-restaurants" aria-labelledby="related-title">
+        <h2 id="related-title">More in ${e(areaName)}</h2>
+        <div class="restaurant-grid restaurant-grid--compact">${related.map((item) => restaurantCard(item, base, true)).join("")}</div>
+      </section>` : ""}
+      ${linkGroup("Keep exploring", browseLinks, base)}
+    </div>
+  </main>`;
+  return pageLayout({
+    path,
+    title: `${name}, ${areaName} | The London Table`,
+    description,
+    imageKey,
+    structuredData,
+    main
+  });
+}

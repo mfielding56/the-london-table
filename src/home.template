@@ -1,0 +1,173 @@
+<main id="main-content">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-media" aria-hidden="true">
+        <img src="assets/london-table-hero.png" alt="" width="1680" height="945">
+      </div>
+      <div class="hero-scrim" aria-hidden="true"></div>
+      <div class="shell hero-inner">
+        <div class="hero-copy reveal">
+          <p class="eyebrow eyebrow--light"><span></span>A hand-picked way around London</p>
+          <h1 id="hero-title">Find a table worth crossing town for.</h1>
+          <p class="hero-intro">Search London restaurants by neighbourhood, cuisine, price or the kind of night you have in mind.</p>
+          <div class="hero-actions">
+            <a class="button button--coral" href="#directory">Explore the shortlist</a>
+            <a class="text-link text-link--light" href="#neighbourhoods">Browse neighbourhoods</a>
+          </div>
+        </div>
+
+        <dl class="hero-facts reveal" aria-label="Guide at a glance">
+          <div><dt>{{restaurantCount}}</dt><dd>restaurants</dd></div>
+          <div><dt>{{areaCount}}</dt><dd>neighbourhoods</dd></div>
+          <div><dt>{{cuisineCount}}</dt><dd>cuisines</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="quick-find shell" data-enhanced hidden aria-label="Quick restaurant search">
+      <form id="heroSearchForm" class="quick-find__inner">
+        <label for="heroSearch">What are you hungry for?</label>
+        <div class="quick-find__field">
+          <svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22"><circle cx="11" cy="11" r="7"></circle><path d="m16.2 16.2 4 4"></path></svg>
+          <input id="heroSearch" type="search" autocomplete="off" placeholder="Try “Soho”, “Thai” or “date night”">
+        </div>
+        <button class="button button--ink" type="submit">Search the guide</button>
+      </form>
+    </section>
+
+    <section class="section directory shell" id="directory" aria-labelledby="directory-title">
+      <div class="section-heading reveal">
+        <div>
+          <p class="eyebrow"><span></span>The opening collection</p>
+          <h2 id="directory-title">London restaurants to know</h2>
+        </div>
+        <p>This list is deliberately small: distinct rooms and memorable cooking, from a walk-in roti to a full tasting menu.</p>
+      </div>
+
+      {{restaurantDirectory}}
+    </section>
+
+    <section class="section neighbourhoods" id="neighbourhoods" aria-labelledby="neighbourhoods-title">
+      <div class="shell">
+        <div class="section-heading section-heading--dark reveal">
+          <div>
+            <p class="eyebrow eyebrow--light"><span></span>Eat your way across the city</p>
+            <h2 id="neighbourhoods-title">Start with a neighbourhood</h2>
+          </div>
+          <p>From Soho's close-packed counters to Hackney's canal-side dining rooms, every part of London eats differently.</p>
+        </div>
+
+        <div class="neighbourhood-grid reveal">
+          {{neighbourhoodCards}}
+        </div>
+      </div>
+    </section>
+
+    <section class="section home-cuisines shell" id="cuisines" aria-labelledby="cuisines-title">
+      <div class="section-heading reveal">
+        <div>
+          <p class="eyebrow"><span></span>Across London</p>
+          <h2 id="cuisines-title">Browse by cuisine</h2>
+        </div>
+        <p>Choose a cuisine to see the restaurants in our guide and where to find them.</p>
+      </div>
+      <div class="cuisine-grid reveal">
+        {{cuisineCards}}
+      </div>
+    </section>
+
+    <section class="section mini-guides shell" id="guides" aria-labelledby="guides-title">
+      <div class="section-heading reveal">
+        <div>
+          <p class="eyebrow"><span></span>Choose the kind of night</p>
+          <h2 id="guides-title">Three very useful mini guides</h2>
+        </div>
+        <p>Because “best” means something different when you have forty minutes, a second date, or a birthday to make count.</p>
+      </div>
+
+      <div class="guide-grid reveal">
+        <article class="guide-card guide-card--coral">
+          <div>
+            <p class="guide-card__kicker">Quick but memorable</p>
+            <h3>Counter seats and fast suppers</h3>
+            <p>For solo lunches, pre-train dinners and evenings when booking ahead never happened.</p>
+          </div>
+          <button type="button" class="guide-link" data-enhanced hidden data-guide-mood="Quick bite">Show quick-bite picks</button>
+        </article>
+        <article class="guide-card guide-card--cream">
+          <div>
+            <p class="guide-card__kicker">Two good seats</p>
+            <h3>Date-night rooms with real atmosphere</h3>
+            <p>Low light, shareable plates and enough energy to rescue a quiet patch in the conversation.</p>
+          </div>
+          <button type="button" class="guide-link" data-enhanced hidden data-guide-mood="Date night">Show date-night picks</button>
+        </article>
+        <article class="guide-card guide-card--ink">
+          <div>
+            <p class="guide-card__kicker">Make a thing of it</p>
+            <h3>Restaurants for the big occasions</h3>
+            <p>Milestone menus and dining rooms that make arriving feel like part of the evening.</p>
+          </div>
+          <button type="button" class="guide-link" data-enhanced hidden data-guide-mood="Special occasion">Show special-occasion picks</button>
+        </article>
+      </div>
+    </section>
+
+    <section class="section method" id="method" aria-labelledby="method-title">
+      <div class="shell method-grid">
+        <div class="method-statement reveal">
+          <p class="eyebrow eyebrow--light"><span></span>How the list works</p>
+          <h2 id="method-title">No mystery maths. Just a useful point of view.</h2>
+        </div>
+        <div class="method-copy reveal">
+          <p class="method-lead">The London Table collects restaurants with a distinct point of view and a reason to visit.</p>
+          <div class="method-points">
+            <article><h3>Distinct cooking</h3><p>Each pick has a clear identity—something that makes the meal feel particular to that room.</p></article>
+            <article><h3>City-wide usefulness</h3><p>The mix spans budgets, neighbourhoods and moods, so the guide works for ordinary Tuesdays as well as milestones.</p></article>
+            <article><h3>Nothing bought</h3><p>There are no paid rankings. Restaurant details can change, so confirm menus, hours and bookings with the venue.</p></article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section faq shell" aria-labelledby="faq-title">
+      <div class="faq-heading reveal">
+        <p class="eyebrow"><span></span>Good to know</p>
+        <h2 id="faq-title">London dining questions, answered</h2>
+      </div>
+      <div class="faq-list reveal">
+        <details>
+          <summary>Where should a first-time visitor start?</summary>
+          <p>Soho is the easiest high-density starting point: you can move from counter dining to a drink or dessert without crossing town. Borough and Shoreditch are good next stops when you want a full afternoon or evening in one area.</p>
+        </details>
+        <details>
+          <summary>How far ahead should I book?</summary>
+          <p>For small, sought-after dining rooms and tasting menus, plan ahead whenever you can. Keep one or two walk-in-friendly options in reserve, and always check the restaurant's own booking page for the latest release pattern.</p>
+        </details>
+        <details>
+          <summary>What do the price symbols mean?</summary>
+          <p>£ means an inexpensive meal, ££ is moderate, £££ is a bigger night out and ££££ usually means a tasting menu or special-occasion spend. Drinks and service can shift the final bill.</p>
+        </details>
+        <details>
+          <summary>Does the guide list opening hours?</summary>
+          <p>Some profiles show regular hours published by the restaurant. Check the venue’s website before travelling, especially on holidays.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="newsletter">
+      <div class="shell newsletter-grid reveal">
+        <div>
+          <p class="eyebrow"><span></span>One useful email</p>
+          <h2>New tables, neighbourhood notes and no filler.</h2>
+        </div>
+        <form id="newsletterForm" class="newsletter-form">
+          <label for="newsletterEmail">Email address</label>
+          <div class="newsletter-form__row">
+            <input id="newsletterEmail" type="email" required autocomplete="email" placeholder="you@example.com">
+            <button class="button button--ink" type="submit">Join the list</button>
+          </div>
+          <p id="newsletterMessage" class="newsletter-message" aria-live="polite">Demo signup. Email addresses are discarded.</p>
+        </form>
+      </div>
+    </section>
+  </main>

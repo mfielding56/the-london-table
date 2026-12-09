@@ -3,49 +3,40 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#15231c">
-  <meta name="description" content="The London Table is a focused restaurant directory for finding memorable places to eat across London by neighbourhood, cuisine, mood and price.">
-  <meta property="og:title" content="The London Table — Restaurants worth crossing town for">
-  <meta property="og:description" content="A focused guide to twelve standout London tables, from quick rotis to milestone tasting menus.">
+  <meta name="theme-color" content="#17231d">
+  <title>The London Table | London restaurant guide</title>
+  <meta name="description" content="Find London restaurants by neighbourhood, cuisine, price and occasion. Explore restaurant profiles and local dining guides.">
+  <link rel="canonical" href="https://mfielding56.github.io/the-london-table/">
+  <meta property="og:title" content="The London Table | London restaurant guide">
+  <meta property="og:description" content="Find London restaurants by neighbourhood, cuisine, price and occasion. Explore restaurant profiles and local dining guides.">
   <meta property="og:type" content="website">
-  <meta property="og:image" content="assets/london-table-hero.png">
-  <title>The London Table — A focused restaurant guide</title>
+  <meta property="og:url" content="https://mfielding56.github.io/the-london-table/">
+  <meta property="og:image" content="https://mfielding56.github.io/the-london-table/assets/london-table-hero.png">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="preload" as="image" href="assets/london-table-hero.png">
   <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="directory.css">
   <script src="app.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to the guide</a>
-
-  <div class="edition-bar" aria-label="Guide information">
+  <div class="edition-bar" id="top">
     <div class="shell edition-bar__inner">
       <span>London restaurant guide</span>
-      <span aria-hidden="true">●</span>
-      <span>First edition</span>
       <span class="edition-bar__right">Independent selections · no paid placements</span>
     </div>
   </div>
-
-  <header class="site-header" id="top">
+  <header class="site-header">
     <div class="shell header-inner">
-      <a class="brand" href="#top" aria-label="The London Table home">
-        <span class="brand-mark" aria-hidden="true">LT</span>
-        <span class="brand-name">The London Table</span>
-      </a>
-
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
-        <span class="sr-only">Toggle navigation</span>
-        <span></span><span></span>
+      <a class="brand" href="./" aria-label="The London Table home"><span class="brand-mark" aria-hidden="true">LT</span><span class="brand-name">The London Table</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation">
+        <span aria-hidden="true"></span><span aria-hidden="true"></span>
       </button>
-
       <nav class="primary-nav" id="primary-nav" aria-label="Primary navigation">
-        <a href="#directory">Restaurants</a>
-        <a href="#neighbourhoods">Neighbourhoods</a>
-        <a href="#guides">Mini guides</a>
-        <a href="#method">How it works</a>
+    <a href="#directory">Restaurants</a>
+    <a href="#neighbourhoods">Neighbourhoods</a>
+    <a href="#cuisines">Cuisines</a>
+    <a href="#guides">Mini guides</a>
       </nav>
-
       <a class="header-cta" href="#directory">Find a table</a>
     </div>
   </header>
@@ -60,7 +51,7 @@
         <div class="hero-copy reveal">
           <p class="eyebrow eyebrow--light"><span></span>A hand-picked way around London</p>
           <h1 id="hero-title">Find a table worth crossing town for.</h1>
-          <p class="hero-intro">Twelve places with a point of view. Search by neighbourhood, cuisine, price or the kind of night you have in mind.</p>
+          <p class="hero-intro">Search London restaurants by neighbourhood, cuisine, price or the kind of night you have in mind.</p>
           <div class="hero-actions">
             <a class="button button--coral" href="#directory">Explore the shortlist</a>
             <a class="text-link text-link--light" href="#neighbourhoods">Browse neighbourhoods</a>
@@ -68,14 +59,14 @@
         </div>
 
         <dl class="hero-facts reveal" aria-label="Guide at a glance">
-          <div><dt>12</dt><dd>tables to know</dd></div>
+          <div><dt>16</dt><dd>restaurants</dd></div>
           <div><dt>8</dt><dd>neighbourhoods</dd></div>
-          <div><dt>£–£££</dt><dd>every kind of spend</dd></div>
+          <div><dt>10</dt><dd>cuisines</dd></div>
         </dl>
       </div>
     </section>
 
-    <section class="quick-find shell" aria-label="Quick restaurant search">
+    <section class="quick-find shell" data-enhanced hidden aria-label="Quick restaurant search">
       <form id="heroSearchForm" class="quick-find__inner">
         <label for="heroSearch">What are you hungry for?</label>
         <div class="quick-find__field">
@@ -90,76 +81,318 @@
       <div class="section-heading reveal">
         <div>
           <p class="eyebrow"><span></span>The opening collection</p>
-          <h2 id="directory-title">Twelve London tables to know</h2>
+          <h2 id="directory-title">London restaurants to know</h2>
         </div>
         <p>This list is deliberately small: distinct rooms and memorable cooking, from a walk-in roti to a full tasting menu.</p>
       </div>
 
-      <div class="filter-panel reveal" aria-label="Restaurant filters">
-        <div class="filter-panel__top">
-          <div class="filter-search">
-            <label for="searchInput">Search restaurants</label>
-            <div class="filter-search__field">
-              <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><circle cx="11" cy="11" r="7"></circle><path d="m16.2 16.2 4 4"></path></svg>
-              <input id="searchInput" type="search" autocomplete="off" placeholder="Name, cuisine or area">
-            </div>
-          </div>
-
-          <div class="select-wrap">
-            <label for="neighbourhoodFilter">Neighbourhood</label>
-            <select id="neighbourhoodFilter"><option value="">All neighbourhoods</option></select>
-          </div>
-
-          <div class="select-wrap">
-            <label for="cuisineFilter">Cuisine</label>
-            <select id="cuisineFilter"><option value="">All cuisines</option></select>
-          </div>
-
-          <div class="select-wrap select-wrap--small">
-            <label for="priceFilter">Price</label>
-            <select id="priceFilter">
-              <option value="">Any price</option>
-              <option value="£">£</option>
-              <option value="££">££</option>
-              <option value="£££">£££</option>
-              <option value="££££">££££</option>
-            </select>
-          </div>
+      <div class="directory-tool directory-tool--full" data-directory>
+    <form class="filter-panel" data-directory-controls data-enhanced hidden aria-label="Filter restaurants">
+      <div class="filter-panel__top">
+        <div class="filter-search">
+          <label for="searchInput">Search restaurants</label>
+          <div class="filter-search__field"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><circle cx="11" cy="11" r="7"></circle><path d="m16.2 16.2 4 4"></path></svg><input id="searchInput" name="search" type="search" autocomplete="off" placeholder="Name, cuisine or area"></div>
         </div>
+        <div class="select-wrap ">
+    <label for="neighbourhoodFilter">Neighbourhood</label>
+    <select id="neighbourhoodFilter" name="neighbourhood">
+      <option value="">All neighbourhoods</option><option value="borough">Borough</option><option value="euston">Euston</option><option value="farringdon">Farringdon</option><option value="fitzrovia">Fitzrovia</option><option value="hackney">Hackney</option><option value="notting-hill">Notting Hill</option><option value="shoreditch">Shoreditch</option><option value="soho">Soho</option>
+    </select>
+  </div>
+        <div class="select-wrap ">
+    <label for="cuisineFilter">Cuisine</label>
+    <select id="cuisineFilter" name="cuisine">
+      <option value="">All cuisines</option><option value="basque">Basque</option><option value="british">British</option><option value="italian">Italian</option><option value="japanese">Japanese</option><option value="malaysian">Malaysian</option><option value="european">Modern European</option><option value="persian">Persian</option><option value="thai">Thai</option><option value="vegetarian">Vegetarian</option><option value="west-african">West African</option>
+    </select>
+  </div>
+        <div class="select-wrap select-wrap--small">
+    <label for="priceFilter">Price</label>
+    <select id="priceFilter" name="price">
+      <option value="">Any price</option><option value="1">£</option><option value="2">££</option><option value="3">£££</option><option value="4">££££</option>
+    </select>
+  </div>
 
-        <div class="filter-panel__bottom">
-          <span class="filter-label">Good for</span>
-          <div class="mood-filters" role="group" aria-label="Filter by occasion">
-            <button type="button" class="filter-chip" data-mood="Date night" aria-pressed="false">Date night</button>
-            <button type="button" class="filter-chip" data-mood="Groups" aria-pressed="false">Groups</button>
-            <button type="button" class="filter-chip" data-mood="Quick bite" aria-pressed="false">Quick bite</button>
-            <button type="button" class="filter-chip" data-mood="Solo-friendly" aria-pressed="false">Solo-friendly</button>
-            <button type="button" class="filter-chip" data-mood="Special occasion" aria-pressed="false">Special occasion</button>
-          </div>
-          <button id="clearFilters" class="clear-button" type="button">Clear filters</button>
+      </div>
+      <div class="filter-panel__bottom">
+        <span class="filter-label">Good for</span>
+        <div class="mood-filters" role="group" aria-label="Filter by occasion">
+          <button type="button" class="filter-chip" data-mood="Date night" aria-pressed="false">Date night</button><button type="button" class="filter-chip" data-mood="Groups" aria-pressed="false">Groups</button><button type="button" class="filter-chip" data-mood="Quick bite" aria-pressed="false">Quick bite</button><button type="button" class="filter-chip" data-mood="Solo-friendly" aria-pressed="false">Solo-friendly</button><button type="button" class="filter-chip" data-mood="Special occasion" aria-pressed="false">Special occasion</button>
         </div>
+        <button class="clear-button" type="button" data-clear-filters>Clear filters</button>
       </div>
-
-      <div class="results-bar" aria-live="polite">
-        <p id="resultsCount">Showing all 12 restaurants</p>
-        <div class="sort-wrap">
-          <label for="sortSelect">Sort</label>
-          <select id="sortSelect">
-            <option value="editorial">Editor's order</option>
-            <option value="name">A–Z</option>
-            <option value="price-low">Price: low first</option>
-            <option value="price-high">Price: high first</option>
-          </select>
-        </div>
-      </div>
-
-      <div class="restaurant-grid" id="restaurantGrid"></div>
-      <div class="empty-state" id="emptyState" hidden>
-        <p class="empty-state__title">No tables match that combination.</p>
-        <p>Try removing a filter or searching for something broader.</p>
-        <button class="button button--ink" type="button" id="emptyReset">Show the full list</button>
-      </div>
-      <noscript><p class="noscript">Please enable JavaScript to browse and filter the restaurant shortlist.</p></noscript>
+    </form>
+    <div class="results-bar">
+      <p data-results-count role="status">16 restaurants</p>
+      <div class="sort-wrap" data-enhanced hidden><div class="select-wrap ">
+    <label for="sortFilter">Sort by</label>
+    <select id="sortFilter" name="sort">
+      <option value="editorial">Editor’s order</option><option value="name">Name A–Z</option><option value="price-low">Price: low first</option><option value="price-high">Price: high first</option>
+    </select>
+  </div></div>
+    </div>
+    <div class="restaurant-grid" data-restaurant-grid>
+      <article class="restaurant-card" data-restaurant
+      data-name="Mountain" data-neighbourhood="soho" data-cuisine="basque" data-price="3"
+      data-moods="Date night|Groups|Special occasion" data-search="Mountain Soho Basque Basque &amp; wood fire Wood-fired cooking with Welsh and Spanish influences in a spacious Soho dining room. 16–18 Beak Street, London W1F 9RD Date night Groups Special occasion">
+    <div class="restaurant-card__top">
+      <p class="restaurant-card__area"><a href="neighbourhoods/soho/">Soho</a>
+        <span aria-hidden="true">·</span> <a href="cuisine/basque/">Basque &amp; wood fire</a></p>
+      <span class="restaurant-card__price" aria-label="Higher spend">£££</span>
+    </div>
+    <h3><a class="restaurant-card__name" href="restaurant/mountain/">Mountain</a></h3>
+    <p class="restaurant-card__description">Wood-fired cooking with Welsh and Spanish influences in a spacious Soho dining room.</p>
+    <div class="restaurant-card__tags"><span class="restaurant-card__tag">Date night</span><span class="restaurant-card__tag">Groups</span><span class="restaurant-card__tag">Special occasion</span></div>
+    <div class="restaurant-card__footer">
+      <p class="restaurant-card__note">Go with a group and order for the table.</p>
+      <a class="card-detail-button" href="restaurant/mountain/" aria-label="View details for Mountain">View details</a>
+    </div>
+  </article>
+      <article class="restaurant-card" data-restaurant
+      data-name="Chishuru" data-neighbourhood="fitzrovia" data-cuisine="west-african" data-price="4"
+      data-moods="Date night|Special occasion" data-search="Chishuru Fitzrovia West African West African Adejoké Bakare draws on Yoruba, Igbo and Hausa cooking at this Fitzrovia restaurant. 3 Great Titchfield Street, London W1W 8AX Date night Special occasion">
+    <div class="restaurant-card__top">
+      <p class="restaurant-card__area"><a href="neighbourhoods/fitzrovia/">Fitzrovia</a>
+        <span aria-hidden="true">·</span> <a href="cuisine/west-african/">West African</a></p>
+      <span class="restaurant-card__price" aria-label="Special-occasion spend">££££</span>
+    </div>
+    <h3><a class="restaurant-card__name" href="restaurant/chishuru/">Chishuru</a></h3>
+    <p class="restaurant-card__description">Adejoké Bakare draws on Yoruba, Igbo and Hausa cooking at this Fitzrovia restaurant.</p>
+    <div class="restaurant-card__tags"><span class="restaurant-card__tag">Date night</span><span class="restaurant-card__tag">Special occasion</span></div>
+    <div class="restaurant-card__footer">
+      <p class="restaurant-card__note">Set aside an evening for the tasting menu.</p>
+      <a class="card-detail-button" href="restaurant/chishuru/" aria-label="View details for Chishuru">View details</a>
+    </div>
+  </article>
+      <article class="restaurant-card" data-restaurant
+      data-name="Café Cecilia" data-neighbourhood="hackney" data-cuisine="european" data-price="3"
+      data-moods="Date night|Solo-friendly|Special occasion" data-search="Café Cecilia Hackney Modern European Modern European A canal-side dining room with seasonal cooking shaped by chef Max Rocha’s Irish upbringing. 32 Andrews Road, London E8 4FX Date night Solo-friendly Special occasion">
+    <div class="restaurant-card__top">
+      <p class="restaurant-card__area"><a href="neighbourhoods/hackney/">Hackney</a>
+        <span aria-hidden="true">·</span> <a href="cuisine/european/">Modern European</a></p>
+      <span class="restaurant-card__price" aria-label="Higher spend">£££</span>
+    </div>
+    <h3><a class="restaurant-card__name" href="restaurant/cafe-cecilia/">Café Cecilia</a></h3>
+    <p class="restaurant-card__description">A canal-side dining room with seasonal cooking shaped by chef Max Rocha’s Irish upbringing.</p>
+    <div class="restaurant-card__tags"><span class="restaurant-card__tag">Date night</span><span class="restaurant-card__tag">Solo-friendly</span><span class="restaurant-card__tag">Special occasion</span></div>
+    <div class="restaurant-card__footer">
+      <p class="restaurant-card__note">Leave time for a long lunch.</p>
+      <a class="card-detail-button" href="restaurant/cafe-cecilia/" aria-label="View details for Café Cecilia">View details</a>
+    </div>
+  </article>
+      <article class="restaurant-card" data-restaurant
+      data-name="Kolae" data-neighbourhood="borough" data-cuisine="thai" data-price="2"
+      data-moods="Date night|Groups" data-search="Kolae Borough Thai Southern Thai A southern Thai grill in a former coach house beside Borough Market, with coconut marinades and cooking over coals. 6 Park Street, London SE1 9AB Date night Groups">
+    <div class="restaurant-card__top">
+      <p class="restaurant-card__area"><a href="neighbourhoods/borough/">Borough</a>
+        <span aria-hidden="true">·</span> <a href="cuisine/thai/">Southern Thai</a></p>
+      <span class="restaurant-card__price" aria-label="Moderate">££</span>
+    </div>
+    <h3><a class="restaurant-card__name" href="restaurant/kolae/">Kolae</a></h3>
+    <p class="restaurant-card__description">A southern Thai grill in a former coach house beside Borough Market, with coconut marinades and cooking over coals.</p>
+    <div class="restaurant-card__tags"><span class="restaurant-card__tag">Date night</span><span class="restaurant-card__tag">Groups</span></div>
+    <div class="restaurant-card__footer">
+      <p class="restaurant-card__note">Bring people who like to share.</p>
+      <a class="card-detail-button" href="restaurant/kolae/" aria-label="View details for Kolae">View details</a>
+    </div>
+  </article>
+      <article class="restaurant-card" data-restaurant
+      data-name="Brat" data-neighbourhood="shoreditch" data-cuisine="basque" data-price="3"
+      data-moods="Date night|Groups|Special occasion" data-search="Brat Shoreditch Basque Basque &amp; British Basque-influenced cooking over wood fire, with whole fish and generous plates at the centre of the table. First Floor, 4 Redchurch Street, London E1 6JL Date night Groups Special occasion">
+    <div class="restaurant-card__top">
+      <p class="restaurant-card__area"><a href="neighbourhoods/shoreditch/">Shoreditch</a>
+        <span aria-hidden="true">·</span> <a href="cuisine/basque/">Basque &amp; British</a></p>
+      <span class="restaurant-card__price" aria-label="Higher spend">£££</span>
+    </div>
+    <h3><a class="restaurant-card__name" href="restaurant/brat/">Brat</a></h3>
+    <p class="restaurant-card__description">Basque-influenced cooking over wood fire, with whole fish and generous plates at the centre of the table.</p>
+    <div class="restaurant-card__tags"><span class="restaurant-card__tag">Date night</span><span class="restaurant-card__tag">Groups</span><span class="restaurant-card__tag">Special occasion</span></div>
+    <div class="restaurant-card__footer">
+      <p class="restaurant-card__note">Try the whole fish if you’re sharing.</p>
+      <a class="card-detail-button" href="restaurant/brat/" aria-label="View details for Brat">View details</a>
+    </div>
+  </article>
+      <article class="restaurant-card" data-restaurant
+      data-name="Manteca" data-neighbourhood="shoreditch" data-cuisine="italian" data-price="3"
+      data-moods="Date night|Groups" data-search="Manteca Shoreditch Italian Italian House-made salumi, hand-rolled pasta and nose-to-tail cooking at a lively Italian-inspired kitchen. 49–51 Curtain Road, London EC2A 3PT Date night Groups">
+    <div class="restaurant-card__top">
+      <p class="restaurant-card__area"><a href="neighbourhoods/shoreditch/">Shoreditch</a>
+        <span aria-hidden="true">·</span> <a href="cuisine/italian/">Italian</a></p>
+      <span class="restaurant-card__price" aria-label="Higher spend">£££</span>
+    </div>
+    <h3><a class="restaurant-card__name" href="restaurant/manteca/">Manteca</a></h3>
+    <p class="restaurant-card__description">House-made salumi, hand-rolled pasta and nose-to-tail cooking at a lively Italian-inspired kitchen.</p>
+    <div class="restaurant-card__tags"><span class="restaurant-card__tag">Date night</span><span class="restaurant-card__tag">Groups</span></div>
+    <div class="restaurant-card__footer">
+      <p class="restaurant-card__note">Start with salumi, then share a few pastas.</p>
+      <a class="card-detail-button" href="restaurant/manteca/" aria-label="View details for Manteca">View details</a>
+    </div>
+  </article>
+      <article class="restaurant-card" data-restaurant
+      data-name="Berenjak" data-neighbourhood="soho" data-cuisine="persian" data-price="2"
+      data-moods="Date night|Groups" data-search="Berenjak Soho Persian Persian Persian kababs, warm breads and mazeh served in a small Soho room inspired by Tehran’s kabab houses. 27 Romilly Street, London W1D 5AL Date night Groups">
+    <div class="restaurant-card__top">
+      <p class="restaurant-card__area"><a href="neighbourhoods/soho/">Soho</a>
+        <span aria-hidden="true">·</span> <a href="cuisine/persian/">Persian</a></p>
+      <span class="restaurant-card__price" aria-label="Moderate">££</span>
+    </div>
+    <h3><a class="restaurant-card__name" href="restaurant/berenjak/">Berenjak</a></h3>
+    <p class="restaurant-card__description">Persian kababs, warm breads and mazeh served in a small Soho room inspired by Tehran’s kabab houses.</p>
+    <div class="restaurant-card__tags"><span class="restaurant-card__tag">Date night</span><span class="restaurant-card__tag">Groups</span></div>
+    <div class="restaurant-card__footer">
+      <p class="restaurant-card__note">Order a warm bread for the mazeh.</p>
+      <a class="card-detail-button" href="restaurant/berenjak/" aria-label="View details for Berenjak">View details</a>
+    </div>
+  </article>
+      <article class="restaurant-card" data-restaurant
+      data-name="Roti King" data-neighbourhood="euston" data-cuisine="malaysian" data-price="1"
+      data-moods="Quick bite|Solo-friendly" data-search="Roti King Euston Malaysian Malaysian A basement restaurant by Euston serving flaky roti canai, noodles and Malaysian curries. 40 Doric Way, London NW1 1LH Quick bite Solo-friendly">
+    <div class="restaurant-card__top">
+      <p class="restaurant-card__area"><a href="neighbourhoods/euston/">Euston</a>
+        <span aria-hidden="true">·</span> <a href="cuisine/malaysian/">Malaysian</a></p>
+      <span class="restaurant-card__price" aria-label="Inexpensive">£</span>
+    </div>
+    <h3><a class="restaurant-card__name" href="restaurant/roti-king/">Roti King</a></h3>
+    <p class="restaurant-card__description">A basement restaurant by Euston serving flaky roti canai, noodles and Malaysian curries.</p>
+    <div class="restaurant-card__tags"><span class="restaurant-card__tag">Quick bite</span><span class="restaurant-card__tag">Solo-friendly</span></div>
+    <div class="restaurant-card__footer">
+      <p class="restaurant-card__note">Start with roti canai and a curry.</p>
+      <a class="card-detail-button" href="restaurant/roti-king/" aria-label="View details for Roti King">View details</a>
+    </div>
+  </article>
+      <article class="restaurant-card" data-restaurant
+      data-name="Kiln" data-neighbourhood="soho" data-cuisine="thai" data-price="2"
+      data-moods="Date night|Quick bite|Solo-friendly" data-search="Kiln Soho Thai Thai Thai-influenced cooking from clay pots and open flames, with a narrow counter facing the kitchen. 58 Brewer Street, London W1F 9TL Date night Quick bite Solo-friendly">
+    <div class="restaurant-card__top">
+      <p class="restaurant-card__area"><a href="neighbourhoods/soho/">Soho</a>
+        <span aria-hidden="true">·</span> <a href="cuisine/thai/">Thai</a></p>
+      <span class="restaurant-card__price" aria-label="Moderate">££</span>
+    </div>
+    <h3><a class="restaurant-card__name" href="restaurant/kiln/">Kiln</a></h3>
+    <p class="restaurant-card__description">Thai-influenced cooking from clay pots and open flames, with a narrow counter facing the kitchen.</p>
+    <div class="restaurant-card__tags"><span class="restaurant-card__tag">Date night</span><span class="restaurant-card__tag">Quick bite</span><span class="restaurant-card__tag">Solo-friendly</span></div>
+    <div class="restaurant-card__footer">
+      <p class="restaurant-card__note">Try for a counter seat if you want to watch the kitchen.</p>
+      <a class="card-detail-button" href="restaurant/kiln/" aria-label="View details for Kiln">View details</a>
+    </div>
+  </article>
+      <article class="restaurant-card" data-restaurant
+      data-name="The Ledbury" data-neighbourhood="notting-hill" data-cuisine="british" data-price="4"
+      data-moods="Date night|Special occasion" data-search="The Ledbury Notting Hill British Modern British A modern British tasting-menu restaurant on Ledbury Road in Notting Hill. 127 Ledbury Road, London W11 2AQ Date night Special occasion">
+    <div class="restaurant-card__top">
+      <p class="restaurant-card__area"><a href="neighbourhoods/notting-hill/">Notting Hill</a>
+        <span aria-hidden="true">·</span> <a href="cuisine/british/">Modern British</a></p>
+      <span class="restaurant-card__price" aria-label="Special-occasion spend">££££</span>
+    </div>
+    <h3><a class="restaurant-card__name" href="restaurant/the-ledbury/">The Ledbury</a></h3>
+    <p class="restaurant-card__description">A modern British tasting-menu restaurant on Ledbury Road in Notting Hill.</p>
+    <div class="restaurant-card__tags"><span class="restaurant-card__tag">Date night</span><span class="restaurant-card__tag">Special occasion</span></div>
+    <div class="restaurant-card__footer">
+      <p class="restaurant-card__note">Choose it when you have the evening free for a tasting menu.</p>
+      <a class="card-detail-button" href="restaurant/the-ledbury/" aria-label="View details for The Ledbury">View details</a>
+    </div>
+  </article>
+      <article class="restaurant-card" data-restaurant
+      data-name="Akoko" data-neighbourhood="fitzrovia" data-cuisine="west-african" data-price="4"
+      data-moods="Date night|Special occasion" data-search="Akoko Fitzrovia West African West African A West African tasting-menu kitchen in Fitzrovia, with a shorter lunch menu alongside the full experience. 21 Berners Street, London W1T 3LP Date night Special occasion">
+    <div class="restaurant-card__top">
+      <p class="restaurant-card__area"><a href="neighbourhoods/fitzrovia/">Fitzrovia</a>
+        <span aria-hidden="true">·</span> <a href="cuisine/west-african/">West African</a></p>
+      <span class="restaurant-card__price" aria-label="Special-occasion spend">££££</span>
+    </div>
+    <h3><a class="restaurant-card__name" href="restaurant/akoko/">Akoko</a></h3>
+    <p class="restaurant-card__description">A West African tasting-menu kitchen in Fitzrovia, with a shorter lunch menu alongside the full experience.</p>
+    <div class="restaurant-card__tags"><span class="restaurant-card__tag">Date night</span><span class="restaurant-card__tag">Special occasion</span></div>
+    <div class="restaurant-card__footer">
+      <p class="restaurant-card__note">Look for the shorter menu if you’re making lunch plans.</p>
+      <a class="card-detail-button" href="restaurant/akoko/" aria-label="View details for Akoko">View details</a>
+    </div>
+  </article>
+      <article class="restaurant-card" data-restaurant
+      data-name="St. JOHN" data-neighbourhood="farringdon" data-cuisine="british" data-price="3"
+      data-moods="Groups|Solo-friendly|Special occasion" data-search="St. JOHN Farringdon British British The original St. JOHN serves seasonal British nose-to-tail cooking in a former Smithfield smokehouse. 26 St John Street, London EC1M 4AY Groups Solo-friendly Special occasion">
+    <div class="restaurant-card__top">
+      <p class="restaurant-card__area"><a href="neighbourhoods/farringdon/">Farringdon</a>
+        <span aria-hidden="true">·</span> <a href="cuisine/british/">British</a></p>
+      <span class="restaurant-card__price" aria-label="Higher spend">£££</span>
+    </div>
+    <h3><a class="restaurant-card__name" href="restaurant/st-john/">St. JOHN</a></h3>
+    <p class="restaurant-card__description">The original St. JOHN serves seasonal British nose-to-tail cooking in a former Smithfield smokehouse.</p>
+    <div class="restaurant-card__tags"><span class="restaurant-card__tag">Groups</span><span class="restaurant-card__tag">Solo-friendly</span><span class="restaurant-card__tag">Special occasion</span></div>
+    <div class="restaurant-card__footer">
+      <p class="restaurant-card__note">Check the day’s menu, which the kitchen writes twice daily.</p>
+      <a class="card-detail-button" href="restaurant/st-john/" aria-label="View details for St. JOHN">View details</a>
+    </div>
+  </article>
+      <article class="restaurant-card" data-restaurant
+      data-name="Koya Soho" data-neighbourhood="soho" data-cuisine="japanese" data-price="2"
+      data-moods="Quick bite|Solo-friendly" data-search="Koya Soho Soho Japanese Japanese udon A Frith Street noodle counter for handmade udon, dashi and rotating blackboard specials. 50 Frith Street, London W1D 4SQ Quick bite Solo-friendly">
+    <div class="restaurant-card__top">
+      <p class="restaurant-card__area"><a href="neighbourhoods/soho/">Soho</a>
+        <span aria-hidden="true">·</span> <a href="cuisine/japanese/">Japanese udon</a></p>
+      <span class="restaurant-card__price" aria-label="Moderate">££</span>
+    </div>
+    <h3><a class="restaurant-card__name" href="restaurant/koya-soho/">Koya Soho</a></h3>
+    <p class="restaurant-card__description">A Frith Street noodle counter for handmade udon, dashi and rotating blackboard specials.</p>
+    <div class="restaurant-card__tags"><span class="restaurant-card__tag">Quick bite</span><span class="restaurant-card__tag">Solo-friendly</span></div>
+    <div class="restaurant-card__footer">
+      <p class="restaurant-card__note">Order udon in hot broth or try the cold noodles with a hot dipping broth.</p>
+      <a class="card-detail-button" href="restaurant/koya-soho/" aria-label="View details for Koya Soho">View details</a>
+    </div>
+  </article>
+      <article class="restaurant-card" data-restaurant
+      data-name="Tonkotsu Soho" data-neighbourhood="soho" data-cuisine="japanese" data-price="2"
+      data-moods="Quick bite|Solo-friendly|Groups" data-search="Tonkotsu Soho Soho Japanese Japanese ramen A Dean Street ramen shop with house-made noodles and broths, gyoza and katsu curry. 63 Dean Street, London W1D 4QG Quick bite Solo-friendly Groups">
+    <div class="restaurant-card__top">
+      <p class="restaurant-card__area"><a href="neighbourhoods/soho/">Soho</a>
+        <span aria-hidden="true">·</span> <a href="cuisine/japanese/">Japanese ramen</a></p>
+      <span class="restaurant-card__price" aria-label="Moderate">££</span>
+    </div>
+    <h3><a class="restaurant-card__name" href="restaurant/tonkotsu-soho/">Tonkotsu Soho</a></h3>
+    <p class="restaurant-card__description">A Dean Street ramen shop with house-made noodles and broths, gyoza and katsu curry.</p>
+    <div class="restaurant-card__tags"><span class="restaurant-card__tag">Quick bite</span><span class="restaurant-card__tag">Solo-friendly</span><span class="restaurant-card__tag">Groups</span></div>
+    <div class="restaurant-card__footer">
+      <p class="restaurant-card__note">Start with ramen and a side of gyoza.</p>
+      <a class="card-detail-button" href="restaurant/tonkotsu-soho/" aria-label="View details for Tonkotsu Soho">View details</a>
+    </div>
+  </article>
+      <article class="restaurant-card" data-restaurant
+      data-name="Bubala Soho" data-neighbourhood="soho" data-cuisine="vegetarian" data-price="2"
+      data-moods="Date night|Groups" data-search="Bubala Soho Soho Vegetarian Vegetarian Middle Eastern A vegetarian Middle Eastern restaurant on Poland Street, with meat-free mezze and separate vegan menus. 15 Poland Street, London W1F 8PR Date night Groups">
+    <div class="restaurant-card__top">
+      <p class="restaurant-card__area"><a href="neighbourhoods/soho/">Soho</a>
+        <span aria-hidden="true">·</span> <a href="cuisine/vegetarian/">Vegetarian Middle Eastern</a></p>
+      <span class="restaurant-card__price" aria-label="Moderate">££</span>
+    </div>
+    <h3><a class="restaurant-card__name" href="restaurant/bubala-soho/">Bubala Soho</a></h3>
+    <p class="restaurant-card__description">A vegetarian Middle Eastern restaurant on Poland Street, with meat-free mezze and separate vegan menus.</p>
+    <div class="restaurant-card__tags"><span class="restaurant-card__tag">Date night</span><span class="restaurant-card__tag">Groups</span></div>
+    <div class="restaurant-card__footer">
+      <p class="restaurant-card__note">The weekday set lunch is a good introduction to the mezze.</p>
+      <a class="card-detail-button" href="restaurant/bubala-soho/" aria-label="View details for Bubala Soho">View details</a>
+    </div>
+  </article>
+      <article class="restaurant-card" data-restaurant
+      data-name="mallow" data-neighbourhood="borough" data-cuisine="vegetarian" data-price="2"
+      data-moods="Date night|Groups|Solo-friendly" data-search="mallow Borough Vegetarian Plant-based A fully plant-based restaurant on Cathedral Street, serving seasonal dishes beside Borough Market. 1 Cathedral Street, London SE1 9DE Date night Groups Solo-friendly">
+    <div class="restaurant-card__top">
+      <p class="restaurant-card__area"><a href="neighbourhoods/borough/">Borough</a>
+        <span aria-hidden="true">·</span> <a href="cuisine/vegetarian/">Plant-based</a></p>
+      <span class="restaurant-card__price" aria-label="Moderate">££</span>
+    </div>
+    <h3><a class="restaurant-card__name" href="restaurant/mallow-borough/">mallow</a></h3>
+    <p class="restaurant-card__description">A fully plant-based restaurant on Cathedral Street, serving seasonal dishes beside Borough Market.</p>
+    <div class="restaurant-card__tags"><span class="restaurant-card__tag">Date night</span><span class="restaurant-card__tag">Groups</span><span class="restaurant-card__tag">Solo-friendly</span></div>
+    <div class="restaurant-card__footer">
+      <p class="restaurant-card__note">Pair a meal here with a walk through the market.</p>
+      <a class="card-detail-button" href="restaurant/mallow-borough/" aria-label="View details for mallow">View details</a>
+    </div>
+  </article>
+    </div>
+    <div class="empty-state" data-empty-state hidden>
+      <p class="empty-state__title">No restaurants match your filters.</p>
+      <button type="button" class="button button--ink" data-clear-filters>Show all restaurants</button>
+    </div>
+  </div>
     </section>
 
     <section class="section neighbourhoods" id="neighbourhoods" aria-labelledby="neighbourhoods-title">
@@ -173,47 +406,99 @@
         </div>
 
         <div class="neighbourhood-grid reveal">
-          <button class="neighbourhood-card neighbourhood-card--wide" type="button" data-neighbourhood="Soho">
-            <span class="neighbourhood-card__count">03 places</span>
-            <span class="neighbourhood-card__name">Soho</span>
-            <span class="neighbourhood-card__note">Counters, late suppers, tiny rooms</span>
-          </button>
-          <button class="neighbourhood-card" type="button" data-neighbourhood="Shoreditch">
-            <span class="neighbourhood-card__count">02 places</span>
-            <span class="neighbourhood-card__name">Shoreditch</span>
-            <span class="neighbourhood-card__note">Wood fire and big shared plates</span>
-          </button>
-          <button class="neighbourhood-card" type="button" data-neighbourhood="Fitzrovia">
-            <span class="neighbourhood-card__count">02 places</span>
-            <span class="neighbourhood-card__name">Fitzrovia</span>
-            <span class="neighbourhood-card__note">Destination cooking, tucked away</span>
-          </button>
-          <button class="neighbourhood-card neighbourhood-card--lime" type="button" data-neighbourhood="Hackney">
-            <span class="neighbourhood-card__count">01 place</span>
-            <span class="neighbourhood-card__name">Hackney</span>
-            <span class="neighbourhood-card__note">The long lunch lives here</span>
-          </button>
-          <button class="neighbourhood-card" type="button" data-neighbourhood="Borough">
-            <span class="neighbourhood-card__count">01 place</span>
-            <span class="neighbourhood-card__name">Borough</span>
-            <span class="neighbourhood-card__note">Market energy, serious kitchens</span>
-          </button>
-          <button class="neighbourhood-card" type="button" data-neighbourhood="Euston">
-            <span class="neighbourhood-card__count">01 place</span>
-            <span class="neighbourhood-card__name">Euston</span>
-            <span class="neighbourhood-card__note">Fast, fragrant and worth the queue</span>
-          </button>
-          <button class="neighbourhood-card" type="button" data-neighbourhood="Notting Hill">
-            <span class="neighbourhood-card__count">01 place</span>
-            <span class="neighbourhood-card__name">Notting Hill</span>
-            <span class="neighbourhood-card__note">Save it for something special</span>
-          </button>
-          <button class="neighbourhood-card neighbourhood-card--farringdon" type="button" data-neighbourhood="Farringdon">
-            <span class="neighbourhood-card__count">01 place</span>
-            <span class="neighbourhood-card__name">Farringdon</span>
-            <span class="neighbourhood-card__note">London classics, done directly</span>
-          </button>
+          <a class="neighbourhood-card neighbourhood-card--wide" href="neighbourhoods/soho/">
+      <span class="neighbourhood-card__count">6 restaurants</span>
+      <span class="neighbourhood-card__name">Soho</span>
+      <span class="neighbourhood-card__note">Noodle counters, late suppers and small rooms</span>
+    </a>
+    <a class="neighbourhood-card" href="neighbourhoods/shoreditch/">
+      <span class="neighbourhood-card__count">2 restaurants</span>
+      <span class="neighbourhood-card__name">Shoreditch</span>
+      <span class="neighbourhood-card__note">Wood fire and big shared plates</span>
+    </a>
+    <a class="neighbourhood-card" href="neighbourhoods/fitzrovia/">
+      <span class="neighbourhood-card__count">2 restaurants</span>
+      <span class="neighbourhood-card__name">Fitzrovia</span>
+      <span class="neighbourhood-card__note">West African tasting menus</span>
+    </a>
+    <a class="neighbourhood-card neighbourhood-card--lime" href="neighbourhoods/hackney/">
+      <span class="neighbourhood-card__count">1 restaurant</span>
+      <span class="neighbourhood-card__name">Hackney</span>
+      <span class="neighbourhood-card__note">Lunch by the canal</span>
+    </a>
+    <a class="neighbourhood-card" href="neighbourhoods/borough/">
+      <span class="neighbourhood-card__count">2 restaurants</span>
+      <span class="neighbourhood-card__name">Borough</span>
+      <span class="neighbourhood-card__note">Market energy, serious kitchens</span>
+    </a>
+    <a class="neighbourhood-card" href="neighbourhoods/euston/">
+      <span class="neighbourhood-card__count">1 restaurant</span>
+      <span class="neighbourhood-card__name">Euston</span>
+      <span class="neighbourhood-card__note">A quick stop for flaky roti</span>
+    </a>
+    <a class="neighbourhood-card" href="neighbourhoods/notting-hill/">
+      <span class="neighbourhood-card__count">1 restaurant</span>
+      <span class="neighbourhood-card__name">Notting Hill</span>
+      <span class="neighbourhood-card__note">A table for a special occasion</span>
+    </a>
+    <a class="neighbourhood-card neighbourhood-card--farringdon" href="neighbourhoods/farringdon/">
+      <span class="neighbourhood-card__count">1 restaurant</span>
+      <span class="neighbourhood-card__name">Farringdon</span>
+      <span class="neighbourhood-card__note">A Smithfield dining institution</span>
+    </a>
         </div>
+      </div>
+    </section>
+
+    <section class="section home-cuisines shell" id="cuisines" aria-labelledby="cuisines-title">
+      <div class="section-heading reveal">
+        <div>
+          <p class="eyebrow"><span></span>Across London</p>
+          <h2 id="cuisines-title">Browse by cuisine</h2>
+        </div>
+        <p>Choose a cuisine to see the restaurants in our guide and where to find them.</p>
+      </div>
+      <div class="cuisine-grid reveal">
+        <a class="cuisine-card" href="cuisine/basque/">
+      <span>Basque</span>
+      <span>2 restaurants</span>
+    </a>
+    <a class="cuisine-card" href="cuisine/british/">
+      <span>British</span>
+      <span>2 restaurants</span>
+    </a>
+    <a class="cuisine-card" href="cuisine/italian/">
+      <span>Italian</span>
+      <span>1 restaurant</span>
+    </a>
+    <a class="cuisine-card" href="cuisine/japanese/">
+      <span>Japanese</span>
+      <span>2 restaurants</span>
+    </a>
+    <a class="cuisine-card" href="cuisine/malaysian/">
+      <span>Malaysian</span>
+      <span>1 restaurant</span>
+    </a>
+    <a class="cuisine-card" href="cuisine/european/">
+      <span>Modern European</span>
+      <span>1 restaurant</span>
+    </a>
+    <a class="cuisine-card" href="cuisine/persian/">
+      <span>Persian</span>
+      <span>1 restaurant</span>
+    </a>
+    <a class="cuisine-card" href="cuisine/thai/">
+      <span>Thai</span>
+      <span>2 restaurants</span>
+    </a>
+    <a class="cuisine-card cuisine-card--lime" href="cuisine/vegetarian/">
+      <span>Vegetarian</span>
+      <span>2 restaurants</span>
+    </a>
+    <a class="cuisine-card" href="cuisine/west-african/">
+      <span>West African</span>
+      <span>2 restaurants</span>
+    </a>
       </div>
     </section>
 
@@ -233,7 +518,7 @@
             <h3>Counter seats and fast suppers</h3>
             <p>For solo lunches, pre-train dinners and evenings when booking ahead never happened.</p>
           </div>
-          <button type="button" class="guide-link" data-guide-mood="Quick bite">Show quick-bite picks</button>
+          <button type="button" class="guide-link" data-enhanced hidden data-guide-mood="Quick bite">Show quick-bite picks</button>
         </article>
         <article class="guide-card guide-card--cream">
           <div>
@@ -241,7 +526,7 @@
             <h3>Date-night rooms with real atmosphere</h3>
             <p>Low light, shareable plates and enough energy to rescue a quiet patch in the conversation.</p>
           </div>
-          <button type="button" class="guide-link" data-guide-mood="Date night">Show date-night picks</button>
+          <button type="button" class="guide-link" data-enhanced hidden data-guide-mood="Date night">Show date-night picks</button>
         </article>
         <article class="guide-card guide-card--ink">
           <div>
@@ -249,7 +534,7 @@
             <h3>Restaurants for the big occasions</h3>
             <p>Milestone menus and dining rooms that make arriving feel like part of the evening.</p>
           </div>
-          <button type="button" class="guide-link" data-guide-mood="Special occasion">Show special-occasion picks</button>
+          <button type="button" class="guide-link" data-enhanced hidden data-guide-mood="Special occasion">Show special-occasion picks</button>
         </article>
       </div>
     </section>
@@ -261,7 +546,7 @@
           <h2 id="method-title">No mystery maths. Just a useful point of view.</h2>
         </div>
         <div class="method-copy reveal">
-          <p class="method-lead">The London Table is an editorial prototype: a focused opening collection rather than an exhaustive database.</p>
+          <p class="method-lead">The London Table collects restaurants with a distinct point of view and a reason to visit.</p>
           <div class="method-points">
             <article><h3>Distinct cooking</h3><p>Each pick has a clear identity—something that makes the meal feel particular to that room.</p></article>
             <article><h3>City-wide usefulness</h3><p>The mix spans budgets, neighbourhoods and moods, so the guide works for ordinary Tuesdays as well as milestones.</p></article>
@@ -287,11 +572,11 @@
         </details>
         <details>
           <summary>What do the price symbols mean?</summary>
-          <p>They are broad meal-price bands, not promises: £ is an inexpensive meal, ££ is moderate, £££ is a bigger night out, and ££££ usually means a tasting menu or special-occasion spend. Drinks and service can shift the final bill.</p>
+          <p>£ means an inexpensive meal, ££ is moderate, £££ is a bigger night out and ££££ usually means a tasting menu or special-occasion spend. Drinks and service can shift the final bill.</p>
         </details>
         <details>
           <summary>Does the guide list opening hours?</summary>
-          <p>No. Hours, menus and availability change too often to present them here as live data. Use each card's official website link before travelling.</p>
+          <p>Some profiles show regular hours published by the restaurant. Check the venue’s website before travelling, especially on holidays.</p>
         </details>
       </div>
     </section>
@@ -308,46 +593,32 @@
             <input id="newsletterEmail" type="email" required autocomplete="email" placeholder="you@example.com">
             <button class="button button--ink" type="submit">Join the list</button>
           </div>
-          <p id="newsletterMessage" class="newsletter-message" aria-live="polite">Prototype form—no email will be stored.</p>
+          <p id="newsletterMessage" class="newsletter-message" aria-live="polite">Demo signup. Email addresses are discarded.</p>
         </form>
       </div>
     </section>
   </main>
 
+
   <footer class="site-footer">
     <div class="shell footer-grid">
       <div>
-        <a class="brand brand--footer" href="#top"><span class="brand-mark" aria-hidden="true">LT</span><span class="brand-name">The London Table</span></a>
+        <a class="brand brand--footer" href="./"><span class="brand-mark" aria-hidden="true">LT</span><span class="brand-name">The London Table</span></a>
         <p>A focused way to find your next London meal.</p>
       </div>
       <div class="footer-links">
-        <div><p>Explore</p><a href="#directory">Restaurants</a><a href="#neighbourhoods">Neighbourhoods</a><a href="#guides">Mini guides</a></div>
-        <div><p>About</p><a href="#method">Method</a><a href="#faq-title">Questions</a><a href="mailto:hello@example.com">Contact</a></div>
+        <div><p>Explore</p>
+    <a href="#directory">Restaurants</a>
+    <a href="#neighbourhoods">Neighbourhoods</a>
+    <a href="#cuisines">Cuisines</a>
+    <a href="#guides">Mini guides</a></div>
+        <div><p>About</p><a href="#method">How it works</a><a href="#faq-title">Dining questions</a></div>
       </div>
     </div>
     <div class="shell footer-bottom">
-      <p>© <span id="year"></span> The London Table. Built as an editorial directory concept.</p>
+      <p>© <span id="year">2026</span> The London Table.</p>
       <a href="#top">Back to top</a>
     </div>
   </footer>
-
-  <dialog class="restaurant-dialog" id="restaurantDialog" aria-labelledby="dialogTitle">
-    <button class="dialog-close" id="dialogClose" type="button" aria-label="Close restaurant details">×</button>
-    <div class="dialog-rank" id="dialogRank"></div>
-    <p class="dialog-kicker" id="dialogKicker"></p>
-    <h2 id="dialogTitle"></h2>
-    <p class="dialog-description" id="dialogDescription"></p>
-    <dl class="dialog-meta">
-      <div><dt>Neighbourhood</dt><dd id="dialogArea"></dd></div>
-      <div><dt>Cuisine</dt><dd id="dialogCuisine"></dd></div>
-      <div><dt>Price</dt><dd id="dialogPrice"></dd></div>
-      <div><dt>Good for</dt><dd id="dialogVibes"></dd></div>
-    </dl>
-    <div class="dialog-address"><span>Find it</span><p id="dialogAddress"></p></div>
-    <div class="dialog-actions">
-      <a class="button button--coral" id="dialogWebsite" target="_blank" rel="noopener">Visit official website</a>
-      <a class="text-link" id="dialogMap" target="_blank" rel="noopener">Open in Maps</a>
-    </div>
-  </dialog>
 </body>
 </html>
