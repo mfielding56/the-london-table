@@ -267,3 +267,8 @@
   .restaurant-card, .restaurant-grid--compact .restaurant-card { min-height: 245px; padding: 20px; }
   .restaurant-card__footer { align-items: baseline; flex-wrap: wrap; gap: 10px 16px; }
 }
+
+/* Homepage: compact list of the neighbourhoods beyond the featured cards */
+.home-more-areas { margin-top: 36px; }
+.home-more-areas h3 { margin: 0 0 16px; color: var(--cream); font-size: 1.25rem; }
+.home-more-areas .browse-links a { color: var(--ink); }

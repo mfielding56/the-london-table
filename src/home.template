@@ -6,7 +6,7 @@
       <div class="hero-scrim" aria-hidden="true"></div>
       <div class="shell hero-inner">
         <div class="hero-copy reveal">
-          <p class="eyebrow eyebrow--light"><span></span>A hand-picked way around London</p>
+          <p class="eyebrow eyebrow--light"><span></span>An independent way around London</p>
           <h1 id="hero-title">Find a table worth crossing town for.</h1>
           <p class="hero-intro">Search London restaurants by neighbourhood, cuisine, price or the kind of night you have in mind.</p>
           <div class="hero-actions">
@@ -37,10 +37,10 @@
     <section class="section directory shell" id="directory" aria-labelledby="directory-title">
       <div class="section-heading reveal">
         <div>
-          <p class="eyebrow"><span></span>The opening collection</p>
+          <p class="eyebrow"><span></span>Start here</p>
           <h2 id="directory-title">London restaurants to know</h2>
         </div>
-        <p>This list is deliberately small: distinct rooms and memorable cooking, from a walk-in roti to a full tasting menu.</p>
+        <p>Our editors’ picks and the highest-rated places in the guide. Browse by neighbourhood or cuisine below to see all {{restaurantCount}} restaurants.</p>
       </div>
 
       {{restaurantDirectory}}
@@ -59,6 +59,7 @@
         <div class="neighbourhood-grid reveal">
           {{neighbourhoodCards}}
         </div>
+        {{moreNeighbourhoods}}
       </div>
     </section>
 
@@ -116,12 +117,12 @@
       <div class="shell method-grid">
         <div class="method-statement reveal">
           <p class="eyebrow eyebrow--light"><span></span>How the list works</p>
-          <h2 id="method-title">No mystery maths. Just a useful point of view.</h2>
+          <h2 id="method-title">No paid rankings. Just a useful shortlist.</h2>
         </div>
         <div class="method-copy reveal">
-          <p class="method-lead">The London Table collects restaurants with a distinct point of view and a reason to visit.</p>
+          <p class="method-lead">The London Table combines a handful of editors’ picks with London’s most consistently well-reviewed independent restaurants.</p>
           <div class="method-points">
-            <article><h3>Distinct cooking</h3><p>Each pick has a clear identity—something that makes the meal feel particular to that room.</p></article>
+            <article><h3>Rated by diners</h3><p>Beyond our editors’ picks, places are ordered by rating and number of reviews, so a long track record counts for more than a handful of perfect scores.</p></article><article><h3>No fast-food chains</h3><p>We leave out fast-food, coffee and casual-dining chains. Small restaurant groups with a strong reputation can stay in.</p></article>
             <article><h3>City-wide usefulness</h3><p>The mix spans budgets, neighbourhoods and moods, so the guide works for ordinary Tuesdays as well as milestones.</p></article>
             <article><h3>Nothing bought</h3><p>There are no paid rankings. Restaurant details can change, so confirm menus, hours and bookings with the venue.</p></article>
           </div>

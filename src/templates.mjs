@@ -1,6 +1,6 @@
 import { cuisines, images, neighbourhoods } from "./directory.mjs";
 
-export const siteUrl = "https://mfielding56.github.io/the-london-table/";
+export const siteUrl = "https://bestrestaurantsinlondon.co.uk/";
 export const areaPath = (area) => `neighbourhoods/${area}/`;
 export const cuisinePath = (cuisine) => `cuisine/${cuisine}/`;
 export const pairPath = (area, cuisine) => `${areaPath(area)}${cuisine}/`;
@@ -15,6 +15,11 @@ export function escapeHtml(text) {
 }
 
 const e = escapeHtml;
+// "020 3478 6726" or "+44 20 3478 6726" -> "+442034786726"
+const telLink = (phone) => {
+  const digits = phone.replace(/[^\d+]/g, "");
+  return digits.startsWith("+") ? digits : digits.startsWith("0") ? "+44" + digits.slice(1) : "+" + digits;
+};
 const priceLabels = ["", "Inexpensive", "Moderate", "Higher spend", "Special-occasion spend"];
 const priceSymbols = (price) => "£".repeat(price);
 const moods = ["Date night", "Groups", "Quick bite", "Solo-friendly", "Special occasion"];
@@ -115,23 +120,23 @@ function editorialImage(base, key) {
 }
 
 function restaurantCard(restaurant, base, compact) {
-  const { name, area, cuisine, style, price, vibes, description, address, note } = restaurant;
+  const { name, area, cuisine, style, price, vibes = [], description, address, note } = restaurant;
   const areaName = neighbourhoods[area].name;
   const searchText = [name, areaName, cuisines[cuisine].name, style, description, address, ...vibes].join(" ");
   const detailsPath = base + restaurantPath(restaurant);
   return `<article class="restaurant-card${compact ? " restaurant-card--compact" : ""}" data-restaurant
-      data-name="${e(name)}" data-neighbourhood="${area}" data-cuisine="${cuisine}" data-price="${price}"
+      data-name="${e(name)}" data-neighbourhood="${area}" data-cuisine="${cuisine}" data-price="${price ?? ""}"
       data-moods="${e(vibes.join("|"))}" data-search="${e(searchText)}">
     <div class="restaurant-card__top">
       <p class="restaurant-card__area"><a href="${base}${areaPath(area)}">${e(areaName)}</a>
         <span aria-hidden="true">·</span> <a href="${base}${cuisinePath(cuisine)}">${e(style)}</a></p>
-      <span class="restaurant-card__price" aria-label="${priceLabels[price]}">${priceSymbols(price)}</span>
+      ${price ? `<span class="restaurant-card__price" aria-label="${priceLabels[price]}">${priceSymbols(price)}</span>` : ""}
     </div>
     <h3><a class="restaurant-card__name" href="${detailsPath}">${e(name)}</a></h3>
     <p class="restaurant-card__description">${e(description)}</p>
-    <div class="restaurant-card__tags">${vibes.map((vibe) => `<span class="restaurant-card__tag">${e(vibe)}</span>`).join("")}</div>
+    ${vibes.length ? `<div class="restaurant-card__tags">${vibes.map((vibe) => `<span class="restaurant-card__tag">${e(vibe)}</span>`).join("")}</div>` : ""}
     <div class="restaurant-card__footer">
-      ${compact
+      ${compact || !note
         ? `<p class="restaurant-card__address">${e(address)}</p>`
         : `<p class="restaurant-card__note">${e(note)}</p>`}
       <a class="card-detail-button" href="${detailsPath}" aria-label="View details for ${e(name)}">View details</a>
@@ -159,8 +164,8 @@ export function restaurantDirectory(items, base, { full = false } = {}) {
     return `<div class="restaurant-grid restaurant-grid--compact">${restaurantCard(items[0], base, true)}</div>`;
   }
   const placeLabel = countLabel(items.length, "restaurant");
-  const prices = [...new Set(items.map(({ price }) => price))].sort((a, b) => a - b);
-  const showPrice = full || prices.length > 1;
+  const prices = [...new Set(items.map(({ price }) => price).filter(Boolean))].sort((a, b) => a - b);
+  const showPrice = prices.length > 1 && prices.length === new Set(items.map(({ price }) => price)).size;
   const priceField = showPrice
     ? selectField("price", "Price", [["", "Any price"], ...prices.map((price) => [price, priceSymbols(price)])], "select-wrap--small")
     : "";
@@ -260,7 +265,7 @@ export function archivePage({ path, type, title, description, breadcrumb, imageK
 }
 
 export function restaurantPage(restaurant, related, browseLinks) {
-  const { name, area, cuisine, style, price, description, vibes, note, address, website, phone, hours, hoursLabel, visit } = restaurant;
+  const { name, area, cuisine, style, price, description, vibes = [], note, address, website, phone, hours, hoursLabel, visit, access = [], lat, lng } = restaurant;
   const path = restaurantPath(restaurant);
   const base = basePath(path);
   const areaName = neighbourhoods[area].name;
@@ -272,11 +277,12 @@ export function restaurantPage(restaurant, related, browseLinks) {
     name,
     description,
     url: siteUrl + path,
-    sameAs: website,
+    ...(website ? { sameAs: website } : {}),
     servesCuisine: style,
-    priceRange: priceSymbols(price),
+    ...(price ? { priceRange: priceSymbols(price) } : {}),
     address: { "@type": "PostalAddress", streetAddress: address, addressLocality: "London", addressCountry: "GB" },
-    ...(phone ? { telephone: "+44" + phone.replace(/\s/g, "").slice(1) } : {})
+    ...(lat ? { geo: { "@type": "GeoCoordinates", latitude: lat, longitude: lng } } : {}),
+    ...(phone ? { telephone: telLink(phone) } : {})
   };
   const main = `<main id="main-content">
     ${breadcrumbs(base, [{ label: areaName, path: areaPath(area) }, { label: name }])}
@@ -286,7 +292,7 @@ export function restaurantPage(restaurant, related, browseLinks) {
         <h1 id="page-title">${e(name)}</h1>
         <p class="profile-hero__description">${e(description)}</p>
         <div class="profile-hero__actions">
-          <a class="button button--light" href="${e(website)}">Official website</a>
+          ${website ? `<a class="button button--light" href="${e(website)}" rel="nofollow">Official website</a>` : ""}
           <a class="button button--outline-light" href="${e(directions)}">Directions</a>
         </div>
       </div>
@@ -296,23 +302,28 @@ export function restaurantPage(restaurant, related, browseLinks) {
     <div class="shell profile-content">
       <div class="profile-columns">
         <section class="profile-note" aria-labelledby="profile-note-title">
-          <h2 id="profile-note-title">Editor’s tip</h2>
-          <p>${e(note)}</p>
+          <h2 id="profile-note-title">${note ? "Editor’s tip" : "At a glance"}</h2>
+          ${note ? `<p>${e(note)}</p>` : ""}
           <dl class="profile-facts">
-            <div><dt>Price band</dt><dd>${priceSymbols(price)} <span>· ${priceLabels[price]}</span></dd></div>
-            <div><dt>Good for</dt><dd>${vibes.map(e).join(" · ")}</dd></div>
+            <div><dt>Cuisine</dt><dd><a href="${base}${cuisinePath(cuisine)}">${e(cuisines[cuisine].name)}</a></dd></div>
+            <div><dt>Neighbourhood</dt><dd><a href="${base}${areaPath(area)}">${e(areaName)}</a></dd></div>
+            ${price ? `<div><dt>Price band</dt><dd>${priceSymbols(price)} <span>· ${priceLabels[price]}</span></dd></div>` : ""}
+            ${vibes.length ? `<div><dt>Good for</dt><dd>${vibes.map(e).join(" · ")}</dd></div>` : ""}
+            ${access.length ? `<div><dt>Accessibility</dt><dd>${access.map(e).join(" · ")}</dd></div>` : ""}
           </dl>
         </section>
         <section class="visit-card" aria-labelledby="visit-title">
           <h2 id="visit-title">Plan your visit</h2>
           <address>${e(address)}</address>
-          ${phone ? `<a class="visit-card__phone" href="tel:+44${phone.replace(/\s/g, "").slice(1)}">${e(phone)}</a>` : ""}
+          ${phone ? `<a class="visit-card__phone" href="tel:${telLink(phone)}">${e(phone)}</a>` : ""}
           ${visit ? `<p>${e(visit)}</p>` : ""}
           ${hours ? `<div class="visit-hours">
             <h3>${e(hoursLabel ?? "Regular opening hours")}</h3>
             <dl>${hours.map(([day, times]) => `<div><dt>${e(day)}</dt><dd>${e(times)}</dd></div>`).join("")}</dl>
           </div>` : ""}
-          <p class="visit-card__small">Check the <a href="${e(website)}">restaurant’s website</a> for current hours, menus and booking details.</p>
+          <p class="visit-card__small">${website
+            ? `Check the <a href="${e(website)}" rel="nofollow">restaurant’s website</a> for current hours, menus and booking details.`
+            : "Hours and details can change, so check with the restaurant before you go."}</p>
         </section>
       </div>
       ${related.length ? `<section class="related-restaurants" aria-labelledby="related-title">

@@ -8,6 +8,18 @@ Edit restaurants, neighbourhoods and cuisines in `src/directory.mjs`. The shared
 
 Run `node src/build.mjs` from the repository root to regenerate the pages and sitemap, then commit the generated files alongside the source changes.
 
+## Google Maps restaurants
+
+Most restaurants come from Google Maps data collected through SerpAPI (see `research/london-restaurants-2026-12` in the Work folder). `python scripts/import_maps.py` turns that data into `src/data/maps.json`, which `src/directory.mjs` merges with the hand-written entries. Hand-written restaurants keep their editor's notes, price bands and "good for" tags, and they always appear first.
+
+- **Neighbourhood:** the nearest named neighbourhood within its radius. Otherwise the London borough, looked up from the postcode on postcodes.io.
+- **Cuisine:** taken from the Google type. Generic types fall back to the cuisine search the place was found by, then to "Modern & international".
+- **Descriptions:** factual sentences built from the data, covering street, area, opening days and accessibility. No Google review text is used.
+- **Order:** a Bayesian rating score, so 4.8 from 5,000 reviews outranks 5.0 from 12.
+- **Chains:** fast-food and casual-dining chains are removed in the research step. Acclaimed multi-site groups stay in.
+
+Neighbourhood × cuisine pages are built only when they hold at least 3 restaurants (`MIN_PAIR` in `src/build.mjs`). The homepage shows the top 60 (`HOME_SHORTLIST`) and 12 neighbourhood cards (`HOME_AREA_CARDS`). The build does not delete old pages, so clear `restaurant/`, `cuisine/` and `neighbourhoods/` before a full rebuild.
+
 ## Editorial imagery
 
 The built-in ImageGen tool generated the following editorial images. Each is labelled on the site.

@@ -14,6 +14,46 @@ const cuisineKeys = Object.keys(cuisines).sort(
 const byArea = (area) => restaurants.filter((restaurant) => restaurant.area === area);
 const byCuisine = (cuisine) => restaurants.filter((restaurant) => restaurant.cuisine === cuisine);
 const byPair = (area, cuisine) => byArea(area).filter((restaurant) => restaurant.cuisine === cuisine);
+// Neighbourhood x cuisine pages need at least this many restaurants (avoids thin pages)
+const MIN_PAIR = 3;
+const HOME_SHORTLIST = 60;
+const HOME_AREA_CARDS = 12;
+const hasPair = (area, cuisine) => byPair(area, cuisine).length >= MIN_PAIR;
+
+// Data-driven intro copy, so every guide page describes what is actually on it
+const listNames = (names) => names.length > 1 ? names.slice(0, -1).join(", ") + " and " + names.at(-1) : names[0] ?? "";
+const topNames = (items, n = 3) => listNames(items.slice(0, n).map((item) => item.name));
+// Generic styles read lower-case mid-sentence; national cuisines keep their capital
+const lowerFirst = new Set(["cafes", "pubs-bars", "contemporary", "burgers-bbq", "fine-dining", "pizza", "seafood", "steak", "vegetarian", "european"]);
+const inSentence = (k) => lowerFirst.has(k) ? cuisines[k].name[0].toLowerCase() + cuisines[k].name.slice(1) : cuisines[k].name;
+const inArea = (name) => (name === "City of London" ? "the City of London" : name);
+function topBy(items, key, label, n = 3) {
+  const counts = new Map();
+  for (const item of items) counts.set(item[key], (counts.get(item[key]) ?? 0) + 1);
+  return [...counts].sort((a, b) => b[1] - a[1]).slice(0, n).map(([k]) => label(k));
+}
+function areaIntro(area) {
+  const items = byArea(area);
+  const name = inArea(neighbourhoods[area].name);
+  const styles = topBy(items, "cuisine", inSentence);
+  return items.length === 1
+    ? items[0].description
+    : `Our guide lists ${countLabel(items.length, "place")} to eat in ${name}, with ${listNames(styles)} the most common styles. Highly rated picks include ${topNames(items)}.`;
+}
+function areaNote(area) {
+  const text = listNames(topBy(byArea(area), "cuisine", inSentence, 2)) + " lead the list";
+  return text[0].toUpperCase() + text.slice(1);
+}
+function cuisineIntro(cuisine) {
+  const items = byCuisine(cuisine);
+  const where = topBy(items, "area", (k) => inArea(neighbourhoods[k].name));
+  return `Our ${cuisines[cuisine].name} guide covers ${countLabel(items.length, "place")} across London, with the most in ${listNames(where)}. Highly rated picks include ${topNames(items)}.`;
+}
+function pairIntro(area, cuisine) {
+  const items = byPair(area, cuisine);
+  return `Our guide lists ${items.length} ${cuisines[cuisine].name} places in ${inArea(neighbourhoods[area].name)}, including ${topNames(items)}.`;
+}
+for (const area of areaKeys) neighbourhoods[area].note ??= areaNote(area);
 
 const pages = new Map();
 function addPage(path, html) {
@@ -21,13 +61,25 @@ function addPage(path, html) {
   pages.set(path, html);
 }
 
+// Named neighbourhoods first (largest first), then boroughs
+const areaOrder = [...areaKeys].sort((a, b) =>
+  Number(neighbourhoods[a].kind === "borough") - Number(neighbourhoods[b].kind === "borough")
+  || byArea(b).length - byArea(a).length);
+
 const homeTemplate = await readFile(new URL("home.template", import.meta.url), "utf8");
 const homeParts = {
   restaurantCount: restaurants.length,
   areaCount: areaKeys.length,
   cuisineCount: cuisineKeys.length,
-  restaurantDirectory: restaurantDirectory(restaurants, "", { full: true }),
-  neighbourhoodCards: homeNeighbourhoodCards(areaKeys, byArea),
+  restaurantDirectory: restaurantDirectory(restaurants.slice(0, HOME_SHORTLIST), "", { full: true }),
+  neighbourhoodCards: homeNeighbourhoodCards(areaOrder.slice(0, HOME_AREA_CARDS), byArea),
+  moreNeighbourhoods: `<div class="home-more-areas">
+          <h3>More neighbourhoods and boroughs</h3>
+          <ul class="browse-links">
+            ${areaOrder.slice(HOME_AREA_CARDS).sort((a, b) => neighbourhoods[a].name.localeCompare(neighbourhoods[b].name, "en-GB"))
+              .map((area) => `<li><a href="${areaPath(area)}"><span>${escapeHtml(neighbourhoods[area].name)}</span><span class="browse-links__count" aria-label="${countLabel(byArea(area).length, "restaurant")}">${byArea(area).length}</span></a></li>`).join("\n            ")}
+          </ul>
+        </div>`,
   cuisineCards: homeCuisineCards(cuisineKeys, byCuisine)
 };
 const home = homeTemplate.replace(/\{\{(\w+)\}\}/g, (_, key) => {
@@ -46,7 +98,7 @@ for (const [area, neighbourhood] of Object.entries(neighbourhoods)) {
   const items = byArea(area);
   const path = areaPath(area);
   const base = basePath(path);
-  const availableCuisines = cuisineKeys.filter((cuisine) => byPair(area, cuisine).length);
+  const availableCuisines = cuisineKeys.filter((cuisine) => hasPair(area, cuisine));
   const cuisineLinks = availableCuisines.map((cuisine) => ({
     label: cuisines[cuisine].name,
     path: pairPath(area, cuisine),
@@ -60,10 +112,10 @@ for (const [area, neighbourhood] of Object.entries(neighbourhoods)) {
   addPage(path, archivePage({
     path, type: "neighbourhood",
     title: "Restaurants in " + neighbourhood.name,
-    description: neighbourhood.description,
+    description: areaIntro(area),
     breadcrumb: [{ label: "Neighbourhoods", path: "#neighbourhoods" }, { label: neighbourhood.name }],
     imageKey: neighbourhood.image,
-    stats: [[items.length, "restaurant"], [availableCuisines.length, "cuisine"]],
+    stats: [[items.length, "restaurant"], [new Set(items.map((item) => item.cuisine)).size, "cuisine"]],
     heading: "Where to eat in " + neighbourhood.name,
     items,
     before: linkGroup("Browse " + neighbourhood.name + " by cuisine", cuisineLinks, base),
@@ -74,11 +126,9 @@ for (const [area, neighbourhood] of Object.entries(neighbourhoods)) {
     const matched = byPair(area, cuisine);
     const pair = pairPath(area, cuisine);
     const food = cuisines[cuisine];
-    const description = matched.length > 1
-      ? food.description
-      : matched[0].description;
+    const description = pairIntro(area, cuisine);
     const outsideAreaLinks = areaKeys
-      .filter((other) => other !== area && byPair(other, cuisine).length)
+      .filter((other) => other !== area && hasPair(other, cuisine))
       .map((other) => ({ label: neighbourhoods[other].name, path: pairPath(other, cuisine), count: byPair(other, cuisine).length }));
     addPage(pair, archivePage({
       path: pair, type: "intersection",
@@ -105,7 +155,8 @@ for (const [cuisine, food] of Object.entries(cuisines)) {
   const path = cuisinePath(cuisine);
   const base = basePath(path);
   const areas = areaKeys.filter((area) => byPair(area, cuisine).length);
-  const areaLinks = areas.map((area) => ({
+  const pairAreas = areas.filter((area) => hasPair(area, cuisine));
+  const areaLinks = pairAreas.map((area) => ({
     label: neighbourhoods[area].name,
     path: pairPath(area, cuisine),
     count: byPair(area, cuisine).length
@@ -113,7 +164,7 @@ for (const [cuisine, food] of Object.entries(cuisines)) {
   addPage(path, archivePage({
     path, type: "cuisine",
     title: food.name + " restaurants in London",
-    description: food.description,
+    description: cuisineIntro(cuisine),
     breadcrumb: [{ label: "Cuisines", path: "#cuisines" }, { label: food.name }],
     imageKey: food.image,
     stats: [[items.length, "restaurant"], [areas.length, "neighbourhood"]],
@@ -133,7 +184,7 @@ for (const restaurant of restaurants) {
     .slice(0, 3);
   const browseLinks = [
     { label: "All restaurants in " + neighbourhoods[area].name, path: areaPath(area) },
-    { label: cuisines[cuisine].name + " in " + neighbourhoods[area].name, path: pairPath(area, cuisine) },
+    ...(hasPair(area, cuisine) ? [{ label: cuisines[cuisine].name + " in " + neighbourhoods[area].name, path: pairPath(area, cuisine) }] : []),
     { label: cuisines[cuisine].name + " across London", path: cuisinePath(cuisine) }
   ];
   addPage(restaurantPath(restaurant), restaurantPage(restaurant, related, browseLinks));
