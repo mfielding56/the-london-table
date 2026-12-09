@@ -12,6 +12,7 @@
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/soho/japanese/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/soho/korean/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/soho/mexican/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/soho/contemporary/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/soho/seafood/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/soho/steak/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/soho/thai/</loc></url>
@@ -38,6 +39,7 @@
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/borough/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/borough/italian/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/borough/mediterranean/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/borough/middle-eastern/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/borough/contemporary/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/borough/pubs-bars/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/borough/spanish/</loc></url>
@@ -55,7 +57,9 @@
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/angel/cafes/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/angel/chinese/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/angel/italian/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/angel/japanese/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/angel/mediterranean/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/angel/european/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/angel/spanish/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/angel/vietnamese/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/balham/</loc></url>
@@ -65,6 +69,7 @@
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/barking-and-dagenham/contemporary/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/barking-and-dagenham/turkish/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/barnet/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/barnet/burgers-bbq/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/barnet/cafes/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/barnet/italian/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/barnet/contemporary/</loc></url>
@@ -87,6 +92,7 @@
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/bethnal-green/european/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/bethnal-green/pubs-bars/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/bexley/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/bexley/cafes/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/bexley/italian/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/bloomsbury/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/bloomsbury/cafes/</loc></url>
@@ -95,6 +101,7 @@
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/brent/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/brick-lane/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/brick-lane/indian/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/brick-lane/contemporary/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/brixton/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/brixton/indian/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/brixton/pizza/</loc></url>
@@ -114,6 +121,7 @@
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/camden-town/burgers-bbq/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/camden-town/greek/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/camden-town/italian/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/camden-town/japanese/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/camden-town/pizza/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/camden-town/pubs-bars/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/camden-town/vegetarian/</loc></url>
@@ -143,6 +151,7 @@
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/covent-garden/italian/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/covent-garden/japanese/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/covent-garden/european/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/covent-garden/pizza/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/covent-garden/pubs-bars/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/covent-garden/seafood/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/covent-garden/steak/</loc></url>
@@ -150,8 +159,12 @@
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/crouch-end/cafes/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/crouch-end/french/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/croydon/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/croydon/italian/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/croydon/turkish/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/dalston/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/dalston/burgers-bbq/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/dalston/cafes/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/dalston/contemporary/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/dalston/turkish/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/deptford/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/deptford/burgers-bbq/</loc></url>
@@ -173,7 +186,9 @@
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/fulham/cafes/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/fulham/italian/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/greenwich/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/greenwich/burgers-bbq/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/greenwich/cafes/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/greenwich/pubs-bars/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/hammersmith-and-fulham/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/hammersmith-and-fulham/british/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/hammersmith-and-fulham/steak/</loc></url>
@@ -185,14 +200,19 @@
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/harrow/cafes/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/havering/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/havering/burgers-bbq/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/havering/indian/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/havering/mediterranean/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/havering/turkish/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/hillingdon/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/hillingdon/cafes/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/hillingdon/indian/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/hillingdon/italian/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/hillingdon/pubs-bars/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/holborn/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/hounslow/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/hounslow/burgers-bbq/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/hounslow/cafes/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/hounslow/eastern-european/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/hounslow/indian/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/hounslow/contemporary/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/islington/</loc></url>
@@ -208,6 +228,7 @@
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/kensington/pubs-bars/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/kensington-and-chelsea/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/kensington-and-chelsea/italian/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/kensington-and-chelsea/contemporary/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/kensington-and-chelsea/pubs-bars/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/kentish-town/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/kentish-town/japanese/</loc></url>
@@ -231,17 +252,23 @@
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/lewisham/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/lewisham/cafes/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/lewisham/nepalese/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/lewisham/turkish/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/marylebone/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/marylebone/greek/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/marylebone/italian/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/marylebone/japanese/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/marylebone/mediterranean/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/mayfair/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/mayfair/british/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/mayfair/fine-dining/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/mayfair/italian/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/mayfair/japanese/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/mayfair/european/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/mayfair/pubs-bars/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/merton/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/merton/contemporary/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/newham/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/newham/turkish/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/peckham/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/peckham/african/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/peckham/caribbean/</loc></url>
@@ -252,27 +279,34 @@
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/primrose-hill/pubs-bars/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/redbridge/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/richmond-upon-thames/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/richmond-upon-thames/french/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/richmond-upon-thames/italian/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/south-bank/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/south-bank/italian/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/south-bank/pubs-bars/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/south-bank/steak/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/south-kensington/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/south-kensington/cafes/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/south-kensington/lebanese/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/south-kensington/mediterranean/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/south-kensington/pubs-bars/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/southwark/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/southwark/cafes/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/southwark/italian/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/southwark/mexican/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/southwark/pubs-bars/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/spitalfields/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/spitalfields/cafes/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/spitalfields/indian/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/spitalfields/vegetarian/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/stoke-newington/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/stoke-newington/cafes/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/sutton/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/sutton/italian/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/tooting/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/tooting/pakistani/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/tower-hamlets/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/tower-hamlets/japanese/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/victoria-pimlico/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/victoria-pimlico/cafes/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/victoria-pimlico/italian/</loc></url>
@@ -280,14 +314,19 @@
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/victoria-pimlico/pubs-bars/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/victoria-pimlico/steak/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/waltham-forest/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/waltham-forest/cafes/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/waltham-forest/italian/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/waltham-forest/turkish/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/wandsworth/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/wandsworth/cafes/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/wandsworth/french/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/wandsworth/japanese/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/wandsworth/pubs-bars/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/westminster/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/westminster/british/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/westminster/fine-dining/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/westminster/french/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/westminster/indian/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/westminster/italian/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/westminster/lebanese/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/neighbourhoods/westminster/mediterranean/</loc></url>
@@ -373,6 +412,7 @@
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/pakhtoonkhwa-restaurant-ilford/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/aba-ra/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/sanjugo-victoria/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/double-j-s-cafe/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/pasa-restaurant/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/pastada-bayswater/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/ima/</loc></url>
@@ -383,6 +423,7 @@
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/dishoom-borough/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/lokal-london/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/greens-beans/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/kennington-lane-kebab/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/les-filles-cafe-bayswater/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/215-hackney-cafe-brunch/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/bruce-burgers/</loc></url>
@@ -391,13 +432,17 @@
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/brother-marcus-victoria/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/dandan-battersea/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/shi-fu/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/basta-falafel-grill/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/mykonoss-victoria/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/magic-falafel/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/fumiko/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/evelyn-s-table/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/med-salleh-viet-earls-court/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/sapphire-house/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/via-emilia-by-food-roots-notting-hill/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/nano-mediterranean-camden/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/the-encanto-kitchen/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/zer-middle-east-kitchen/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/daiu-tokia-square-croydon/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/trattoria-del-popolo/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/smart-buns/</loc></url>
@@ -411,24 +456,29 @@
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/kub-kao-thai/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/love-dulwich-turkish-bbq-meze-restaurant/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/love-sushi-waterloo/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/delicious-foodiez-indian/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/mar-terra/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/rogues/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/anahita-persian-grill/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/rex-cross/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/dishoom-shoreditch/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/circolo-popolare/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/govinda-s-soho-street/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/ave-mario/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/jacuzzi/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/dishoom-king-s-cross/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/fatt-pundit/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/amalfi-ristorante-argyll-street/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/aladin-indian-restaurant-brick-lane-s-award-winning-curry-house/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/dishoom-kensington/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/carlotta/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/indian-lounge/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/signature-persian-restaurant-bar/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/fishoria-fish-and-chips/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/the-seafood-bar/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/the-mughal-s-indian-restaurant-paddington/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/g-asian-canteen/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/puraan-indian-vegetarian-and-vegan-restaurant/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/purezza-camden/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/victoria-house-coffee-food/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/caloroso-neapolitan-pizza-bar-hackney/</loc></url>
@@ -438,12 +488,14 @@
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/brother-marcus-borough/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/barbarella/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/colonel-saab-high-holborn/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/139-fika/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/din-tai-fung-canary-wharf/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/osteria-romana/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/falafelfellas/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/med-salleh-restaurant-kentish-town/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/took-took-west-hampstead/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/dandan-london-bridge/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/the-clove-hornchurch/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/berenjak-borough/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/tapas-korea/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/riviera/</loc></url>
@@ -465,6 +517,7 @@
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/flat-iron-kensington/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/oorja-indian-dining/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/fluffy-fluffy-bayswater/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/mother-mash-covent-garden/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/caravan-covent-garden/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/sky-beirut-lebanese-restaurant-london/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/silk-road-flavours-persian-restaurant/</loc></url>
@@ -521,12 +574,14 @@
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/samarkand/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/bantof/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/vegan-yes/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/fiore-truck/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/adana-turkish-with-fusion/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/lever-bloom-coffee/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/indian-taste-buds/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/crystals-of-london/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/angelina/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/zest-brunch-bar/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/the-bumble-bees-indian-restaurant/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/turmeric-kitchen-paddington/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/kutir/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/colaba/</loc></url>
@@ -572,6 +627,7 @@
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/cu4tro-restaurant-tequila-bar/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/o-tino-restaurant/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/praba-restaurant/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/juma-kitchen-kubba-iraqi-cuisine/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/capilungo/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/kizana/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/chicago-grill-hounslow/</loc></url>
@@ -600,6 +656,7 @@
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/cave-restaurant/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/la-vida-cafe-and-bistro/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/suuyar-restaurant-peckham-rye/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/amrutha-honor-oak/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/fifth-element-italian-bar-and-kitchen-fitzrovia/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/trinity/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/mielo-restaurant/</loc></url>
@@ -627,6 +684,7 @@
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/the-edge-bar-shoreditch/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/sen-viet-vegan-restaurant/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/donday-korea-bbq-restaurant/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/bamboo-mat-stratford/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/chintemani-modern-turkish-cuisine/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/the-solo-kitchen-bar/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/faber-wine-seafood-restaurant/</loc></url>
@@ -635,15 +693,19 @@
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/apollo-brunswick/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/yue-kitchen/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/flip-sear/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/best-bite-chicken/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/pentole-padelle/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/fireaway-victoria/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/butter-beans/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/myrtle-restaurant/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/sen-viet-mare-street/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/hong-ji-dim-sum-thai-restaurant/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/pockets/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/grato/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/mina-s/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/e3-vegan/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/oven-district/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/doppo/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/rack-bite-smokehouse-and-grill-shoreditch/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/cloud-7-brunch-hornsey/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/holborn-food-hub/</loc></url>
@@ -662,6 +724,7 @@
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/yayacas-authentic-greek-restaurant/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/pizza-del-sud/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/badger-badger-deptford/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/el-dionis-westminster-pakistani-dominican-bar-restaurant-organic-coffee/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/kendal-street-kitchen/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/chicome-mexican-restaurant-bar/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/nanay-rosa/</loc></url>
@@ -682,12 +745,15 @@
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/bobo-wild-clapham-coffee-brunch-bakery/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/dez-amore/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/super-chai/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/slim-chickens/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/zylia/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/tania-s-of-hampstead/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/thai-square-bayswater/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/lebanese-express-1/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/mr-lobo/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/the-on-by-chan/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/harar-restaurant/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/pizza-holics-woodfired-kingston-upon-thames/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/press-breakfast-brunch/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/marcus-kitchen-bar/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/luna-omakase/</loc></url>
@@ -699,6 +765,7 @@
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/lilys-dumpling/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/smoke-pepper-romford/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/crudo-shoreditch/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/the-midyeci-bar-restaurant/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/ma-ma-boutique-bakery/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/kothu-restaurant-bar-croydon/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/malevo-tower-bridge/</loc></url>
@@ -714,16 +781,19 @@
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/dishoom-carnaby/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/sa7ra-stepney/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/boulebar-south-bank/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/chill-since-93-covent-garden/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/hermanos-taco-house-mercato-metropolitano/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/smoke-salt/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/haweli-restaurant-ilford/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/fallow/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/padella-borough-market/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/riennas-restaurant/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/ddk-kitchen/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/the-crossing-indian-bistro-ealing-london/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/paro-indian-covent-garden-strand/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/casa-do-frango/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/como-garden/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/coco-grill-lounge/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/khan-s-of-kensington/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/oorja-indian-dining-marylebone/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/sheba-brick-lane-awarded-best-curry-house-in-uk/</loc></url>
@@ -741,6 +811,7 @@
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/gordon-ramsay-street-burger-at-the-o2/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/berenjak-soho/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/paramount/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/brother-marcus-spitalfields/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/speedboat-bar/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/caribbreak/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/greek-grill/</loc></url>
@@ -748,6 +819,7 @@
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/da-terra-restaurant/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/flat-iron-marylebone/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/kuma/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/the-chillies/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/uzumaki-london/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/delight-cafe-brunch/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/flat-iron-shoreditch/</loc></url>
@@ -760,13 +832,17 @@
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/tajmahal-indian-cuisine/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/blacklock-soho/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/pravaas-south-kensington/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/regency-cafe/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/the-bourbon/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/bibi-restaurant/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/masala-restaurant/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/pho36/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/bone-daddies-victoria/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/sofra-grill-morden/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/ali-ioli-spanish-restaurant/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/bone-daddies-old-street/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/row-on-5/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/flat-iron-kings-cross/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/keepers-kitchen-bar/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/bengal-village/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/padella-shoreditch/</loc></url>
@@ -780,11 +856,13 @@
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/siam-town/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/plaza-khao-gaeng-tottenham-court-road/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/kibele-restaurant/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/tigermilk-spitalfields/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/brother-marcus-angel/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/lina-stores-italian-restaurant-deli-king-s-cross/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/spizza-napoletana-america-street/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/antonio-delicatessen/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/taabiir/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/flat-iron-spitalfields/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/haz-plantation-place/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/frame-notting-hill/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/mildreds-camden/</loc></url>
@@ -800,6 +878,7 @@
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/caravan-canary-wharf/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/blacklock-shoreditch/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/sushinoen/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/le-bab-soho/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/liqui-liqui-venezuelan-deli-restaurant-cocktail-bar/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/nuvola/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/mimo-s-lounge-bar-grill/</loc></url>
@@ -811,6 +890,7 @@
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/osteria-napoletana/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/bapjo/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/mother-restaurant/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/tapas-stories/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/unity-diner/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/spagnoletti/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/a-casa-mia-notting-hill/</loc></url>
@@ -827,17 +907,18 @@
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/amber-restaurant/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/santa-maria-pizzeria/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/the-sichuan-restaurant/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/the-standard-bricklane-voted-best-indian-in-london/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/the-shed/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/al-waha/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/flame-fire/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/les-2-garcons/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/mucci-s/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/arepa/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/eastern-eye-balti-house/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/lizzie-s-cucina/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/oma/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/preem-brick-lane/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/the-barbary/</loc></url>
-  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/arepa/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/george-s-cafe/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/murger-han-city/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/paulette/</loc></url>
@@ -845,6 +926,8 @@
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/hiba-fitzrovia/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/huong/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/the-mantl/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/fogo-de-chao-bishopsgate-original-from-brazil/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/gunes-restaurant-walthamstow/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/med-salleh-kopitiam/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/al-arez/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/the-munch/</loc></url>
@@ -859,6 +942,7 @@
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/ali-bey/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/ming-s-cuisine/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/sollip/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/via-emilia-by-food-roots-shoreditch/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/zahter/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/coba-mexicana/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/kamuu-tooting/</loc></url>
@@ -873,6 +957,7 @@
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/saltanat-turkish-restaurant/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/abeno/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/chez-antoinette-victoria/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/smoke-pepper-dalston/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/the-pig-s-ear/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/bao-marylebone/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/hotaru/</loc></url>
@@ -886,6 +971,7 @@
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/amala-chai-kings-cross-market/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/bottega-35/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/gauthier-soho/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/graam-bangla/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/cappadocia-cafe-bistro/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/detroit-pizza-london/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/ma-na-mayfair/</loc></url>
@@ -899,6 +985,7 @@
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/vons-smash-burgers-philly-cheesesteak-ealing/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/mr-bao-taiwanese-restaurant-peckham/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/liman-restaurant/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/macellaio-rc-clerkenwell/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/milk-beach-soho/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/nonna-maria/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/attendant-coffee-roasters-fitzrovia/</loc></url>
@@ -908,6 +995,7 @@
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/jajo-chiswick/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/the-buttery/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/santo-mare/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/noci-richmond/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/the-libertine-restaurant-bar/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/vivat-bacchus-farringdon-restaurant/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/wandle-pirates-steakhouse/</loc></url>
@@ -916,6 +1004,7 @@
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/takagiya/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/7th-cat-chinese-kitchen/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/peruvian-savour/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/marley-s-brasserie-lounge/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/zia-lucia/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/chamisse/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/osteria-fiorentina/</loc></url>
@@ -928,16 +1017,19 @@
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/imperial-cafe/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/sam-s-riverside/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/sussex-british-bistro/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/chim-s-thai/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/yeotown-bayswater/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/beirut-knightsbridge/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/smoke-pepper-bloomsbury/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/oak-caffe/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/burger-bros/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/muse-by-tom-aikens/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/bronek-s-fish-restaurant/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/lassaggino-kingston/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/diba-persian-restaurant-chelsea/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/kaybizz-dishes/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/melissa-restaurant-harrow/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/saffron/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/the-ritz-restaurant/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/patara-south-kensington/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/shere-khan-restaurant-enfield/</loc></url>
@@ -956,12 +1048,12 @@
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/wc-wine-charcuterie/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/the-laughing-yak-dalston/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/cottura/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/meet-quarter/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/el-inca-plebeyo-restaurant/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/nostimo-mediterranean-gastronomy/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/yucca-london/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/grand-bazaar/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/ilili-lebanese-grill-mezze/</loc></url>
-  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/meet-quarter/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/cord-by-le-cordon-bleu/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/don-luigi-pizzeria/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/donburi-co/</loc></url>
@@ -978,12 +1070,15 @@
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/shish-legends-fusion-turkish-meze/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/sud-italia/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/amora-gusto-tapas-bar/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/alla-salute-trattoria-pizzeria-social/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/kix/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/mayyil-lebanese-on-the-go/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/bambi/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/kricket-brixton/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/the-river-gardens-cafe/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/beirut-garden/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/hanasaki-japanese-restaurant/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/ivy-tree/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/lebanese-kitchen-surrey-quays/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/new-york-cafe-restaurant/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/frog-by-adam-handling-restaurant-covent-garden/</loc></url>
@@ -995,10 +1090,12 @@
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/little-taperia/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/alanya-turkish/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/corimint-bethnal-green/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/avra-authentic-greek-restaurant-bar/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/taksim-restaurant-greenwich/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/64-goodge-street/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/hungry-olive/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/mangia-bene/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/kinkally/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/49-cafe/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/l-arte/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/stamp-brasserie/</loc></url>
@@ -1028,6 +1125,7 @@
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/two-point-thai/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/sherko-camden-town/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/petek-restaurant/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/filika-restaurant-wanstead/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/sultan-sofras-greenwich/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/expressions/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/restaurant-story/</loc></url>
@@ -1038,6 +1136,7 @@
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/scotti-s-snack-bar/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/the-lanesborough-grill/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/12th-street-burgers-west-hampstead/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/satos-kitchen-brixton/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/three-uncles-brent-cross/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/bobo-wild-shoreditch-coffee-brunch-bakery/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/hop-vietnamese-london-wall-moorgate/</loc></url>
@@ -1049,6 +1148,7 @@
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/sarava-creperie-bar-cafe/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/josette/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/parsons/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/light-of-africa/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/kaliorexis-greek-food-london/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/san-pietro-kensington-italian-restaurant-and-pizzeria/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/guacamoles-peckham/</loc></url>
@@ -1066,6 +1166,7 @@
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/atis-canary-wharf/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/90-on-the-green/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/ma-petite-jamaica-shoreditch/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/cocotte-richmond/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/vegan-planet/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/caminata/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/yau-mai/</loc></url>
@@ -1074,6 +1175,7 @@
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/berry-maple/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/ekstedt-at-the-yard/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/afrikana-hounslow/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/chez-elles-bistroquet/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/third-culture-deli/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/kitty-hawk/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/ben-venuti/</loc></url>
@@ -1085,6 +1187,7 @@
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/stampa/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/east-west/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/himi/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/mignonette-bistro/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/pavyllon-london/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/bread-bite-camden/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/high-ground/</loc></url>
@@ -1118,9 +1221,13 @@
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/casa-fofo/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/the-waiting-room-coffee-bar/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/rao-s-bar-restaurant/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/chefcheer/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/fireaway-clapham/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/matbakh/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/the-sea-the-sea/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/kohinoor-grill-thrill/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/project-44/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/bento-hornchurch/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/newa-che-maya/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/fulham-kitchen/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/iznik/</loc></url>
@@ -1133,13 +1240,18 @@
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/ya-layalina/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/camino-farringdon/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/flavour-hubb/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/chinchins-cafe-restaurant-bar/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/solus-restaurant-bar/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/kampai-kensington/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/dzo-viet-kitchen/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/sweet-jerk-bromley/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/drunch-notting-hill/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/clock-and-fork-greenwich/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/happy-dim-sum/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/kitchen-table/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/91-bites-best-tacos-guacamoles-quesadillas-margaritas-micheladas/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/burgerbey/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/table-at-464/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/yun-cross-bridge-rice-noodles/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/22-ventidue/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/oren/</loc></url>
@@ -1148,12 +1260,16 @@
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/humble-chicken-3-0/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/the-fulham-house-cafe-brunch-restaurant/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/apricity-restaurant/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/elis-restaurant/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/the-sound-lounge/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/caravela-restaurant/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/the-table-battersea/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/singam-bay/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/pinsamania-pinsa-pizza-italian-food-smoked-beef/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/ziyafat-mahal/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/slowburn-london/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/mina-s-grill/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/heisenberg-breakfast-co/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/inaka/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/aulis-london/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/kothu-srilankan-restaurant-bar-harrow/</loc></url>
@@ -1166,14 +1282,18 @@
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/ravel-s-bistro/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/avli-of-battersea/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/wilson-s/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/al-boccon-di-vino/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/the-lacy-nook/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/the-fusion/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/trogolo-tuscan-bar-restaurant-notting-hill/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/edami/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/klose-and-soan-catering/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/ros-london/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/clarke-s-restaurant/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/shan-shui-social/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/the-red-bull/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/primitive-steakhouse-haringey/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/shah-s-halal-food-sutton/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/ten-restaurant/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/kofteci-metin-london/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/myrtos-london/</loc></url>
@@ -1182,6 +1302,7 @@
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/28-church-row/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/chuan-young/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/the-house-restaurant/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/rocola-studio/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/rowdy-burgers-desserts/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/firedog-restaurant/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/pentolina/</loc></url>
@@ -1192,12 +1313,16 @@
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/akoya/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/palmers-restaurant/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/cafe-japan/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/abla-dalston/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/cabotte/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/comptoir-bakery-maltby/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/tt-s-breakfast/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/pascal-bistro-french-restaurant/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/dennys-lobster-oyster-seafood-restaurant/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/mittee-indian-restaurant/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/danieru-sushi-chelsea-green/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/elia-covent-garden/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/umbertos/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/kerala-street/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/da-franco-ristorante-italiano/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/parle-pantry-bakery/</loc></url>
@@ -1207,6 +1332,7 @@
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/sushi-kyu/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/brick-and-olive/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/manuel-s-italian-and-mediterranean-restaurant-and-bar/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/brixton-spritz/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/noble-rot-mayfair/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/planb/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/filly-brook/</loc></url>
@@ -1214,6 +1340,7 @@
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/sutra-pan-indian/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/les-associes/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/shori-donburi-ya-spitalfields/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/madhu-s-brasserie-richmond/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/coda-restaurant/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/tierra-verde/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/mythea-walthamstow/</loc></url>
@@ -1229,6 +1356,7 @@
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/luna-llena/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/sun-kitchen/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/beast-field/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/the-tava-shop-sutton/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/band-of-burgers-fulham/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/archway-battersea/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/never-for-ever/</loc></url>
@@ -1251,6 +1379,7 @@
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/the-idler/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/crossroads-cafe/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/bonga/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/melucci-s-italian-deli/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/soju-korean-restaurant/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/chicken-valley-balham/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/dalston-doner-and-grill/</loc></url>
@@ -1271,12 +1400,19 @@
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/dock-coffee/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/zaha-grill/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/anzar-brasserie/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/cempaka/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/lady-of-the-grapes-london-bridge/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/blanca-lounge-n-bistro-cafe/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/attica/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/gaia-bistro-shoreditch/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/mr-steak-fulham/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/samak-seafood/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/sticks-n-sushi-islington/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/turkcuisine-restaurant-bar/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/monty-s/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/oriental-aroma/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/hainan-house-london/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/di-rimini-piadina-italian-street-food/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/rokkon-japanese-restaurant/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/table-twenty-three-ltd/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/goi-restaurant/</loc></url>
@@ -1297,16 +1433,21 @@
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/arcade-battersea/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/the-ivy-kensington-brasserie/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/latine-mayfair/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/biryani-guys-southwark/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/kimchee-restaurant-bar/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/patty-and-pickle/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/the-marquis-cornwallis/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/1910-parsons-green/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/fork-story/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/sushisamba-covent-garden/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/the-cocochine/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/steak-and-company-gloucester-road/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/made-in-puglia-hackney-wick/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/hawksmoor-seven-dials/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/pasta-express/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/hala-restaurant/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/sushi-joe/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/hoppers-marylebone/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/wildflowers-restaurant/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/park-corner-brasserie/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/somunnan-korean-restaurant-halal/</loc></url>
@@ -1314,11 +1455,13 @@
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/maltby-street-market/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/130-primrose/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/cinnamon-bazaar/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/cafe-barca/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/goddards-at-greenwich/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/steak-and-company-covent-garden/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/nine-lounge/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/sticks-n-sushi-covent-garden/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/tampopo-fitzrovia/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/hoppers-soho/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/bims/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/14-stories/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/amore-walthamstow/</loc></url>
@@ -1328,6 +1471,8 @@
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/song-que-cafe/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/bocca-di-lupo/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/hawksmoor-borough/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/bone-daddies-bond-st/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/hawksmoor-spitalfields/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/lina-stores-marylebone/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/three-rounds-tavern/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/the-black-dog/</loc></url>
@@ -1336,6 +1481,7 @@
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/circe-s-rooftop-waterloo/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/cream-dream-plant-based-and-gluten-free-cafe/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/trattoria-verdi/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/kricket-soho/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/ralphs-balham/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/galvin-la-chapelle/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/old-compton-brasserie/</loc></url>
@@ -1354,23 +1500,29 @@
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/swan/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/the-palm-house/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/din-tai-fung-selfridges/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/rabbit-british-bistro/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/bar-beach-grill-restaurant-lewisham/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/eggslut-fitzrovia/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/2-nigerian-boys/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/borough-market-kitchen/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/piena-e-felice/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/poke-the-bear/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/yeyes-noodle-dumpling/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/guinea-grill/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/honey-moon-restaurant-hounslow/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/trishna/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/dinner-by-heston-blumenthal/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/honi-poke-fitzrovia/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/elixis-brunch-cafe-gloucester-road-south-kensington/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/goodman/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/macellaio-rc-soho-teatro-della-carne/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/rovi-by-ottolenghi/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/ceru-south-kensington/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/pane-cunzato-italian-pizza-restaurant/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/enigma-pan-asian/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/camden-bbq/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/fatboys-original-by-hossien/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/smoke-pepper-bexleyheath/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/tsunami-clapham/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/coal-office-restaurant/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/phat-phuc-noodle-bar/</loc></url>
@@ -1382,12 +1534,16 @@
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/morty-bob-s/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/shish-meze/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/bar-remo/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/my-place-soho/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/hankki-london-china-town/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/the-wilmington/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/m-manze-tower-bridge/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/rai-restaurant-london/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/mangal-meze-restaurant/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/randall-aubin/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/holy-smokes-bbq-london/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/macellaio-rc-south-kensington/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/pot8o/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/patara-oxford-circus/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/gura-gura/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/l-oro-di-napoli-ealing/</loc></url>
@@ -1405,6 +1561,7 @@
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/dim-sum-library/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/bread-street-kitchen-bar-bishopsgate/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/burger-and-beyond-borough-yards/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/kapara-restaurant-soho/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/the-sizzle/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/le-bab/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/alzo-cafe/</loc></url>
@@ -1423,6 +1580,7 @@
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/athens-grill-coffee/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/maggie-jones-s-restaurant/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/bagh-restaurant/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/delamina-east/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/the-harwood-arms/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/the-victoria-taps/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/efes-restaurant-bar/</loc></url>
@@ -1433,6 +1591,7 @@
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/luna-wine-bar/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/sapori/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/lantana-fitzrovia/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/paleta-polish-kitchen/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/sebastian-s-italian/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/shanghai-family/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/la-mia-mamma-notting-hill-italian-restaurant-in-london/</loc></url>
@@ -1450,6 +1609,7 @@
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/kakki-katsu-kentish-town/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/la-divina-italian-restaurant/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/ngon-ngon/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/addis-taste/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/pizza-sophia/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/via-d-oro/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/smoke-pepper-barking/</loc></url>
@@ -1482,6 +1642,7 @@
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/noble-rot-lamb-s-conduit/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/pivaz/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/the-jones-family-kitchen/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/orient-lounge/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/bubala-spitalfields/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/fifth-element-italian-bar-and-kitchen-waterloo/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/la-barca-ristorante/</loc></url>
@@ -1500,12 +1661,14 @@
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/sushi-atelier/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/terra-rossa/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/the-cedar-restaurant-west-hampstead/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/greekland/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/perilla/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/nomie-s-kitchen/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/cafe-338-london/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/the-clove-club/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/zaza/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/ariston-hellenic-eatery/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/crispin/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/the-ladbroke-arms/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/skylark-roof-garden/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/mithras-turkish-mediterranean-restaurant/</loc></url>
@@ -1529,6 +1692,8 @@
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/sparrow-italia/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/queens-of-mayfair/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/watchhouse-bermondsey/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/the-ginger-italian/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/the-pottery-tapas-bar/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/afrikana-uxbridge/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/hatch-77/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/tacos-mx-fulham/</loc></url>
@@ -1545,6 +1710,7 @@
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/the-swan/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/morchella/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/melisi/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/berenjak-mayfair/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/asli-butt-karahi/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/aphrodite-taverna/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/gold-s-restaurant/</loc></url>
@@ -1563,6 +1729,7 @@
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/corrigan-s-mayfair/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/d4100-bloomsbury/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/diba-persian-restaurant-marylebone/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/brunswick-east-dalston/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/noble-rot-soho/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/as-lebanese-grill-peckham/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/mazen-egyptian-street-food/</loc></url>
@@ -1578,15 +1745,18 @@
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/astral-cafe/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/panda-cafe/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/oka-restaurant-primrose-hill/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/half-moon-cafe/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/the-rising-sun/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/gouqi-fine-dining-chinese/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/king-of-wings-hornchurch/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/the-apple-blue/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/everyman/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/burro/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/darkhorse-restaurant-bar/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/cube/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/oka-restaurant-marylebone/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/danclair-s-kitchen/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/nam-nam-shoreditch/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/pan-asian-street-food/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/pho-kentishtown-vietnamese-street-food/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/fortunella-cafe/</loc></url>
@@ -1606,9 +1776,12 @@
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/the-aubrey/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/karma-lounge/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/taverna-ermou-london/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/brick-lane-coffee-shop/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/bloomsbury-street-kitchen/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/champagne-fromage-covent-garden/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/the-pig-s-head/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/thai-o-cha-restaurant/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/uffizzi-restaurant-bar/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/the-tempeh-man/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/bar-tozino-spanish-tapas-restaurant-london/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/cafe-mem-z/</loc></url>
@@ -1617,19 +1790,23 @@
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/llewelyn-s/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/hash-e8-dalston-lane/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/kitty-fisher-s-mayfair/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/romies-brasserie/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/baccala-seafood-wine-restaurant-london-bridge/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/hakka-garden/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/naughty-piglets/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/lagana/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/the-common-e2/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/the-sushi-bar-brick-lane/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/selv-roastery/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/sushi-kanesaka/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/charcoal-grill-london/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/la-cucina-di-daffy-2/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/la-main-d-or/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/bacco-ristorante-italiano/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/the-meat-wine-co-mayfair/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/yadas-kitchen/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/antonio-caffe-restaurant/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/miro-brasserie-lounge/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/zala-s-crispy-pizza/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/banyan-on-the-thames/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/the-duck-and-rice-battersea/</loc></url>
@@ -1655,6 +1832,7 @@
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/sinuhe-restaurant/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/burnt-umber-hackney-wick/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/heap-s-sausage-cafe/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/chacarero-empanada-house-greenwich/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/le-cafe-du-marche/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/you-me-sushi/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/casa-manolo-strand/</loc></url>
@@ -1665,6 +1843,7 @@
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/battersea-brothers-italian-cafe-bar-and-kitchen/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/cave-lounge/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/oyster-brothers/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/black-moon-lounge/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/l-autre/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/river-restaurant/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/aun/</loc></url>
@@ -1672,6 +1851,7 @@
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/la-katsu/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/old-town-tavern/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/viet-ngon-restaurant/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/degusto-italian-restaurant-pizzeria/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/two-more-years/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/1905-london-greek-cretan-restaurant/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/bistro-aix/</loc></url>
@@ -1682,9 +1862,12 @@
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/otto-s-french-restaurant-london/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/silk-water/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/latidos-spanish-restaurant-tapas-bar/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/pad-thai-story-hammersmith/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/ciullosteria/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/mehmaan/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/potter-reid/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/the-goring-dining-room/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/the-joint-greenwich/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/chaskaas/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/dama-de-elche/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/papayaya/</loc></url>
@@ -1700,9 +1883,12 @@
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/sun-mul/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/burritomex/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/ceru-farringdon/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/miraflores-peruvian-bar-kitchen/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/yaki-box/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/temaki/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/dokis-restaurant/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/hanar/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/chenestons-restaurant/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/the-george/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/trattoria-da-luigi/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/nuntana-thai-cuisine/</loc></url>
@@ -1720,15 +1906,18 @@
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/the-rosie-lee-cafe-deli/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/kilig/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/the-montagu-kitchen/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/koi-ramen-bar-brixton-arch/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/impala/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/lebanese-palace/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/the-great-thai-kitchen/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/lissome-italian-restaurant/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/biryani-tree/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/steve-s-cafe/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/rice-republic/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/uli-marylebone/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/wild-izakaya/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/clovers-brixton/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/dhamaka-restaurant/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/the-fleet-tavern/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/beirut-street-kitchen/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/nova-grill-the-grill-club/</loc></url>
@@ -1739,9 +1928,11 @@
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/petit-bleu/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/leo-s-cafe/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/love-s-kitchen-deptford-caribbean-jamaican-cuisine/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/khaba-paratha-house-hornchurch/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/rosina-restaurant/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/tirak/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/cellar-107/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/hyderabadi-bawarchi-bexley/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/one-club-row/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/fleurie/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/etta-s-kitchen/</loc></url>
@@ -1755,12 +1946,15 @@
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/little-frenchies/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/nuovi-sapori/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/beefbar-at-dear-jackie/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/romy-gill-at-the-pem/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/smoky-boys-brent-cross/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/cafe-paradiso/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/little-fires/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/the-fusion-thai-thai-restaurant-bexley/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/the-dining-room-at-no-6/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/bubala-covent-garden/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/en-root-peckham/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/bromley-flavourz/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/mali-restaurant/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/baba-kebab/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/bella-vista-lewisham-italian-restaurant/</loc></url>
@@ -1770,6 +1964,7 @@
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/the-best-shawrma-broasted/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/iris-cafe/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/moc-vietnamese-authentic-cuisine/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/mego-coffee-house/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/phat-buns-romford/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/augustine-kitchen/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/munchies-peri-peri-bromley/</loc></url>
@@ -1784,16 +1979,20 @@
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/sodo-pizza-deptford/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/rise-bloom-east-dulwich/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/the-indian-pantry-kentish-town/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/good-cod-london/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/peko-peko-pedlar/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/ohba-leaf-kitchen-walthamstow/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/no-126-catering/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/xen1/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/er-han-burger/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/jugaroo-indian-street-food-cafe/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/soul-fuel-peckham/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/gunes-restaurant-enfield/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/atis-southbank/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/brim-kentish-town/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/heath-street-kitchen/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/lovely-house-dim-sum/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/maria-g-s-kensington/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/roastery-and-toastery/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/palm-greens-shoreditch/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/tokyotokoi/</loc></url>
@@ -1805,13 +2004,16 @@
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/charminar-restaurant-hounslow/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/banquet-88/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/the-clerkenwell-kitchen/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/fuego-kingston/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/the-golden-tooth/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/torthai/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/dongpo-bar-and-restaurant/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/scotts-bar-and-brasserie/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/dim-sum-kitchen/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/koko-bunsik/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/bread-truffle-canary-wharf/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/its-all-greek-to-me-brent/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/lebanese-kitchen/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/likkle-d/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/cafe-del-cuore-cafe-of-the-heart/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/coopers/</loc></url>
@@ -1822,6 +2024,7 @@
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/caminetto-croydon/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/spice-club/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/materia-lab/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/station-grill/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/the-horses-clerkenwell/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/sourdough-sophia-primrose-hill/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/redburn-diner/</loc></url>
@@ -1832,8 +2035,11 @@
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/serendipia-tapas-restaurant-shop-wine/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/the-brook-badger/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/riverside-walk-kingston/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/txoko-social-bexley/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/dimsum-noodles-by-apus/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/riley-s/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/essential-vegan-cafe/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/rouge-restaurant/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/fabal-beerhall-bermondsey-beer-mile/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/gap-vietnamese-kitchen/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/chez-mal-london/</loc></url>
@@ -1841,6 +2047,7 @@
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/bustan-lebanese-garden-restaurant/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/eat-more-peri-peri/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/veva-vegan-stoke-newington/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/bbq-behzad/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/big-taste-battersea/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/stanley-s-rooftop-bar/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/wraps-and-wings-kitchen-kingston-upon-thames/</loc></url>
@@ -1849,6 +2056,7 @@
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/chelsea-counter/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/pfc-bethnalgreen/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/upper-grill-restaurant-coffee-bar/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/shahs-halal-food-brent-cross/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/taste-restaurant/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/montys-bexley/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/camden-market/</loc></url>
@@ -1861,6 +2069,7 @@
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/acme-fire-cult/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/al-basha-restaurant/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/alberello/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/amarte/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/amritsari-haveli-hounslow/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/angie-s-chiswick/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/annie-s/</loc></url>
@@ -1874,11 +2083,15 @@
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/bokan-37/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/brat-restaurant/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/bake-street/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/bamyan-restaurant/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/bancone-borough-yards/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/banh-mi-keu-soho/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/bar-esteban/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/bar-kroketa-st-christopher-s-place/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/bar-and-co/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/barrio-shoreditch/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/basil-grape/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/benita-bakery/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/bentley-s-oyster-bar-grill/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/berbere-pizzeria-clapham/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/berners-tavern/</loc></url>
@@ -1886,32 +2099,40 @@
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/blue-harbour-london/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/bocca-lounge/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/bocconcino-mayfair/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/bon-gusto/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/brasserie-zedel/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/brasserie-of-light/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/briciole/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/brick-lane-brasserie-best-award-winning-indian-curry-house-in-london/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/bubala-king-s-cross/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/buhler-and-co-brunch-lunch-coffee-shop/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/bun-house-chinatown/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/bunso/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/burger-beyond-shoreditch/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/ba-ba-ba-ba-peckham-southern-vietnamese-restaurant/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/cacio-pepe/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/cafe-mona-lisa/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/caldesi-in-marylebone-italian-restaurant-in-london/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/camino-shoreditch/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/caphe-house/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/casa-tua-camden/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/champor-champor/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/chelsea-grill/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/chez-antoinette-covent-garden/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/chez-lindsay/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/chisou-japanese-restaurant-knightsbridge/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/chisou-sushi-and-izakaya/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/cigalon/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/clarette/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/clos-maggiore/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/coqfighter/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/crol-and-co-bermondsey-street/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/cubana-bar-restaurant/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/cutty-sark/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/cutty-sark-cafe-restaurant-bar/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/da-raffaele-bistro-italian-restaurant-deli/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/da-corradi/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/damascus-bite/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/daquise/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/dirty-bones-carnaby/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/diyarbakir-kitchen/</loc></url>
@@ -1922,10 +2143,13 @@
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/eatnua-riverside-kingston/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/eggslut-shoreditch/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/eighty-six-restaurant-bar/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/el-pollote-camden/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/electric-bar-diner/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/elvet-steakhouse-london/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/enfes-ocakbasi-haringey/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/enso/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/fait-maison-gloucester-road/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/farm-girl-south-kensington/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/fern/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/firefly-bar-thai-kitchen/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/flour-grape/</loc></url>
@@ -1938,13 +2162,16 @@
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/gold/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/gourmet-goat/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/greenberry-cafe/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/guillam-coffee-house-south-kensington/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/gokyuzu-green-lanes/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/hide/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/huo-chelsea/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/hafez/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/harry-s-covent-garden/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/hausu/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/hawksmoor-air-street/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/hawksmoor-knightsbridge/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/hazine/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/holy-carrot-notting-hill/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/holy-carrot-spitalfields/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/honey-co-lamb-s-conduit-street/</loc></url>
@@ -1961,12 +2188,17 @@
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/judges-restaurant-enfield/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/kaizen-restaurant-bromley/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/kin-deum/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/kipferl-restaurant-patisserie/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/kitchen-w8/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/kruk/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/l-terroni-sons/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/l-antica-pizzeria/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/l-artiste-muscle/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/l-eto-knightsbridge/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/l-escargot-restaurant/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/l-assaggino-richmond/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/lima-shoreditch/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/liu-xiaomian-marylebone/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/la-fromagerie/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/la-fromagerie-bloomsbury/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/la-gamba-southbank/</loc></url>
@@ -1978,11 +2210,13 @@
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/lantana-shoreditch/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/lara-grill/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/lebanese-gardens/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/lime-thyme/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/little-bread-pedlar-primrose-hill/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/little-georgia-islington/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/little-korea/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/llama-inn-london/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/lokma-turkish-grill-bar/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/lokma-westfield/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/los-compadres/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/los-mochis-london-city/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/los-molinos/</loc></url>
@@ -1997,11 +2231,14 @@
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/maremma/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/marugame-brent-cross-japanese-udon-noodles-tempura/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/marugame-high-street-kensington-japanese-udon-noodles-tempura/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/maset/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/master-chef/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/matiz-on-the-hill/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/may-fair-kitchen-mayfair/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/mazi/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/mei-ume/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/mercato-mayfair/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/mimi-e-coco/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/mirror-room/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/nagina-grill-restaurant/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/namasthe-hounslow/</loc></url>
@@ -2011,18 +2248,23 @@
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/non-vietnamese-restaurant/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/o-sole-mio/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/old-queen-street-cafe/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/orrery-by-pierre-minotti/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/ottolenghi-spitalfields/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/patron/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/polpo-italian-restaurant-chelsea/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/polpo-italian-restaurant-soho/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/paper-moon-italian-restaurant-westminster/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/payiz-mediterranean-restaurant-cafe-bar/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/peckham-bazaar/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/penang-city-uk/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/pergola-on-the-wharf/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/ploussard-restaurant/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/ponte-nuovo/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/porte-noire-kings-cross/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/primeur/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/prix-fixe-soho/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/rayuela/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/reina-meze-grill/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/ristorante-olivelli/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/smokestak/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/sumi-notting-hill/</loc></url>
@@ -2031,11 +2273,14 @@
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/sen-viet/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/sentosa/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/sette/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/shakeshuka/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/shinner-and-sudtone/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/shiro-sushi/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/shobhas-rasoi/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/shoryu-ramen-shoreditch/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/smoky-boys/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/sote-korean-restaurant/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/sofra-grill/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/somewhere-green/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/soor-lebanese-cuisine/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/southbank-centre/</loc></url>
@@ -2044,7 +2289,9 @@
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/strada-southbank/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/strand-cafe/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/sunday-in-brooklyn-modern-american-restaurant-notting-hill/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/supawan-thai-food/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/tozi-restaurant-bar-victoria/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/tapas-brindisa-richmond/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/taro-balham/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/tattu-canary-wharf/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/tas-frn-turkish-restaurant-shoreditch/</loc></url>
@@ -2066,6 +2313,7 @@
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/the-holland-kensington/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/the-italian-lounge/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/the-ivy-asia-mayfair/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/the-ivy-cafe-marylebone/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/the-ivy-victoria/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/the-joint/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/the-life-goddess-store-street/</loc></url>
@@ -2074,40 +2322,52 @@
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/the-ninth/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/the-oak/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/the-oystermen-seafood-bar-kitchen/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/the-petersham-restaurant/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/the-ship-tavern/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/the-spaniards-inn/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/the-tiroler-hut/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/the-vincent-rooms/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/the-wet-fish-primrose-hill/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/the-wet-fish-west-hampstead/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/the-white-hart/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/three-uncles-brixton/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/tiempo-lounge/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/trivet/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/trullo/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/twist-connubio/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/union-viet-restaurant-cafe/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/urban-social-islington/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/vantra/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/vardo-chelsea/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/vesper-restaurant/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/vlamis/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/watandar-restaurant/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/where-the-pancakes-are-borough/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/xi-home-dumplings-bay/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/xian-biangbiang-noodles-south-kensington-branch/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/yaatra/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/yashin-sushi/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/yokoso-restaurant-japanese-italian-cuisine/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/zima-soho-restaurant/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/za-ta-baker-street/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/za-ta-canary-wharf/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/zuma-london/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/estiatorio-milos/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/io-restaurant-brasserie/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/som-saa/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/riverhouse-restaurant/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/oshpaz-brent-cross/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/lulu-s/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/the-duck-shed-at-the-southbank/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/yaay-yaay/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/bun-boy-korean-street-food-camden-market/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/karak-chaii-hillingdon/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/story-cellar/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/lasdun-restaurant-south-bank/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/three-darlings/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/144-on-the-hill-restaurant-and-bar/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/origin-kensington/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/rabieng-thai-restaurant-islington/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/the-araki/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/il-giardino/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/camille-borough-market/</loc></url>
@@ -2116,28 +2376,37 @@
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/kaso-rooftop-bar-kitchen/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/joice-balham/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/piscos-dalston-peruvian-restaurant/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/apero-restaurant-bar/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/wild-tavern/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/piano-kensington/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/planque/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/niju/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/babsang/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/mercer-roof-terrace/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/spinach-restaurant/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/lievito-madre-italian-restaurant-pizzeria/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/adesso-sicilia/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/mum-likes-thai-food-bethnal-green/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/shahs/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/steak-bun-marylebone/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/good-pizza/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/pique-nique/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/tanyard-lane-bar-kitchen/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/wright-brothers-south-kensington/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/andanza/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/queens-head-uxbridge/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/little-duck-the-picklery/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/morello-lounge/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/sorella/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/laz-camden-restaurant/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/the-blue-legume/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/la-rueda-tapas-bar/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/popolo-shoreditch/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/ferrari-s-italian-restaurant-bexley/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/forest-tavern/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/tozi-pizzeria-cicchetti-bar/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/royal-oak/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/afghan-kitchen/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/scoff-banter-kensington/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/yama-momo/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/joia-restaurant-bar-rooftop/</loc></url>
@@ -2145,9 +2414,11 @@
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/mai-sushi/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/frida-camden/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/min-jiang/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/made-in-italy/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/lavo/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/la-farola-cafe-bistro/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/nessa-soho/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/leather-bottle/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/salt-deptford/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/the-pepper-tree/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/the-princess-of-wales/</loc></url>
@@ -2156,6 +2427,7 @@
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/honey-co-great-portland/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/xix-nineteen/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/xi-an-impression-london/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/bombay-brasserie/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/barrafina-coal-drops-yard/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/hongdae-pocha/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/gunpowder/</loc></url>
@@ -2171,6 +2443,7 @@
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/the-queens/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/eco-restaurant/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/kulu-kulu-sushi/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/hjem/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/little-ochi-seafood-restaurant/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/the-anchor-hope/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/arepa-co-venezuelan-restaurant-bethnal-green/</loc></url>
@@ -2187,8 +2460,10 @@
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/six-by-nico-canary-wharf/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/fischers/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/bao-kings-cross/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/kanada-ya/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/arabica-borough-market/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/masalchi-by-atul-kochhar/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/the-grazing-goat-pub-boutique-hotel-marylebone/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/where-the-pancakes-are-battersea/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/ottolenghi-islington/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/the-pig-and-butcher/</loc></url>
@@ -2214,6 +2489,7 @@
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/the-duck-and-rice-soho/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/bluebird-chelsea/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/gordon-ramsay-street-burger-charing-cross-road/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/trafalgar-tavern/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/the-blues-kitchen-camden/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/hutong/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/duck-waffle/</loc></url>
@@ -2231,11 +2507,15 @@
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/barcelona-tapas-bar-restaurant/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/deja-vu-garden/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/minnow-clapham/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/casa-tua-king-s-cross/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/spiritland/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/al-dente-goodge-street/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/the-archduke/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/rocca-di-papa/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/bellanger/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/the-half-moon-herne-hill/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/wright-brothers-battersea-power-station/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/bread-street-kitchen-bar-battersea/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/el-camion/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/rail-house-victoria/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/lemonia/</loc></url>
@@ -2246,22 +2526,31 @@
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/granger-co-king-s-cross/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/tapas-brindisa-south-kensington/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/kintan-japanese-bbq/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/tombo-japanese-cafe/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/granger-co-chelsea/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/coya-mayfair/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/aviary/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/granary-square-brasserie/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/camino/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/bayswater-arms/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/meatliquor/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/german-gymnasium/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/manjaros-restaurant-brick-lane/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/granger-co-marylebone/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/the-black-penny-southbank/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/kova-patisserie-south-kensington/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/mezcalito-chelsea-mexican-restaurant-tequila-bar/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/the-princess-of-shoreditch/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/cafe-1001/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/bistro-sable/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/leongs-legend/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/phoenix-palace/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/the-hercules-lambeth/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/skylon/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/crown-greyhound/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/smoking-goat-shoreditch/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/jugged-hare/</loc></url>
+  <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/la-brasseria-milanese/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/wood-oven/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/no-32-the-old-town/</loc></url>
   <url><loc>https://bestrestaurantsinlondon.co.uk/restaurant/dim-sum-duck-kings-cross-road/</loc></url>
