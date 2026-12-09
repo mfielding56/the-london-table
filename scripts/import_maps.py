@@ -1,7 +1,6 @@
 """Turn the Google Maps research data into src/data/maps.json for the site build.
 
-Input:  Work/research/london-restaurants-2026-12/restaurants.json (+ raw/ for hours and
-        accessibility). Build that first with the research folder's build.py.
+Input:  src/data/places.json, the state file kept up to date by scripts/refresh/run.py.
 Output: src/data/maps.json = {"neighbourhoods": {...}, "cuisines": {...}, "restaurants": [...]}
 
 - Area: the nearest named neighbourhood within its radius; otherwise the London borough
@@ -11,14 +10,13 @@ Output: src/data/maps.json = {"neighbourhoods": {...}, "cuisines": {...}, "resta
 - Descriptions are factual sentences built from the data. No Google review text is used.
 - Restaurants already written by hand in src/directory.mjs are skipped.
 
-Usage: python scripts/import_maps.py [path/to/research/folder]
+Usage: python scripts/import_maps.py   (run.py calls it after each monthly merge)
 """
 import json, math, re, subprocess, sys, unicodedata, urllib.request
 from collections import Counter, defaultdict
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parents[1]
-RESEARCH = Path(sys.argv[1]) if len(sys.argv) > 1 else REPO.parents[1] / "research" / "london-restaurants-2026-12"
 OUT = REPO / "src" / "data" / "maps.json"
 
 # key: (name, lat, lng, radius_km). Keys that already exist in the template are kept.
@@ -257,26 +255,35 @@ def describe(name, phrase, area_name, address, hours, access):
     return " ".join([first] + extra[:2])
 
 
-def main():
+def main(state_path=None):
+    """Build src/data/maps.json from the refresh state file; new places get new slugs,
+    existing places keep theirs (URLs never change). Writes slugs/areas back to the state."""
+    sys.path.insert(0, str(REPO / "scripts" / "refresh"))
+    from merge import load_state, save_state
+    state_path = Path(state_path or REPO / "src" / "data" / "places.json")
+    state = load_state(state_path)
+
     hand = json.loads(subprocess.check_output(
         ["node", "-e", "import('./src/directory.mjs').then(m=>console.log(JSON.stringify(m.handWritten)))"],
         cwd=REPO, text=True, encoding="utf-8", env={**__import__("os").environ, "SKIP_MAPS": "1"}))
     hand_names = {slugify(r["name"]) for r in hand}
     hand_domains = {re.sub(r"^https?://(www\.)?", "", r.get("website") or "").split("/")[0] for r in hand}
 
-    rows = json.loads((RESEARCH / "restaurants.json").read_text(encoding="utf-8"))
-    raw = {}
-    for f in (RESEARCH / "raw").glob("*.json"):
-        for r in json.loads(f.read_text(encoding="utf-8"))["response"].get("local_results") or []:
-            p = r.get("place_id")
-            if p and (p not in raw or (r.get("reviews") and not raw[p].get("reviews"))):
-                raw[p] = r
-
-    pc_borough = boroughs_for(postcode(r["address"]) for r in rows)
-    areas, cuisines_used, out, slugs = {}, Counter(), [], {r["slug"] for r in hand}
+    places = state["places"]
+    need = [p for p in places.values() if not p.get("borough")]
+    pc_borough = boroughs_for(postcode(p["data"].get("address")) for p in need) if need else {}
+    areas, cuisines_used, out = {}, Counter(), []
+    slugs = {r["slug"] for r in hand} | set(state["removed"]) | {p["slug"] for p in places.values() if p.get("slug")}
     skipped = Counter()
-    for row in rows:
-        r = raw.get(row["place_id"], {})
+    # existing slugs first, then new places by review count, so collisions resolve stably
+    order = sorted(places.items(), key=lambda kv: (not kv[1].get("slug"), -(kv[1]["data"].get("reviews") or 0), kv[0]))
+    for pid, p in order:
+        r = p["data"]
+        gps = r.get("gps_coordinates") or {}
+        row = {"name": r.get("title", ""), "rating": r.get("rating"), "reviews": r.get("reviews"),
+               "address": r.get("address") or "", "website": r.get("website"), "phone": r.get("phone"),
+               "lat": gps.get("latitude"), "lng": gps.get("longitude"), "place_id": pid,
+               "found_by": "; ".join(p.get("found_by", []))}
         name = row["name"].strip()
         domain = re.sub(r"^https?://(www\.)?", "", row.get("website") or "").split("/")[0]
         n = slugify(name)
@@ -284,8 +291,8 @@ def main():
         if any(n == h or (n.startswith(h + "-") and domain in hand_domains) for h in hand_names):
             skipped["already hand-written"] += 1
             continue
-        if row.get("lat") is None:
-            skipped["no coordinates"] += 1
+        if row.get("lat") is None or not row.get("reviews"):
+            skipped["no coordinates or rating"] += 1
             continue
         pt = (row["lat"], row["lng"])
         best = min(((km(pt, (la, lo)) / rad, key) for key, (_, la, lo, rad) in HOODS.items()), default=(9, None))
@@ -293,25 +300,30 @@ def main():
             area = best[1]
             areas.setdefault(area, (HOODS[area][0], HOODS[area][1], HOODS[area][2], "neighbourhood"))
         else:
-            b = pc_borough.get(postcode(row["address"]))
+            b = p.get("borough") or pc_borough.get(postcode(row["address"]))
             if b not in BOROUGHS:
                 if b:  # outside Greater London
                     skipped["outside London"] += 1
                     continue
                 b = min(BOROUGHS, key=lambda k: km(pt, BOROUGHS[k]))
+            p["borough"] = b
             area = slugify(b)
             areas.setdefault(area, (BOROUGH_NAMES.get(b, b), *BOROUGHS[b], "borough"))
         cuisine = cuisine_for(row, r)
         cuisines_used[cuisine] += 1
         hours = group_hours(r.get("operating_hours"))
         access = [a for e in r.get("extensions") or [] for a in e.get("accessibility", [])]
-        slug = n or "restaurant"
-        if slug in slugs:
-            slug = f"{n}-{slugify(areas[area][0])}"
-        k = 2
-        while slug in slugs:
-            slug, k = f"{n}-{k}", k + 1
-        slugs.add(slug)
+        slug = p.get("slug")
+        if not slug:
+            slug = n or "restaurant"
+            if slug in slugs:
+                slug = f"{n}-{slugify(areas[area][0])}"
+            k = 2
+            while slug in slugs:
+                slug, k = f"{n}-{k}", k + 1
+            slugs.add(slug)
+            p["slug"] = slug
+        p["area"] = area
         rating, reviews = row.get("rating") or 0, row.get("reviews") or 0
         out.append({
             "slug": slug, "name": name, "area": area, "cuisine": cuisine,
@@ -319,11 +331,13 @@ def main():
             "description": describe(name, CUISINES[cuisine][1], areas[area][0], row["address"], hours, access),
             "address": row["address"], "website": row.get("website") or None, "phone": row.get("phone") or None,
             "hours": hours, "hoursLabel": "Opening hours (from Google Maps)" if hours else None,
-            "access": access, "lat": row["lat"], "lng": row["lng"], "placeId": row["place_id"],
+            "access": access, "lat": row["lat"], "lng": row["lng"], "placeId": pid,
             # Bayesian rating: pulls low-review places towards the mean so 5.0 from 12 reviews
             # does not outrank 4.8 from 5,000.
             "score": round((reviews * rating + 300 * 4.5) / (reviews + 300), 4),
         })
+    out.sort(key=lambda x: (-x["score"], x["name"], x["placeId"]))
+    save_state(state, state_path)
 
     # 'Modern & international' style label: tidy Google's generic types
     for r in out:
@@ -331,11 +345,11 @@ def main():
             r["style"] = "Modern & international" if r["style"] == "Restaurant" else "Small plates"
 
     area_data = {}
-    for key, (name, la, lo, kind) in areas.items():
+    for key, (name, la, lo, kind) in sorted(areas.items()):   # fixed order: no monthly churn
         same = [k for k, v in areas.items() if k != key and v[3] == kind] or [k for k in areas if k != key]
         nearby = sorted(same, key=lambda k: km((la, lo), areas[k][1:3]))[:3]
         area_data[key] = {"name": name, "kind": kind, "lat": la, "lng": lo, "nearby": nearby}
-    cuisine_data = {k: {"name": CUISINES[k][0]} for k in cuisines_used}
+    cuisine_data = {k: {"name": CUISINES[k][0]} for k in sorted(cuisines_used)}
 
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps({"neighbourhoods": area_data, "cuisines": cuisine_data, "restaurants": out},
@@ -345,6 +359,7 @@ def main():
           f"{len(cuisine_data)} cuisines. Skipped: {dict(skipped)}")
     print("cuisines:", cuisines_used.most_common())
     print("areas:", Counter(r["area"] for r in out).most_common())
+    return {"restaurants": len(out), "areas": len(area_data), "cuisines": len(cuisine_data)}
 
 
 if __name__ == "__main__":

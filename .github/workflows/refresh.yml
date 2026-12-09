@@ -1,0 +1,75 @@
+name: Monthly restaurant refresh
+
+# Runs on the 18th, the day after the SerpAPI free allowance (250 searches) renews.
+# Collects fresh Google Maps data, merges it, rebuilds the site, pushes to main (which
+# publishes on GitHub Pages) and posts a summary issue.
+on:
+  schedule:
+    - cron: "0 6 18 * *"
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Run even if a refresh ran in the last 7 days"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  issues: write
+  pages: write
+
+concurrency:
+  group: restaurant-refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Collect and merge Google Maps data
+        env:
+          SERPAPI_KEY: ${{ secrets.SERPAPI_KEY }}
+          SUMMARY_FILE: ${{ runner.temp }}/summary.md
+        run: python scripts/refresh/run.py ${{ inputs.force && '--force' || '' }}
+
+      - name: Rebuild the site
+        run: |
+          rm -rf restaurant cuisine neighbourhoods
+          node src/build.mjs
+
+      - name: Commit and publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "No changes to publish."
+            exit 0
+          fi
+          git commit -m "Monthly restaurant refresh $(date -u +%Y-%m-%d)"
+          git push
+          gh api -X POST "repos/${{ github.repository }}/pages/builds" || true
+
+      - name: Post the summary as an issue
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          f="${{ runner.temp }}/summary.md"
+          if [ -s "$f" ]; then
+            status="${{ job.status }}"
+            gh issue create --title "Restaurant refresh $(date -u +%Y-%m-%d) ($status)" --body-file "$f"
+          fi

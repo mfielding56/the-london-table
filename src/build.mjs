@@ -190,7 +190,32 @@ for (const restaurant of restaurants) {
   addPage(restaurantPath(restaurant), restaurantPage(restaurant, related, browseLinks));
 }
 
-await Promise.all([...pages].map(async ([path, html]) => {
+// Removed restaurants (closed, or gone from Google for 3 months): a small redirect page keeps
+// the old URL working and sends visitors to the neighbourhood. Not listed in the sitemap.
+const state = JSON.parse(await readFile(new URL("data/places.json", import.meta.url), "utf8"));
+const redirects = new Map();
+for (const [slug, gone] of Object.entries(state.removed ?? {})) {
+  const path = `restaurant/${slug}/`;
+  if (pages.has(path)) continue;
+  const target = gone.area && neighbourhoods[gone.area] ? areaPath(gone.area) : "";
+  const label = target ? "restaurants in " + neighbourhoods[gone.area].name : "the London Table homepage";
+  redirects.set(path, `<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <title>${escapeHtml(gone.name ?? "This restaurant")} is no longer listed | The London Table</title>
+  <meta name="robots" content="noindex">
+  <link rel="canonical" href="${siteUrl}${target}">
+  <meta http-equiv="refresh" content="0; url=${basePath(path)}${target}">
+</head>
+<body>
+  <p>${escapeHtml(gone.name ?? "This restaurant")} is no longer in the guide. <a href="${basePath(path)}${target}">See ${escapeHtml(label)}</a>.</p>
+</body>
+</html>
+`);
+}
+
+await Promise.all([...pages, ...redirects].map(async ([path, html]) => {
   const directory = new URL(path || "./", root);
   await mkdir(directory, { recursive: true });
   await writeFile(new URL("index.html", directory), html, "utf8");
@@ -201,4 +226,5 @@ const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
 ${[...pages.keys()].map((path) => `  <url><loc>${escapeHtml(siteUrl + path)}</loc></url>`).join("\n")}
 </urlset>\n`;
 await writeFile(new URL("sitemap.xml", root), sitemap, "utf8");
-console.log(`Built ${pages.size} pages for ${countLabel(restaurants.length, "restaurant")}.`);
+console.log(`Built ${pages.size} pages for ${countLabel(restaurants.length, "restaurant")}`
+  + (redirects.size ? ` and ${redirects.size} redirects for removed restaurants.` : "."));

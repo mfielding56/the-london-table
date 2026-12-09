@@ -8,17 +8,36 @@ Edit restaurants, neighbourhoods and cuisines in `src/directory.mjs`. The shared
 
 Run `node src/build.mjs` from the repository root to regenerate the pages and sitemap, then commit the generated files alongside the source changes.
 
-## Google Maps restaurants
+## Google Maps restaurants (updated monthly)
 
-Most restaurants come from Google Maps data collected through SerpAPI (see `research/london-restaurants-2026-12` in the Work folder). `python scripts/import_maps.py` turns that data into `src/data/maps.json`, which `src/directory.mjs` merges with the hand-written entries. Hand-written restaurants keep their editor's notes, price bands and "good for" tags, and they always appear first.
+The `.github/workflows/refresh.yml` workflow runs at 06:00 UTC on the 18th of each month, the day after the SerpAPI free allowance of 250 searches renews. You can also start it from the Actions tab. Each run does the following:
+
+1. `scripts/refresh/collect.py` runs the core Google Maps searches through SerpAPI: 33 boroughs, 42 neighbourhoods and 25 cuisines. It spends the spare searches on a rotating pool of extra areas and cuisines, and checks the remaining balance first so it never goes over.
+2. `scripts/refresh/merge.py` merges the results into `src/data/places.json`, the committed state file:
+   - New places are added if they have a rating and pass the filters in `scripts/refresh/filters.py`, which remove fast-food, coffee and casual-dining chains. Acclaimed restaurant groups stay in.
+   - Known places get updated ratings, hours, phones and websites.
+   - A place is removed when Google marks it permanently closed, or when the searches that found it miss it for 3 months in a row.
+3. `scripts/import_maps.py` rebuilds `src/data/maps.json`. Existing restaurants keep their slugs, so URLs never change, and removed slugs are never reused.
+4. `node src/build.mjs` rebuilds every page. A removed restaurant's old URL becomes a redirect page to its neighbourhood (noindex, not in the sitemap).
+5. The workflow commits and pushes to `main`, which publishes the site, and opens an issue with the month's summary: new, updated and removed places.
+
+Safety checks:
+- A run within 7 days of the previous one is skipped.
+- A merge that would remove more than 120 places stops without saving anything.
+- If no searches are left, nothing changes.
+
+The workflow needs the `SERPAPI_KEY` repository secret.
+
+### How the data becomes pages
+
+Hand-written restaurants in `src/directory.mjs` keep their editor's notes, price bands and "good for" tags, and always appear first.
 
 - **Neighbourhood:** the nearest named neighbourhood within its radius. Otherwise the London borough, looked up from the postcode on postcodes.io.
 - **Cuisine:** taken from the Google type. Generic types fall back to the cuisine search the place was found by, then to "Modern & international".
 - **Descriptions:** factual sentences built from the data, covering street, area, opening days and accessibility. No Google review text is used.
 - **Order:** a Bayesian rating score, so 4.8 from 5,000 reviews outranks 5.0 from 12.
-- **Chains:** fast-food and casual-dining chains are removed in the research step. Acclaimed multi-site groups stay in.
 
-Neighbourhood × cuisine pages are built only when they hold at least 3 restaurants (`MIN_PAIR` in `src/build.mjs`). The homepage shows the top 60 (`HOME_SHORTLIST`) and 12 neighbourhood cards (`HOME_AREA_CARDS`). The build does not delete old pages, so clear `restaurant/`, `cuisine/` and `neighbourhoods/` before a full rebuild.
+Neighbourhood × cuisine pages are built only when they hold at least 3 restaurants (`MIN_PAIR` in `src/build.mjs`). The homepage shows the top 60 (`HOME_SHORTLIST`) and 12 neighbourhood cards (`HOME_AREA_CARDS`). The build does not delete old pages, so clear `restaurant/`, `cuisine/` and `neighbourhoods/` before a full rebuild, as the workflow does.
 
 ## Editorial imagery
 
