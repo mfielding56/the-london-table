@@ -155,6 +155,17 @@
       </div>
     </section>
 
+    <section class="section enquiry" id="enquiry" aria-labelledby="enquiry-title">
+      <div class="shell enquiry-grid">
+        <div class="reveal">
+          <p class="eyebrow eyebrow--light"><span></span>Get in touch</p>
+          <h2 id="enquiry-title">Know a table we’ve missed?</h2>
+          <p class="enquiry-intro">Suggest a restaurant, correct a listing or ask us a question. For bookings, please contact the restaurant directly.</p>
+        </div>
+        {{enquiryForm}}
+      </div>
+    </section>
+
     <section class="newsletter">
       <div class="shell newsletter-grid reveal">
         <div>

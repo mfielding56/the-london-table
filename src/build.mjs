@@ -1,7 +1,7 @@
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { cuisines, neighbourhoods, restaurants } from "./directory.mjs";
 import {
-  archivePage, areaPath, basePath, countLabel, cuisinePath, escapeHtml,
+  archivePage, areaPath, basePath, contactPage, contactPath, countLabel, cuisinePath, enquiryForm, escapeHtml,
   homeCuisineCards, homeNeighbourhoodCards, linkGroup, pageLayout, pairPath,
   restaurantDirectory, restaurantPage, restaurantPath, siteUrl
 } from "./templates.mjs";
@@ -80,7 +80,8 @@ const homeParts = {
               .map((area) => `<li><a href="${areaPath(area)}"><span>${escapeHtml(neighbourhoods[area].name)}</span><span class="browse-links__count" aria-label="${countLabel(byArea(area).length, "restaurant")}">${byArea(area).length}</span></a></li>`).join("\n            ")}
           </ul>
         </div>`,
-  cuisineCards: homeCuisineCards(cuisineKeys, byCuisine)
+  cuisineCards: homeCuisineCards(cuisineKeys, byCuisine),
+  enquiryForm: enquiryForm("Homepage")
 };
 const home = homeTemplate.replace(/\{\{(\w+)\}\}/g, (_, key) => {
   if (!Object.hasOwn(homeParts, key)) throw new Error("Unknown homepage field: " + key);
@@ -93,6 +94,7 @@ addPage("", pageLayout({
   description: "Find London restaurants by neighbourhood, cuisine, price and occasion. Explore restaurant profiles and local dining guides.",
   main: home
 }));
+addPage(contactPath, contactPage());
 
 for (const [area, neighbourhood] of Object.entries(neighbourhoods)) {
   const items = byArea(area);

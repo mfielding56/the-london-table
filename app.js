@@ -143,6 +143,33 @@ document.querySelector("#newsletterForm")?.addEventListener("submit", (event) =>
   event.currentTarget.reset();
 });
 
+document.querySelectorAll("[data-enquiry-form]").forEach((form) => {
+  const status = form.querySelector("[data-enquiry-status]");
+  const button = form.querySelector('[type="submit"]');
+  const showStatus = (text, type = "") => {
+    status.textContent = text;
+    status.dataset.type = type;
+  };
+  form.addEventListener("submit", async (event) => {
+    event.preventDefault();
+    if (button.disabled) return;
+    button.disabled = true;
+    showStatus("Sending…");
+    try {
+      const response = await fetch(form.action, {
+        method: "POST", body: new FormData(form), headers: { Accept: "application/json" }
+      });
+      if (!response.ok) throw new Error("Enquiry failed: " + response.status);
+      form.reset();
+      showStatus("Thank you. Your enquiry has been sent.", "success");
+    } catch {
+      showStatus("Sorry, your enquiry wasn’t sent. Your message is still here, so please try again.", "error");
+    } finally {
+      button.disabled = false;
+    }
+  });
+});
+
 if ("IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
   document.body.classList.add("animate-reveals");
   const observer = new IntersectionObserver((entries) => {

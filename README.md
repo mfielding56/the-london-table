@@ -39,6 +39,10 @@ Hand-written restaurants in `src/directory.mjs` keep their editor's notes, price
 
 Neighbourhood × cuisine pages are built only when they hold at least 3 restaurants (`MIN_PAIR` in `src/build.mjs`). The homepage shows the top 60 (`HOME_SHORTLIST`) and 12 neighbourhood cards (`HOME_AREA_CARDS`). The build does not delete old pages, so clear `restaurant/`, `cuisine/` and `neighbourhoods/` before a full rebuild, as the workflow does.
 
+## Enquiry forms
+
+The homepage section and `contact/` share `enquiryForm()` in `src/templates.mjs`. Both post to the Formspree form "The London Table Enquiry" (`enquiryEndpoint`), which emails the site owner. Change the recipient in Formspree, not in the code.
+
 ## Editorial imagery
 
 The built-in ImageGen tool generated the following editorial images. Each is labelled on the site.

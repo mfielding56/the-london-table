@@ -1,6 +1,9 @@
 import { cuisines, images, neighbourhoods } from "./directory.mjs";
 
 export const siteUrl = "https://bestrestaurantsinlondon.co.uk/";
+// Formspree form that emails enquiries to the site owner. Change the recipient in Formspree, not here.
+export const enquiryEndpoint = "https://formspree.io/f/xgayabrn";
+export const contactPath = "contact/";
 export const areaPath = (area) => `neighbourhoods/${area}/`;
 export const cuisinePath = (cuisine) => `cuisine/${cuisine}/`;
 export const pairPath = (area, cuisine) => `${areaPath(area)}${cuisine}/`;
@@ -73,6 +76,7 @@ export function pageLayout({ path, title, description, main, imageKey = "table",
         <span aria-hidden="true"></span><span aria-hidden="true"></span>
       </button>
       <nav class="primary-nav" id="primary-nav" aria-label="Primary navigation">${nav}
+    <a href="${base}${contactPath}">Contact</a>
       </nav>
       <a class="header-cta" href="${base}#directory">Find a table</a>
     </div>
@@ -88,7 +92,7 @@ export function pageLayout({ path, title, description, main, imageKey = "table",
       </div>
       <div class="footer-links">
         <div><p>Explore</p>${nav}</div>
-        <div><p>About</p><a href="${base}#method">How it works</a><a href="${base}#faq-title">Dining questions</a></div>
+        <div><p>About</p><a href="${base}#method">How it works</a><a href="${base}#faq-title">Dining questions</a><a href="${base}${contactPath}">Contact us</a></div>
       </div>
     </div>
     <div class="shell footer-bottom">
@@ -233,6 +237,66 @@ export function linkGroup(title, links, base) {
       ${links.map(({ label, path, count }) => `<li><a href="${base}${path}"><span>${e(label)}</span>${count === undefined ? "" : `<span class="browse-links__count" aria-label="${countLabel(count, "restaurant")}">${count}</span>`}</a></li>`).join("\n      ")}
     </ul>
   </section>`;
+}
+
+const enquiryTopics = [
+  "General question", "Suggest a restaurant", "Correct a listing", "I run a listed restaurant", "Press or partnerships"
+];
+
+export function enquiryForm(source) {
+  return `<form class="enquiry-form" action="${enquiryEndpoint}" method="post" data-enquiry-form>
+    <input type="hidden" name="_subject" value="London Table enquiry (${e(source)})">
+    <input type="hidden" name="source" value="${e(source)}">
+    <div class="enquiry-form__trap" aria-hidden="true"><label>Leave this empty <input type="text" name="_gotcha" tabindex="-1" autocomplete="off"></label></div>
+    <div class="enquiry-form__row">
+      <div class="enquiry-field">
+        <label for="enquiryName">Your name</label>
+        <input id="enquiryName" name="name" type="text" required maxlength="100" autocomplete="name">
+      </div>
+      <div class="enquiry-field">
+        <label for="enquiryEmail">Email address</label>
+        <input id="enquiryEmail" name="email" type="email" required maxlength="200" autocomplete="email">
+      </div>
+    </div>
+    <div class="enquiry-field select-wrap">
+      <label for="enquiryTopic">What is it about?</label>
+      <select id="enquiryTopic" name="topic">
+        ${enquiryTopics.map((topic) => `<option>${e(topic)}</option>`).join("")}
+      </select>
+    </div>
+    <div class="enquiry-field">
+      <label for="enquiryMessage">Your message</label>
+      <textarea id="enquiryMessage" name="message" rows="6" required maxlength="5000"></textarea>
+    </div>
+    <button class="button button--coral" type="submit">Send enquiry</button>
+    <p class="enquiry-form__status" data-enquiry-status role="status"></p>
+    <p class="enquiry-form__privacy">We use your details to deal with your enquiry. The form is delivered by <a href="https://formspree.io/legal/privacy-policy/" rel="nofollow">Formspree</a>.</p>
+  </form>`;
+}
+
+export function contactPage() {
+  const path = contactPath;
+  const base = basePath(path);
+  const description = "Contact The London Table to suggest a restaurant, correct a listing or ask a question about our London restaurant guide.";
+  const main = `<main id="main-content">
+    ${breadcrumbs(base, [{ label: "Contact us" }])}
+    <div class="shell contact-layout">
+      <section class="contact-intro" aria-labelledby="page-title">
+        <h1 id="page-title">Contact us</h1>
+        <p class="contact-intro__lead">Suggest a restaurant, correct a listing or ask us about the guide.</p>
+        <dl class="contact-notes">
+          <div><dt>Correcting a listing</dt><dd>Include the restaurant’s name and the detail that needs changing.</dd></div>
+          <div><dt>Suggesting a restaurant</dt><dd>Tell us its name, where it is and what to order. We don’t sell places or rankings.</dd></div>
+          <div><dt>Booking a table</dt><dd>We can’t take bookings. Please contact the restaurant directly, using the details on its page.</dd></div>
+        </dl>
+      </section>
+      ${enquiryForm("Contact page")}
+    </div>
+  </main>`;
+  return pageLayout({
+    path, title: "Contact us | The London Table", description, main,
+    structuredData: { "@context": "https://schema.org", "@type": "ContactPage", name: "Contact The London Table", description, url: siteUrl + path }
+  });
 }
 
 export function archivePage({ path, type, title, description, breadcrumb, imageKey, stats, before, after, heading, items, otherLinks = [] }) {
