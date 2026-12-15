@@ -43,6 +43,38 @@ Neighbourhood × cuisine pages are built only when they hold at least 3 restaura
 
 The homepage section and `contact/` share `enquiryForm()` in `src/templates.mjs`. Both post to the Formspree form "The London Table Enquiry" (`enquiryEndpoint`), which emails the site owner. Change the recipient in Formspree, not in the code.
 
+The `advertise/` page uses the same form with extra fields. Its emails have the subject "London Table enquiry (Sponsored listing)".
+
+## Sponsored listings
+
+Each neighbourhood, cuisine and neighbourhood × cuisine page has one sponsored spot above its list. It is labelled as an ad. The restaurant's normal card keeps its usual place in the list. A page with no sponsor shows a link to `advertise/` instead.
+
+1. A restaurant sends the form on `advertise/`.
+2. Check the page is free on those dates, then reply with the dates and a payment link.
+3. Once they have paid, add a booking to `bookings` in `src/data/sponsors.json` and push. You can edit the file on GitHub.
+
+```json
+{
+  "restaurant": "goodman",
+  "page": "neighbourhoods/soho/steak/",
+  "start": "2027-01-01",
+  "end": "2027-01-31",
+  "message": "Optional, up to 160 characters. Replaces the guide's description.",
+  "bookingUrl": "https://example.com/book",
+  "image": "goodman.jpg",
+  "imageAlt": "What the photo shows"
+}
+```
+
+- `restaurant` is the slug from the restaurant's URL. The restaurant must already be listed on that page.
+- `start` and `end` are inclusive, in London time.
+- `message`, `bookingUrl`, `image` and `imageAlt` are optional. Without `bookingUrl`, the button goes to the restaurant's website. Photos go in `assets/sponsors/`.
+- Double bookings and invalid entries stop the build.
+
+Prices on `advertise/` come from `prices` in the same file. Use text such as `"£50 a month"`, or `null` for "Price on request".
+
+`.github/workflows/sponsors.yml` rebuilds the site when the file changes, and shortly after midnight each day to start and end bookings. It fails, and GitHub emails you, if a paid listing isn't showing.
+
 ## Editorial imagery
 
 The built-in ImageGen tool generated the following editorial images. Each is labelled on the site.

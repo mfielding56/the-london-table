@@ -1,7 +1,8 @@
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { cuisines, neighbourhoods, restaurants } from "./directory.mjs";
+import { unshownSponsors } from "./sponsors.mjs";
 import {
-  archivePage, areaPath, basePath, contactPage, contactPath, countLabel, cuisinePath, enquiryForm, escapeHtml,
+  advertisePage, advertisePath, archivePage, areaPath, basePath, contactPage, contactPath, countLabel, cuisinePath, enquiryForm, escapeHtml,
   homeCuisineCards, homeNeighbourhoodCards, linkGroup, pageLayout, pairPath,
   restaurantDirectory, restaurantPage, restaurantPath, siteUrl
 } from "./templates.mjs";
@@ -60,6 +61,12 @@ function addPage(path, html) {
   if (pages.has(path)) throw new Error("Duplicate page: " + path);
   pages.set(path, html);
 }
+// Neighbourhood and cuisine pages, which restaurants can sponsor
+const guideTitles = [];
+function addGuide(page) {
+  guideTitles.push(page.title);
+  addPage(page.path, archivePage(page));
+}
 
 // Named neighbourhoods first (largest first), then boroughs
 const areaOrder = [...areaKeys].sort((a, b) =>
@@ -111,7 +118,7 @@ for (const [area, neighbourhood] of Object.entries(neighbourhoods)) {
     path: areaPath(nearby),
     count: byArea(nearby).length
   }));
-  addPage(path, archivePage({
+  addGuide({
     path, type: "neighbourhood",
     title: "Restaurants in " + neighbourhood.name,
     description: areaIntro(area),
@@ -122,7 +129,7 @@ for (const [area, neighbourhood] of Object.entries(neighbourhoods)) {
     items,
     before: linkGroup("Browse " + neighbourhood.name + " by cuisine", cuisineLinks, base),
     after: linkGroup("Nearby neighbourhoods", nearbyLinks, base)
-  }));
+  });
 
   for (const cuisine of availableCuisines) {
     const matched = byPair(area, cuisine);
@@ -132,7 +139,7 @@ for (const [area, neighbourhood] of Object.entries(neighbourhoods)) {
     const outsideAreaLinks = areaKeys
       .filter((other) => other !== area && hasPair(other, cuisine))
       .map((other) => ({ label: neighbourhoods[other].name, path: pairPath(other, cuisine), count: byPair(other, cuisine).length }));
-    addPage(pair, archivePage({
+    addGuide({
       path: pair, type: "intersection",
       title: `${food.name} restaurants in ${neighbourhood.name}`,
       description,
@@ -148,7 +155,7 @@ for (const [area, neighbourhood] of Object.entries(neighbourhoods)) {
       before: "",
       after: linkGroup("Other cuisines in " + neighbourhood.name, cuisineLinks.filter((link) => link.path !== pair), basePath(pair))
         + linkGroup(food.name + " in other neighbourhoods", outsideAreaLinks, basePath(pair))
-    }));
+    });
   }
 }
 
@@ -163,7 +170,7 @@ for (const [cuisine, food] of Object.entries(cuisines)) {
     path: pairPath(area, cuisine),
     count: byPair(area, cuisine).length
   }));
-  addPage(path, archivePage({
+  addGuide({
     path, type: "cuisine",
     title: food.name + " restaurants in London",
     description: cuisineIntro(cuisine),
@@ -176,8 +183,17 @@ for (const [cuisine, food] of Object.entries(cuisines)) {
     after: linkGroup("Explore other cuisines", cuisineKeys
       .filter((key) => key !== cuisine)
       .map((key) => ({ label: cuisines[key].name, path: cuisinePath(key), count: byCuisine(key).length })), base)
-  }));
+  });
 }
+addPage(advertisePath, advertisePage(guideTitles.sort((a, b) => a.localeCompare(b, "en-GB"))));
+
+// A paid spot that isn't showing needs attention. The build carries on so the rest of the site still
+// updates; the daily workflow then runs --check-sponsors, which fails and emails the owner.
+const unshown = unshownSponsors();
+for (const { restaurant, page } of unshown) {
+  console.error(`Sponsored listing not showing: ${restaurant} isn't listed on ${page}, or that page no longer exists.`);
+}
+if (process.argv.includes("--check-sponsors")) process.exit(unshown.length ? 1 : 0);
 
 for (const restaurant of restaurants) {
   const { area, cuisine } = restaurant;

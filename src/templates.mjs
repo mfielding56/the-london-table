@@ -1,9 +1,11 @@
 import { cuisines, images, neighbourhoods } from "./directory.mjs";
+import { sponsorFor, sponsorPrices } from "./sponsors.mjs";
 
 export const siteUrl = "https://bestrestaurantsinlondon.co.uk/";
 // Formspree form that emails enquiries to the site owner. Change the recipient in Formspree, not here.
 export const enquiryEndpoint = "https://formspree.io/f/xgayabrn";
 export const contactPath = "contact/";
+export const advertisePath = "advertise/";
 export const areaPath = (area) => `neighbourhoods/${area}/`;
 export const cuisinePath = (cuisine) => `cuisine/${cuisine}/`;
 export const pairPath = (area, cuisine) => `${areaPath(area)}${cuisine}/`;
@@ -66,7 +68,7 @@ export function pageLayout({ path, title, description, main, imageKey = "table",
   <div class="edition-bar" id="top">
     <div class="shell edition-bar__inner">
       <span>London restaurant guide</span>
-      <span class="edition-bar__right">Independent selections · no paid placements</span>
+      <span class="edition-bar__right">Independent selections · ads always labelled</span>
     </div>
   </div>
   <header class="site-header">
@@ -92,7 +94,7 @@ export function pageLayout({ path, title, description, main, imageKey = "table",
       </div>
       <div class="footer-links">
         <div><p>Explore</p>${nav}</div>
-        <div><p>About</p><a href="${base}#method">How it works</a><a href="${base}#faq-title">Dining questions</a><a href="${base}${contactPath}">Contact us</a></div>
+        <div><p>About</p><a href="${base}#method">How it works</a><a href="${base}#faq-title">Dining questions</a><a href="${base}${contactPath}">Contact us</a><a href="${base}${advertisePath}">Advertise your restaurant</a></div>
       </div>
     </div>
     <div class="shell footer-bottom">
@@ -243,7 +245,8 @@ const enquiryTopics = [
   "General question", "Suggest a restaurant", "Correct a listing", "I run a listed restaurant", "Press or partnerships"
 ];
 
-export function enquiryForm(source) {
+// `details` replaces the topic menu with other fields
+export function enquiryForm(source, { details, messageLabel = "Your message", messageRequired = true, button = "Send enquiry" } = {}) {
   return `<form class="enquiry-form" action="${enquiryEndpoint}" method="post" data-enquiry-form>
     <input type="hidden" name="_subject" value="London Table enquiry (${e(source)})">
     <input type="hidden" name="source" value="${e(source)}">
@@ -258,17 +261,17 @@ export function enquiryForm(source) {
         <input id="enquiryEmail" name="email" type="email" required maxlength="200" autocomplete="email">
       </div>
     </div>
-    <div class="enquiry-field select-wrap">
+    ${details ?? `<div class="enquiry-field select-wrap">
       <label for="enquiryTopic">What is it about?</label>
       <select id="enquiryTopic" name="topic">
         ${enquiryTopics.map((topic) => `<option>${e(topic)}</option>`).join("")}
       </select>
-    </div>
+    </div>`}
     <div class="enquiry-field">
-      <label for="enquiryMessage">Your message</label>
-      <textarea id="enquiryMessage" name="message" rows="6" required maxlength="5000"></textarea>
+      <label for="enquiryMessage">${e(messageLabel)}</label>
+      <textarea id="enquiryMessage" name="message" rows="6"${messageRequired ? " required" : ""} maxlength="5000"></textarea>
     </div>
-    <button class="button button--coral" type="submit">Send enquiry</button>
+    <button class="button button--coral" type="submit">${e(button)}</button>
     <p class="enquiry-form__status" data-enquiry-status role="status"></p>
     <p class="enquiry-form__privacy">We use your details to deal with your enquiry. The form is delivered by <a href="https://formspree.io/legal/privacy-policy/" rel="nofollow">Formspree</a>.</p>
   </form>`;
@@ -286,7 +289,7 @@ export function contactPage() {
         <p class="contact-intro__lead">Suggest a restaurant, correct a listing or ask us about the guide.</p>
         <dl class="contact-notes">
           <div><dt>Correcting a listing</dt><dd>Include the restaurant’s name and the detail that needs changing.</dd></div>
-          <div><dt>Suggesting a restaurant</dt><dd>Tell us its name, where it is and what to order. We don’t sell places or rankings.</dd></div>
+          <div><dt>Suggesting a restaurant</dt><dd>Tell us its name, where it is and what to order. Listings are free, and nobody can pay to change the order.</dd></div>
           <div><dt>Booking a table</dt><dd>We can’t take bookings. Please contact the restaurant directly, using the details on its page.</dd></div>
         </dl>
       </section>
@@ -299,8 +302,69 @@ export function contactPage() {
   });
 }
 
+export function advertisePage(guideTitles) {
+  const path = advertisePath;
+  const base = basePath(path);
+  const description = "Sponsor a neighbourhood or cuisine page on The London Table and put your restaurant above the list, in a labelled spot.";
+  const details = `<div class="enquiry-field">
+      <label for="sponsorRestaurant">Restaurant name</label>
+      <input id="sponsorRestaurant" name="restaurant" type="text" required maxlength="150" autocomplete="organization">
+    </div>
+    <div class="enquiry-field">
+      <label for="sponsorPage">Page to sponsor</label>
+      <input id="sponsorPage" name="page" type="text" required maxlength="150" list="sponsorPages" autocomplete="off" placeholder="Steak restaurants in Soho">
+      <datalist id="sponsorPages">${guideTitles.map((title) => `<option value="${e(title)}"></option>`).join("")}</datalist>
+    </div>`;
+  const main = `<main id="main-content">
+    ${breadcrumbs(base, [{ label: "Advertise your restaurant" }])}
+    <div class="shell contact-layout">
+      <section class="contact-intro" aria-labelledby="page-title">
+        <h1 id="page-title">Put your restaurant first</h1>
+        <p class="contact-intro__lead">Sponsor a neighbourhood or cuisine page and your restaurant appears above the list.</p>
+        <dl class="contact-notes">
+          <div><dt>What you get</dt><dd>The only sponsored spot on the page, with your own message, a photo and a link to your booking page or website.</dd></div>
+          <div><dt>Which pages you can sponsor</dt><dd>Any page that already lists your restaurant. If you’re not in the guide yet, <a href="${base}${contactPath}">suggest it for free</a>.</dd></div>
+          <div><dt>What stays the same</dt><dd>The spot is labelled as an ad. Your normal listing keeps its place in the list, and nobody can pay to change that order.</dd></div>
+          <div><dt>How to book</dt><dd>Send the form. We’ll check the page is free and email you the dates and a payment link. You pay nothing until then.</dd></div>
+        </dl>
+        <h2 class="sponsor-prices__title">Prices</h2>
+        <dl class="contact-notes sponsor-prices">
+          ${sponsorPrices.map(({ name, example, price }) => `<div><dt>${e(name)}</dt><dd>For example, “${e(example)}”</dd><dd class="sponsor-prices__price">${e(price ?? "Price on request")}</dd></div>`).join("\n          ")}
+        </dl>
+      </section>
+      ${enquiryForm("Sponsored listing", {
+        details, messageLabel: "Preferred dates or questions (optional)", messageRequired: false, button: "Request this spot"
+      })}
+    </div>
+  </main>`;
+  return pageLayout({ path, title: "Advertise your restaurant | The London Table", description, main });
+}
+
+function sponsoredListing({ restaurant, message, bookingUrl, image, imageAlt }, base) {
+  const { name, area, style, description, address, website } = restaurant;
+  const link = bookingUrl ?? website;
+  return `<aside class="sponsored${image ? " sponsored--photo" : ""}" aria-label="Sponsored listing">
+        <div class="sponsored__body">
+          <p class="sponsored__label"><span>Ad</span> Sponsored listing</p>
+          <h3><a href="${base}${restaurantPath(restaurant)}">${e(name)}</a></h3>
+          <p class="sponsored__meta">${e(neighbourhoods[area].name)} · ${e(style)}</p>
+          <p class="sponsored__message">${e(message ?? description)}</p>
+          <p class="sponsored__address">${e(address)}</p>
+          <div class="sponsored__actions">
+            ${link ? `<a class="button button--ink" href="${e(link)}" rel="sponsored nofollow">${bookingUrl ? "Book a table" : "Visit website"}</a>` : ""}
+            <a class="text-link" href="${base}${restaurantPath(restaurant)}">View details</a>
+          </div>
+        </div>
+        ${image ? `<img src="${base}assets/sponsors/${e(image)}" alt="${e(imageAlt)}">` : ""}
+      </aside>`;
+}
+
+// Shown while a page has no sponsor. The page title travels in the hash, so there are no extra URLs to crawl.
+const sponsorInvite = (title, base) => `<p class="sponsor-invite">Is your restaurant on this page? <a href="${base}${advertisePath}#page=${encodeURIComponent(title)}">Sponsor the top spot</a></p>`;
+
 export function archivePage({ path, type, title, description, breadcrumb, imageKey, stats, before, after, heading, items, otherLinks = [] }) {
   const base = basePath(path);
+  const sponsor = sponsorFor(path, items);
   const headerStyle = `archive-hero--${type}${imageKey ? " archive-hero--illustrated" : ""}`;
   const main = `<main id="main-content">
     ${breadcrumbs(base, breadcrumb)}
@@ -320,7 +384,9 @@ export function archivePage({ path, type, title, description, breadcrumb, imageK
       ${before}
       <section class="archive-results" id="places" aria-labelledby="places-title">
         <h2 id="places-title">${e(heading)}</h2>
+        ${sponsor ? sponsoredListing(sponsor, base) : ""}
         ${restaurantDirectory(items, base)}
+        ${sponsor ? "" : sponsorInvite(title, base)}
       </section>
       ${after}
     </div>
