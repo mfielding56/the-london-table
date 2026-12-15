@@ -47,7 +47,7 @@ The `advertise/` page uses the same form with extra fields. Its emails have the 
 
 ## Sponsored listings
 
-Each neighbourhood, cuisine and neighbourhood × cuisine page has one sponsored spot above its list. It is labelled as an ad. The restaurant's normal card keeps its usual place in the list. A page with no sponsor shows a link to `advertise/` instead.
+Each neighbourhood, cuisine and neighbourhood × cuisine page has one sponsored spot above its list. It is labelled as an ad. The restaurant's normal card keeps its usual place in the list. A page with no sponsor shows a "Your restaurant could be here" box there instead, linking to `advertise/`.
 
 1. A restaurant sends the form on `advertise/`.
 2. Check the page is free on those dates, then reply with the dates and a payment link.
@@ -71,7 +71,7 @@ Each neighbourhood, cuisine and neighbourhood × cuisine page has one sponsored 
 - `message`, `bookingUrl`, `image` and `imageAlt` are optional. Without `bookingUrl`, the button goes to the restaurant's website. Photos go in `assets/sponsors/`.
 - Double bookings and invalid entries stop the build.
 
-Prices on `advertise/` come from `prices` in the same file. Use text such as `"£50 a month"`, or `null` for "Price on request".
+Prices on `advertise/` and in the boxes on unsold pages come from `prices` in the same file. Use text such as `"£50 a month"`, or `null` for "Price on request".
 
 `.github/workflows/sponsors.yml` rebuilds the site when the file changes, and shortly after midnight each day to start and end bookings. It fails, and GitHub emails you, if a paid listing isn't showing.
 

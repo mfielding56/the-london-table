@@ -1,8 +1,8 @@
 {
   "prices": [
-    { "name": "Cuisine in a neighbourhood", "example": "Steak restaurants in Soho", "price": "£29 a month" },
-    { "name": "Whole neighbourhood", "example": "Restaurants in Soho", "price": "£49 a month" },
-    { "name": "Cuisine across London", "example": "Steak restaurants in London", "price": "£79 a month" }
+    { "type": "intersection", "name": "Cuisine in a neighbourhood", "example": "Steak restaurants in Soho", "price": "£29 a month" },
+    { "type": "neighbourhood", "name": "Whole neighbourhood", "example": "Restaurants in Soho", "price": "£49 a month" },
+    { "type": "cuisine", "name": "Cuisine across London", "example": "Steak restaurants in London", "price": "£79 a month" }
   ],
   "bookings": []
 }

@@ -360,7 +360,13 @@ function sponsoredListing({ restaurant, message, bookingUrl, image, imageAlt }, 
 }
 
 // Shown while a page has no sponsor. The page title travels in the hash, so there are no extra URLs to crawl.
-const sponsorInvite = (title, base) => `<p class="sponsor-invite">Is your restaurant on this page? <a href="${base}${advertisePath}#page=${encodeURIComponent(title)}">Sponsor the top spot</a></p>`;
+function sponsorInvite(title, type, base) {
+  const price = sponsorPrices.find((item) => item.type === type)?.price;
+  return `<aside class="sponsor-invite" aria-label="Advertise here">
+          <p><strong>Your restaurant could be here.</strong> Sponsor this page${price ? ` for ${e(price)}` : ""}.</p>
+          <a class="button button--ink" href="${base}${advertisePath}#page=${encodeURIComponent(title)}">Sponsor this page</a>
+        </aside>`;
+}
 
 export function archivePage({ path, type, title, description, breadcrumb, imageKey, stats, before, after, heading, items, otherLinks = [] }) {
   const base = basePath(path);
@@ -384,9 +390,8 @@ export function archivePage({ path, type, title, description, breadcrumb, imageK
       ${before}
       <section class="archive-results" id="places" aria-labelledby="places-title">
         <h2 id="places-title">${e(heading)}</h2>
-        ${sponsor ? sponsoredListing(sponsor, base) : ""}
+        ${sponsor ? sponsoredListing(sponsor, base) : sponsorInvite(title, type, base)}
         ${restaurantDirectory(items, base)}
-        ${sponsor ? "" : sponsorInvite(title, base)}
       </section>
       ${after}
     </div>

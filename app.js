@@ -143,7 +143,7 @@ document.querySelector("#newsletterForm")?.addEventListener("submit", (event) =>
   event.currentTarget.reset();
 });
 
-// "Sponsor the top spot" links carry the guide page's title in the hash
+// "Sponsor this page" links carry the guide page's title in the hash
 const sponsorPage = document.querySelector("#sponsorPage");
 if (sponsorPage) sponsorPage.value = new URLSearchParams(location.hash.slice(1)).get("page") ?? "";
 
